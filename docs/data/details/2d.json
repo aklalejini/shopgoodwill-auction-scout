@@ -8,7 +8,6 @@
     "description": "",
     "score_reasons": [
       "High-value signal 'art pottery' in title (+14)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -16,11 +15,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 17,
-        "relative_score": 0.5,
+        "score": 15,
+        "relative_score": 0.441,
         "score_reasons": [
           "High-value signal 'art pottery' in title (+14)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -120,7 +118,6 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -128,38 +125,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
+        "score": 6,
+        "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50077-5864870": {
-    "item_id": "ctbids-50077-5864870",
-    "listing_url": "https://ctbids.com/estate-sale/50077/item/5864870/Marie-Osmond-100-Years-Of-Kisses-Porcelain-Girl-Doll-Brown-Blue-Dress-Blue-Bows",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-18T6d6c17/5864870_poR6ev.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -194,15 +163,15 @@
       }
     ]
   },
-  "ctbids-49559-5836434": {
-    "item_id": "ctbids-49559-5836434",
-    "listing_url": "https://ctbids.com/estate-sale/49559/item/5836434/MIXED-COSTUME-JEWELRY-AND-DECOR-LOT",
+  "ctbids-50077-5864870": {
+    "item_id": "ctbids-50077-5864870",
+    "listing_url": "https://ctbids.com/estate-sale/50077/item/5864870/Marie-Osmond-100-Years-Of-Kisses-Porcelain-Girl-Doll-Brown-Blue-Dress-Blue-Bows",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-10Td744c0/5836434_FrPTug.webp"
+      "https://image.ctbids.com/seller/2026-11-18T6d6c17/5864870_poR6ev.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -210,10 +179,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -389,6 +358,33 @@
         "score": 1,
         "relative_score": 0.029,
         "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49559-5836434": {
+    "item_id": "ctbids-49559-5836434",
+    "listing_url": "https://ctbids.com/estate-sale/49559/item/5836434/MIXED-COSTUME-JEWELRY-AND-DECOR-LOT",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-10Td744c0/5836434_FrPTug.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
