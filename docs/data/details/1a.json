@@ -62,6 +62,7 @@
       "Opportunity term 'collection' in title (+7)",
       "Opportunity term 'assorted' in title (+2)",
       "Opportunity term 'lot' in title (+2)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -69,12 +70,13 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 10,
-        "relative_score": 0.333,
+        "score": 14,
+        "relative_score": 0.467,
         "score_reasons": [
           "Opportunity term 'collection' in title (+7)",
           "Opportunity term 'assorted' in title (+2)",
           "Opportunity term 'lot' in title (+2)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -87,6 +89,33 @@
     "listing_url": "https://ctbids.com/estate-sale/49410/item/5761932/Porcelain-Blue-White-Beaded-Vintage-Necklace-Earrings",
     "images": [
       "https://image.ctbids.com/seller/2026-10-21Td3ca70/5761932_w9Dchc.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50001-5870685": {
+    "item_id": "ctbids-50001-5870685",
+    "listing_url": "https://ctbids.com/estate-sale/50001/item/5870685/Vintage-Silver-Enameled-Camel-Statue-W-Stand-And-Original-Box-1",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-21T8939e2/5870685_lw96dO.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -170,60 +199,6 @@
       }
     ]
   },
-  "ctbids-50279-5883877": {
-    "item_id": "ctbids-50279-5883877",
-    "listing_url": "https://ctbids.com/estate-sale/50279/item/5883877/HONOR-Enamel-Award-Pin-in-Presentation-Box",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5883877_iZudkA.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49593-5813782": {
-    "item_id": "ctbids-49593-5813782",
-    "listing_url": "https://ctbids.com/estate-sale/49593/item/5813782/Coastal-Nautical-Prints-Including-A-Seltzer-print",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-04T8616ba/5813782_Y0rBfV.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50236-5879662": {
     "item_id": "ctbids-50236-5879662",
     "listing_url": "https://ctbids.com/estate-sale/50236/item/5879662/1994-Classic-Pro-Line-Live-Michael-Jackson-Auto-1319-1490-Arena-Club-4-5-10-Auto",
@@ -244,33 +219,6 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50001-5870685": {
-    "item_id": "ctbids-50001-5870685",
-    "listing_url": "https://ctbids.com/estate-sale/50001/item/5870685/Vintage-Silver-Enameled-Camel-Statue-W-Stand-And-Original-Box-1",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-21T8939e2/5870685_lw96dO.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -305,11 +253,92 @@
       }
     ]
   },
+  "ctbids-50279-5883877": {
+    "item_id": "ctbids-50279-5883877",
+    "listing_url": "https://ctbids.com/estate-sale/50279/item/5883877/HONOR-Enamel-Award-Pin-in-Presentation-Box",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5883877_iZudkA.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49593-5813782": {
+    "item_id": "ctbids-49593-5813782",
+    "listing_url": "https://ctbids.com/estate-sale/49593/item/5813782/Coastal-Nautical-Prints-Including-A-Seltzer-print",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-04T8616ba/5813782_Y0rBfV.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50116-5865272": {
     "item_id": "ctbids-50116-5865272",
     "listing_url": "https://ctbids.com/estate-sale/50116/item/5865272/Canyon-Outback-Men-s-Leather-Jacket",
     "images": [
       "https://image.ctbids.com/seller/2026-11-18T6d6c17/5865272_n91Ls6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50146-5880116": {
+    "item_id": "ctbids-50146-5880116",
+    "listing_url": "https://ctbids.com/estate-sale/50146/item/5880116/VTG-1950s-Ceramic-Holt-Howard-Pixieware-Cocktail-Olives-Jar-w-Lid",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5725099_d4CYMe.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -512,31 +541,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50146/item/5880109/1979-Christian-Dior-Eau-Sauvage-112ml-EDT-Atomiseur-Spray-Formula-Burl-Box",
     "images": [
       "https://image.ctbids.com/seller/2026-11-22T087cc9/5725090_Prjprr.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50146-5880116": {
-    "item_id": "ctbids-50146-5880116",
-    "listing_url": "https://ctbids.com/estate-sale/50146/item/5880116/VTG-1950s-Ceramic-Holt-Howard-Pixieware-Cocktail-Olives-Jar-w-Lid",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5725099_d4CYMe.webp"
     ],
     "description": "",
     "score_reasons": [

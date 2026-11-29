@@ -102,6 +102,7 @@
       "Opportunity term 'specimen' in title (+4)",
       "Opportunity term 'assorted' in description (+2)",
       "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "5 lb lot has unresolved shipping cost (-4)",
       "Base score (+5)"
@@ -110,16 +111,44 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 8,
-        "relative_score": 0.267,
+        "score": 12,
+        "relative_score": 0.4,
         "score_reasons": [
           "Opportunity term 'collection' in title (+7)",
           "Opportunity term 'specimen' in title (+4)",
           "Opportunity term 'assorted' in description (+2)",
           "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "5 lb lot has unresolved shipping cost (-4)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48731-5795297": {
+    "item_id": "ctbids-48731-5795297",
+    "listing_url": "https://ctbids.com/estate-sale/48731/item/5795297/Antique-Leather-Bound-Books",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-06Tb9a870/5795297_4Z0uKX.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'antique' in title (+7)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'antique' in title (+7)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -287,15 +316,15 @@
       }
     ]
   },
-  "ctbids-48731-5795297": {
-    "item_id": "ctbids-48731-5795297",
-    "listing_url": "https://ctbids.com/estate-sale/48731/item/5795297/Antique-Leather-Bound-Books",
+  "ctbids-48731-5793897": {
+    "item_id": "ctbids-48731-5793897",
+    "listing_url": "https://ctbids.com/estate-sale/48731/item/5793897/Vintage-Framed-Prints",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-06Tb9a870/5795297_4Z0uKX.webp"
+      "https://image.ctbids.com/seller/2026-10-29T6f2b01/5793897_6G0nN6.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'antique' in title (+7)",
+      "Opportunity term 'vintage' in title (+5)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -303,10 +332,64 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
+        "score": 6,
+        "relative_score": 0.176,
         "score_reasons": [
-          "Opportunity term 'antique' in title (+7)",
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48731-5799814": {
+    "item_id": "ctbids-48731-5799814",
+    "listing_url": "https://ctbids.com/estate-sale/48731/item/5799814/Vintage-Horse-Bridle-Or-Harness-Ornaments",
+    "images": [
+      "https://image.ctbids.com/seller/2026-10-31Tb2d96e/5799814_dJaWaE.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50001-5867919": {
+    "item_id": "ctbids-50001-5867919",
+    "listing_url": "https://ctbids.com/estate-sale/50001/item/5867919/Vintage-Chinese-Cloisonn-Floral-Statement-Vase-Stand",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-21T8939e2/5867919_BJMUww.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -346,60 +429,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50357/item/5895591/Set-of-4-Home-Holiday-Books-Colonial-Williamsburg-Christmas-Sunset-Storage-1999-Catalog",
     "images": [
       "https://image.ctbids.com/seller/2026-11-28T15eeda/5822393_wZKZci.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50357-5895689": {
-    "item_id": "ctbids-50357-5895689",
-    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895689/LOVE-Jumbo-Soup-Mug-Pink-Yellow-Red-Hearts-Patchwork-Letters-Large-Valentine-Coffee-Cup-White",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5861165_U3vqPi.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50357-5895693": {
-    "item_id": "ctbids-50357-5895693",
-    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895693/Heart-Shaped-Clear-Glass-Vase-Heavy-Thick-Base-Tall-Floral-Display-Romantic-Home-Decor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5893826_2equ6L.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -503,33 +532,6 @@
       }
     ]
   },
-  "ctbids-50236-5879777": {
-    "item_id": "ctbids-50236-5879777",
-    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879777/1977-78-Topps-Ken-Dryden-100-1st-Team-All-Star-Montreal-Canadiens-NHL-Hockey-Card",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5879777_1fWL6p.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50236-5880383": {
     "item_id": "ctbids-50236-5880383",
     "listing_url": "https://ctbids.com/estate-sale/50236/item/5880383/Kobe-Bryant-3-Card-Lot-NBA-Hoops-Triple-Double-Upper-Deck-Lakers-Basketball-HOF",
@@ -557,15 +559,15 @@
       }
     ]
   },
-  "ctbids-48731-5793897": {
-    "item_id": "ctbids-48731-5793897",
-    "listing_url": "https://ctbids.com/estate-sale/48731/item/5793897/Vintage-Framed-Prints",
+  "ctbids-50236-5880282": {
+    "item_id": "ctbids-50236-5880282",
+    "listing_url": "https://ctbids.com/estate-sale/50236/item/5880282/1990-Legends-John-Elway-27-Denver-Broncos-Football-Trading-Card",
     "images": [
-      "https://image.ctbids.com/seller/2026-10-29T6f2b01/5793897_6G0nN6.webp"
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5726307_Gak9sx.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -573,10 +575,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 5,
+        "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -584,69 +586,15 @@
       }
     ]
   },
-  "ctbids-48731-5799814": {
-    "item_id": "ctbids-48731-5799814",
-    "listing_url": "https://ctbids.com/estate-sale/48731/item/5799814/Vintage-Horse-Bridle-Or-Harness-Ornaments",
+  "ctbids-50357-5895689": {
+    "item_id": "ctbids-50357-5895689",
+    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895689/LOVE-Jumbo-Soup-Mug-Pink-Yellow-Red-Hearts-Patchwork-Letters-Large-Valentine-Coffee-Cup-White",
     "images": [
-      "https://image.ctbids.com/seller/2026-10-31Tb2d96e/5799814_dJaWaE.webp"
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5861165_U3vqPi.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50001-5867919": {
-    "item_id": "ctbids-50001-5867919",
-    "listing_url": "https://ctbids.com/estate-sale/50001/item/5867919/Vintage-Chinese-Cloisonn-Floral-Statement-Vase-Stand",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-21T8939e2/5867919_BJMUww.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-47734-5871854": {
-    "item_id": "ctbids-47734-5871854",
-    "listing_url": "https://ctbids.com/estate-sale/47734/item/5871854/2-Asian-Figurines-Hindu-Carved-Krishna",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-21T8939e2/5871854_eiS5qd.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -657,7 +605,34 @@
         "score": 3,
         "relative_score": 0.088,
         "score_reasons": [
-          "2 bids near close (+2)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50357-5895693": {
+    "item_id": "ctbids-50357-5895693",
+    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895693/Heart-Shaped-Clear-Glass-Vase-Heavy-Thick-Base-Tall-Floral-Display-Romantic-Home-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5893826_2equ6L.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -773,11 +748,11 @@
       }
     ]
   },
-  "ctbids-50275-5885089": {
-    "item_id": "ctbids-50275-5885089",
-    "listing_url": "https://ctbids.com/estate-sale/50275/item/5885089/Volcanic-Eruption-Pictures",
+  "ctbids-50236-5879777": {
+    "item_id": "ctbids-50236-5879777",
+    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879777/1977-78-Topps-Ken-Dryden-100-1st-Team-All-Star-Montreal-Canadiens-NHL-Hockey-Card",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5885089_AnamlN.webp"
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5879777_1fWL6p.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -800,45 +775,55 @@
       }
     ]
   },
-  "285228103": {
-    "item_id": "285228103",
-    "listing_url": "https://shopgoodwill.com/item/285228103",
+  "ctbids-48731-5797987": {
+    "item_id": "ctbids-48731-5797987",
+    "listing_url": "https://ctbids.com/estate-sale/48731/item/5797987/Pair-of-Brushed-Nickel-Urn-Table-Lamps",
     "images": [
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/4dcdad3d-dd48-4200-aaa8-4bc80bf829fcwine_11091.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/b442dccf-6a8a-4682-9bd6-8015212fcd78wine_11092.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/f15b8f71-06c9-4706-89ba-9492556d7111wine_11093.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/a5d6da27-681e-4ffa-b921-4a03afaad45ewine_11094.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/d2e88536-2e17-4f95-b94f-25a78f295f03wine_11095.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/7e0627e5-62b3-4df5-b519-fa25befb8068wine_11096.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/1be658db-8e4a-4029-9576-3c56a7ccfda8wine_11097.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/1bd15f3d-2c2e-4d76-b7ce-a3c7f3b264cawine_11098.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/969faef3-6a67-413a-bc3f-ff4a89ed65f9wine_11099.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/f6064cf3-03d6-4950-a476-bc45e4ba7a20wine_110910.jpg"
+      "https://image.ctbids.com/seller/2026-11-01T19bae7/5797987_j6jowZ.webp"
     ],
-    "description": "Condition:\nScratching and scuffing on rocks and minerals from use and storage Chipping and wear on rocks from age and use\nBrand/Markings:\nRestricted for combined shipping (y/n)\n: No\nRestrictions due to: fragility, use of specialty box, lots, actual weight/dimensional weight over 20 pounds.\nStore\n: Kennewick\nAdditional Information\nItems will not be individually wrapped. If items powers on, no other functions were tested. Not professionally evaluated, tested, or serviced.\nPlease keep in mind as you bid, this item has not been professionally serviced or tested. This item is not eligible for a return or refund.\nClothing Lots: Items will not have measurements. These are donated, used items that have not been cleaned. Some wrinkling, dust, loose threads, snags, and light odors may be present. Although we have carefully looked at this item we may have missed some holes, rips, seam tears, stains or other flaws. Fur items may have imperfections obscured underneath fur, such as tears in seams. Wool items may have moth holes that have been missed.\nThis item is sold as a lot. We define a \"lot\" as two or more items sold together as one auction. Exact pieces are not accounted for. The condition of individual items varies. Not all item details will appear in the photographs.\nWe do not accept returns for any lot listings.\nPlease take this into consideration when bidding.\nAdditional Information\nThis auction is sold as a collection. The condition of individual items varies. Not all item details will appear in the photographs or listing.\nThis auction is non-returnable.\nPlease take this into consideration when bidding.\nDisclaimers\nThis is a donated, used item that has not been cleaned. Some scuffs, dents, markings, other blemishes, and light odors may be present. Although we have carefully looked at this item we may have missed some flaws may be present from age and use.\nIf you have questions about what you see in the photos, please contact us before you place a bid. There are no additional photos for this listing.",
+    "description": "",
     "score_reasons": [
-      "Opportunity term 'collection' in title (+7)",
-      "Opportunity term 'lot' in description (+2)",
-      "Opportunity term 'rocks' in title (+1)",
-      "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
-      "Shipping is calculated and not included in the price (-6)",
-      "20 lb lot has unresolved shipping cost (-4)",
-      "Base score (+5)"
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
     ],
     "hunt_scores": [
       {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 5,
-        "relative_score": 0.167,
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "Opportunity term 'collection' in title (+7)",
-          "Opportunity term 'lot' in description (+2)",
-          "Opportunity term 'rocks' in title (+1)",
-          "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
-          "Shipping is calculated and not included in the price (-6)",
-          "20 lb lot has unresolved shipping cost (-4)",
-          "Base score (+5)"
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48731-5798361": {
+    "item_id": "ctbids-48731-5798361",
+    "listing_url": "https://ctbids.com/estate-sale/48731/item/5798361/5-Bucanero-Cigar-Boxes",
+    "images": [
+      "https://image.ctbids.com/seller/2026-10-31Tb2d96e/5798361_XQCGHf.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -849,6 +834,31 @@
     "listing_url": "https://ctbids.com/estate-sale/49718/item/5815684/Handmade-Granny-Square-Crochet-Afghan-Blanket-60-X-86",
     "images": [
       "https://image.ctbids.com/seller/2026-11-04T8616ba/5815684_SXBxLH.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-47734-5871854": {
+    "item_id": "ctbids-47734-5871854",
+    "listing_url": "https://ctbids.com/estate-sale/47734/item/5871854/2-Asian-Figurines-Hindu-Carved-Krishna",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-21T8939e2/5871854_eiS5qd.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1019,6 +1029,31 @@
       }
     ]
   },
+  "ctbids-50275-5885089": {
+    "item_id": "ctbids-50275-5885089",
+    "listing_url": "https://ctbids.com/estate-sale/50275/item/5885089/Volcanic-Eruption-Pictures",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5885089_AnamlN.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-49559-5849827": {
     "item_id": "ctbids-49559-5849827",
     "listing_url": "https://ctbids.com/estate-sale/49559/item/5849827/African-Musical-Instrument-Group-with-Dakar-Senegal-1995-Lute-and-Hand-Drums",
@@ -1144,31 +1179,6 @@
       }
     ]
   },
-  "ctbids-48731-5797987": {
-    "item_id": "ctbids-48731-5797987",
-    "listing_url": "https://ctbids.com/estate-sale/48731/item/5797987/Pair-of-Brushed-Nickel-Urn-Table-Lamps",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-01T19bae7/5797987_j6jowZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50001-5871098": {
     "item_id": "ctbids-50001-5871098",
     "listing_url": "https://ctbids.com/estate-sale/50001/item/5871098/Bronze-Metal-Chinese-Archaistic-Ritual-Bell",
@@ -1194,51 +1204,45 @@
       }
     ]
   },
-  "ctbids-48731-5798361": {
-    "item_id": "ctbids-48731-5798361",
-    "listing_url": "https://ctbids.com/estate-sale/48731/item/5798361/5-Bucanero-Cigar-Boxes",
+  "285228103": {
+    "item_id": "285228103",
+    "listing_url": "https://shopgoodwill.com/item/285228103",
     "images": [
-      "https://image.ctbids.com/seller/2026-10-31Tb2d96e/5798361_XQCGHf.webp"
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/4dcdad3d-dd48-4200-aaa8-4bc80bf829fcwine_11091.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/b442dccf-6a8a-4682-9bd6-8015212fcd78wine_11092.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/f15b8f71-06c9-4706-89ba-9492556d7111wine_11093.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/a5d6da27-681e-4ffa-b921-4a03afaad45ewine_11094.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/d2e88536-2e17-4f95-b94f-25a78f295f03wine_11095.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/7e0627e5-62b3-4df5-b519-fa25befb8068wine_11096.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/1be658db-8e4a-4029-9576-3c56a7ccfda8wine_11097.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/1bd15f3d-2c2e-4d76-b7ce-a3c7f3b264cawine_11098.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/969faef3-6a67-413a-bc3f-ff4a89ed65f9wine_11099.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-11-09/f6064cf3-03d6-4950-a476-bc45e4ba7a20wine_110910.jpg"
     ],
-    "description": "",
+    "description": "Condition:\nScratching and scuffing on rocks and minerals from use and storage Chipping and wear on rocks from age and use\nBrand/Markings:\nRestricted for combined shipping (y/n)\n: No\nRestrictions due to: fragility, use of specialty box, lots, actual weight/dimensional weight over 20 pounds.\nStore\n: Kennewick\nAdditional Information\nItems will not be individually wrapped. If items powers on, no other functions were tested. Not professionally evaluated, tested, or serviced.\nPlease keep in mind as you bid, this item has not been professionally serviced or tested. This item is not eligible for a return or refund.\nClothing Lots: Items will not have measurements. These are donated, used items that have not been cleaned. Some wrinkling, dust, loose threads, snags, and light odors may be present. Although we have carefully looked at this item we may have missed some holes, rips, seam tears, stains or other flaws. Fur items may have imperfections obscured underneath fur, such as tears in seams. Wool items may have moth holes that have been missed.\nThis item is sold as a lot. We define a \"lot\" as two or more items sold together as one auction. Exact pieces are not accounted for. The condition of individual items varies. Not all item details will appear in the photographs.\nWe do not accept returns for any lot listings.\nPlease take this into consideration when bidding.\nAdditional Information\nThis auction is sold as a collection. The condition of individual items varies. Not all item details will appear in the photographs or listing.\nThis auction is non-returnable.\nPlease take this into consideration when bidding.\nDisclaimers\nThis is a donated, used item that has not been cleaned. Some scuffs, dents, markings, other blemishes, and light odors may be present. Although we have carefully looked at this item we may have missed some flaws may be present from age and use.\nIf you have questions about what you see in the photos, please contact us before you place a bid. There are no additional photos for this listing.",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'collection' in title (+7)",
+      "Opportunity term 'lot' in description (+2)",
+      "Opportunity term 'rocks' in title (+1)",
+      "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
+      "Shipping is calculated and not included in the price (-6)",
+      "20 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 5,
+        "relative_score": 0.167,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50236-5880282": {
-    "item_id": "ctbids-50236-5880282",
-    "listing_url": "https://ctbids.com/estate-sale/50236/item/5880282/1990-Legends-John-Elway-27-Denver-Broncos-Football-Trading-Card",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5726307_Gak9sx.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'collection' in title (+7)",
+          "Opportunity term 'lot' in description (+2)",
+          "Opportunity term 'rocks' in title (+1)",
+          "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
+          "Shipping is calculated and not included in the price (-6)",
+          "20 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -1463,6 +1467,40 @@
           "Shipping is calculated and not included in the price (-6)",
           "4.9 lb lot has unresolved shipping cost (-4)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "285801649": {
+    "item_id": "285801649",
+    "listing_url": "https://shopgoodwill.com/item/285801649",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/40144c59-0027-4d8e-9e08-eaa3e1e8f905on42_11291.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/4f16d8a5-027f-4c0b-aa04-2902b1fd2d51on42_11292.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/fe6203ba-eed3-448a-9628-0bad83707fa8on42_11293.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/1f3df595-d77c-46dc-941c-4281b3023038on42_11294.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/aa6a7386-8948-4acc-a7f8-cd6709460bfcon42_11295.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/15fbac82-5a9f-44ba-a1b4-ab3bc8609ebfon42_11296.jpg"
+    ],
+    "description": "Product Overview:\nThis listing includes large pieces of natural petrified wood featuring a mix of earthy brown, tan, and cream colors. The specimens exhibit visible wood grain and mineralization typical of petrified wood. The pieces are irregularly shaped and unpolished.\n\nSpecifications:\n- Material: Petrified wood\n- Color: Earthy brown, tan, cream\n- Surface: Natural texture with visible wood grain and mineralization\n- Weight: 12 lbs\n- Shape: Irregular\n- Condition: Used with rough edges and surface texture\n- Brand/Manufacturer: Unmarked",
+    "score_reasons": [
+      "Shipping is calculated and not included in the price (-6)",
+      "12 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)",
+      "Score boundary adjustment (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Shipping is calculated and not included in the price (-6)",
+          "12 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)",
+          "Score boundary adjustment (+5)"
         ],
         "matched_keywords": []
       }
