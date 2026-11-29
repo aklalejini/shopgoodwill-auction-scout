@@ -1,4 +1,49 @@
 {
+  "285784145": {
+    "item_id": "285784145",
+    "listing_url": "https://shopgoodwill.com/item/285784145",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/6fa11d1a-c10e-4df4-bd18-a294def79aefmoss_11291.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/bd610aa1-dec2-4182-81f2-91ead43b34a9moss_11292.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/d6f2e52f-767a-4637-bb28-5fab738822a6moss_11293.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/2f74f0db-96ec-48b2-b8b7-d8d12d53f597moss_11294.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-11-29/1831fe6b-c059-499b-8165-c83b5db78644moss_11295.jpg"
+    ],
+    "description": "This lot includes 5 vintage vacuum tubes from brands RCA Victor, Tung-Sol, and Zenith, all marked 'Made in U.S.A.' The tubes have glass envelopes and metal bases with 8-pin octal connectors. These tubes were commonly used in radios, amplifiers, and other electronic equipment from the mid-20th century. The tubes have not been tested.",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+6)",
+      "Opportunity term 'vintage' in title (+4)",
+      "Lower-priority term 'used' in description (-4)",
+      "Target keyword 'tung-sol' in title (+11)",
+      "Target keyword 'rca' in title (+6)",
+      "Target keyword 'zenith' in title (+5)",
+      "Shipping is calculated and not included in the price (-5)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "vintage-electron-tubes",
+        "label": "Vintage Electron Tubes",
+        "score": 28,
+        "relative_score": 0.875,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+6)",
+          "Opportunity term 'vintage' in title (+4)",
+          "Lower-priority term 'used' in description (-4)",
+          "Target keyword 'tung-sol' in title (+11)",
+          "Target keyword 'rca' in title (+6)",
+          "Target keyword 'zenith' in title (+5)",
+          "Shipping is calculated and not included in the price (-5)",
+          "Base score (+5)"
+        ],
+        "matched_keywords": [
+          "rca",
+          "tung-sol",
+          "zenith"
+        ]
+      }
+    ]
+  },
   "285266156": {
     "item_id": "285266156",
     "listing_url": "https://shopgoodwill.com/item/285266156",
@@ -126,33 +171,6 @@
       }
     ]
   },
-  "ctbids-47734-5876362": {
-    "item_id": "ctbids-47734-5876362",
-    "listing_url": "https://ctbids.com/estate-sale/47734/item/5876362/Vintage-Chinese-Porcelain-Lu-God-Of-Prosperity-Figurine",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-21T8939e2/5876362_nTiPmA.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50236-5879832": {
     "item_id": "ctbids-50236-5879832",
     "listing_url": "https://ctbids.com/estate-sale/50236/item/5879832/Honus-Wagner-32-Pittsburgh-Pirates-Baseball-Hall-of-Fame-Vintage-Trading-Card",
@@ -162,6 +180,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -169,10 +188,40 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 10,
+        "relative_score": 0.294,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-47734-5876362": {
+    "item_id": "ctbids-47734-5876362",
+    "listing_url": "https://ctbids.com/estate-sale/47734/item/5876362/Vintage-Chinese-Porcelain-Lu-God-Of-Prosperity-Figurine",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-21T8939e2/5876362_nTiPmA.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -189,6 +238,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -196,10 +246,92 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 8,
+        "relative_score": 0.235,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50357-5896199": {
+    "item_id": "ctbids-50357-5896199",
+    "listing_url": "https://ctbids.com/estate-sale/50357/item/5896199/Pair-of-Ornate-Bronze-Urn-Table-Lamps-Scrollwork-Tripod-Bases-Medallion-Details-Acorn-Finials-38",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5870335_RCXM6Q.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50357-5896206": {
+    "item_id": "ctbids-50357-5896206",
+    "listing_url": "https://ctbids.com/estate-sale/50357/item/5896206/Set-of-3-Smoky-Brown-Stemmed-Wine-Glasses-Tall-Tulip-Bowl-Mid-Century-Style-Glassware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5827857_htUfnE.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50357-5895669": {
+    "item_id": "ctbids-50357-5895669",
+    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895669/Wood-Tone-Tabletop-Picture-Frame-with-Glass",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5893797_MGIzHR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -315,6 +447,38 @@
       }
     ]
   },
+  "285282830": {
+    "item_id": "285282830",
+    "listing_url": "https://shopgoodwill.com/item/285282830",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/60c460ca-4574-4da0-b285-f45c1d13359aha05_11091.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/d61be758-cc6b-4187-bbfa-18cbfa5b4c58ha05_11092.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/490ea5d9-7a0f-4736-a00f-863681ba60dfha05_11093.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/956d5525-fca1-4b61-beca-9bb065684462ha05_11094.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/6feb53db-62e3-49c6-8847-7a5a7514f6fbha05_11095.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/4972240c-992d-4dfe-a6b0-c6c841d0e66bha05_11096.jpg"
+    ],
+    "description": "Crystalized Scapotie/Kyanite Raw Mineral Rock\nCondition appears to be Used - Good to Fair - shows light to moderate signs of wear.\nThis item measures approximately 4\" x 2\" x 4\".\nAdditional Details\n: As-is. Mineral composition/names have NOT been authenticated or verified.\nUsed items Disclaimer:\nAll items are\nUSED\nunless otherwise noted. All items are sold\nAS FOUND\nand\nAS IS\n. We describe our items to the best of our ability however we are not experts in any field. All measurements are approximate.\nSigns of wear may include marks, scratches, scuffs, dirt, and other signs of use.",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 3,
+        "relative_score": 0.1,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "278125989": {
     "item_id": "278125989",
     "listing_url": "https://shopgoodwill.com/item/278125989",
@@ -365,6 +529,33 @@
       }
     ]
   },
+  "ctbids-50236-5879664": {
+    "item_id": "ctbids-50236-5879664",
+    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879664/1980-Topps-John-Stallworth-130-AFC-All-Pro-Steelers-BVG-5-5-Excellent",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5565136_FTkEAt.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-48731-5797981": {
     "item_id": "ctbids-48731-5797981",
     "listing_url": "https://ctbids.com/estate-sale/48731/item/5797981/Lot-of-Christmas-Lights",
@@ -385,6 +576,114 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49593-5813237": {
+    "item_id": "ctbids-49593-5813237",
+    "listing_url": "https://ctbids.com/estate-sale/49593/item/5813237/White-Star-luggage-case",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-04T8616ba/5813237_5sQtwT.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49400-5774200": {
+    "item_id": "ctbids-49400-5774200",
+    "listing_url": "https://ctbids.com/estate-sale/49400/item/5774200/2-Framed-Art-Prints",
+    "images": [
+      "https://image.ctbids.com/seller/2026-10-24Taf395c/5774200_RIbkSh.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49593-5818510": {
+    "item_id": "ctbids-49593-5818510",
+    "listing_url": "https://ctbids.com/estate-sale/49593/item/5818510/Wall-Plaques-Plates",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-05Tc85059/5818510_VHfwSl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50236-5879824": {
+    "item_id": "ctbids-50236-5879824",
+    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879824/2017-Sage-HIT-Premier-Draft-Patrick-Mahomes-II-5-Rookie-Card-RC-Texas-Tech-QB",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5879824_ohK3yE.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -424,136 +723,11 @@
       }
     ]
   },
-  "ctbids-50357-5896199": {
-    "item_id": "ctbids-50357-5896199",
-    "listing_url": "https://ctbids.com/estate-sale/50357/item/5896199/Pair-of-Ornate-Bronze-Urn-Table-Lamps-Scrollwork-Tripod-Bases-Medallion-Details-Acorn-Finials-38",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5870335_RCXM6Q.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50357-5896206": {
-    "item_id": "ctbids-50357-5896206",
-    "listing_url": "https://ctbids.com/estate-sale/50357/item/5896206/Set-of-3-Smoky-Brown-Stemmed-Wine-Glasses-Tall-Tulip-Bowl-Mid-Century-Style-Glassware",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5827857_htUfnE.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-47734-5876417": {
     "item_id": "ctbids-47734-5876417",
     "listing_url": "https://ctbids.com/estate-sale/47734/item/5876417/Murano-Glass-Peach",
     "images": [
       "https://image.ctbids.com/seller/2026-11-21T8939e2/5876417_TRbh08.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50357-5895669": {
-    "item_id": "ctbids-50357-5895669",
-    "listing_url": "https://ctbids.com/estate-sale/50357/item/5895669/Wood-Tone-Tabletop-Picture-Frame-with-Glass",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5893797_MGIzHR.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49593-5813237": {
-    "item_id": "ctbids-49593-5813237",
-    "listing_url": "https://ctbids.com/estate-sale/49593/item/5813237/White-Star-luggage-case",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-04T8616ba/5813237_5sQtwT.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49400-5774200": {
-    "item_id": "ctbids-49400-5774200",
-    "listing_url": "https://ctbids.com/estate-sale/49400/item/5774200/2-Framed-Art-Prints",
-    "images": [
-      "https://image.ctbids.com/seller/2026-10-24Taf395c/5774200_RIbkSh.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -599,31 +773,6 @@
       }
     ]
   },
-  "ctbids-49593-5818510": {
-    "item_id": "ctbids-49593-5818510",
-    "listing_url": "https://ctbids.com/estate-sale/49593/item/5818510/Wall-Plaques-Plates",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-05Tc85059/5818510_VHfwSl.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50001-5862292": {
     "item_id": "ctbids-50001-5862292",
     "listing_url": "https://ctbids.com/estate-sale/50001/item/5862292/Baccarat-Crystal-Loving-Swans",
@@ -649,61 +798,11 @@
       }
     ]
   },
-  "ctbids-50236-5879824": {
-    "item_id": "ctbids-50236-5879824",
-    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879824/2017-Sage-HIT-Premier-Draft-Patrick-Mahomes-II-5-Rookie-Card-RC-Texas-Tech-QB",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5879824_ohK3yE.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-49410-5761976": {
     "item_id": "ctbids-49410-5761976",
     "listing_url": "https://ctbids.com/estate-sale/49410/item/5761976/10k-Rings-With-Stones-Size-3-5-6-5",
     "images": [
       "https://image.ctbids.com/seller/2026-10-21Td3ca70/5761976_yED4FB.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50236-5879664": {
-    "item_id": "ctbids-50236-5879664",
-    "listing_url": "https://ctbids.com/estate-sale/50236/item/5879664/1980-Topps-John-Stallworth-130-AFC-All-Pro-Steelers-BVG-5-5-Excellent",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5565136_FTkEAt.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1019,38 +1118,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "285282830": {
-    "item_id": "285282830",
-    "listing_url": "https://shopgoodwill.com/item/285282830",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/60c460ca-4574-4da0-b285-f45c1d13359aha05_11091.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/d61be758-cc6b-4187-bbfa-18cbfa5b4c58ha05_11092.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/490ea5d9-7a0f-4736-a00f-863681ba60dfha05_11093.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/956d5525-fca1-4b61-beca-9bb065684462ha05_11094.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/6feb53db-62e3-49c6-8847-7a5a7514f6fbha05_11095.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/4972240c-992d-4dfe-a6b0-c6c841d0e66bha05_11096.jpg"
-    ],
-    "description": "Crystalized Scapotie/Kyanite Raw Mineral Rock\nCondition appears to be Used - Good to Fair - shows light to moderate signs of wear.\nThis item measures approximately 4\" x 2\" x 4\".\nAdditional Details\n: As-is. Mineral composition/names have NOT been authenticated or verified.\nUsed items Disclaimer:\nAll items are\nUSED\nunless otherwise noted. All items are sold\nAS FOUND\nand\nAS IS\n. We describe our items to the best of our ability however we are not experts in any field. All measurements are approximate.\nSigns of wear may include marks, scratches, scuffs, dirt, and other signs of use.",
-    "score_reasons": [
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+1)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+1)"
         ],
         "matched_keywords": []
       }
