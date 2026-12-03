@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T04:22:07.094364+00:00",
-  "active_count": 2480,
-  "high_priority_count": 34,
+  "generated_at": "2026-12-03T04:54:52.032877+00:00",
+  "active_count": 2417,
+  "high_priority_count": 24,
   "archived_count": 1000,
   "search_failures": [
     "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 87,
-  "relevance_filtered_count": 714,
-  "potentially_high_value_count": 34,
+  "detail_requests_completed": 126,
+  "relevance_filtered_count": 704,
+  "potentially_high_value_count": 24,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 69
+    "images_processed": 72
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -24,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 400,
-      "detail_requests_attempted": 67
+      "active_count": 417,
+      "detail_requests_attempted": 106
     },
     {
       "id": "gsa-auctions",
@@ -42,7 +42,7 @@
     {
       "id": "ctbids",
       "label": "CTBids",
-      "active_count": 2080,
+      "active_count": 2000,
       "detail_requests_attempted": 20
     }
   ],
@@ -50,32 +50,32 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 296
+      "active_count": 294
     },
     {
       "id": "sealed-vintage-media",
       "label": "Sealed Vintage Media",
-      "active_count": 10
+      "active_count": 8
     },
     {
       "id": "vintage-electron-tubes",
       "label": "Vintage Electron Tubes",
-      "active_count": 13
+      "active_count": 15
     },
     {
       "id": "vintage-pens",
       "label": "Vintage Pens",
-      "active_count": 57
+      "active_count": 42
     },
     {
       "id": "estate-tobacco-pipes",
       "label": "Estate Tobacco Pipes",
-      "active_count": 34
+      "active_count": 41
     },
     {
       "id": "glass-insulators",
       "label": "Glass Insulators",
-      "active_count": 28
+      "active_count": 30
     },
     {
       "id": "local-government-surplus",
@@ -85,7 +85,7 @@
     {
       "id": "local-estate-auctions",
       "label": "CTBids Estate Auctions",
-      "active_count": 2080
+      "active_count": 2000
     }
   ],
   "browser_feed": {
