@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T05:54:10.255337+00:00",
-  "active_count": 2440,
-  "high_priority_count": 26,
+  "generated_at": "2026-12-04T14:43:52.801863+00:00",
+  "active_count": 2449,
+  "high_priority_count": 27,
   "archived_count": 1000,
   "search_failures": [
     "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 94,
-  "relevance_filtered_count": 712,
-  "potentially_high_value_count": 26,
+  "detail_requests_completed": 31,
+  "relevance_filtered_count": 698,
+  "potentially_high_value_count": 27,
   "ocr": {
     "available": true,
     "listings_processed": 12,
@@ -24,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 440,
-      "detail_requests_attempted": 74
+      "active_count": 449,
+      "detail_requests_attempted": 11
     },
     {
       "id": "gsa-auctions",
@@ -50,12 +50,12 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 311
+      "active_count": 316
     },
     {
       "id": "sealed-vintage-media",
       "label": "Sealed Vintage Media",
-      "active_count": 9
+      "active_count": 13
     },
     {
       "id": "vintage-electron-tubes",

@@ -78,6 +78,45 @@
       }
     ]
   },
+  "286392924": {
+    "item_id": "286392924",
+    "listing_url": "https://shopgoodwill.com/item/286392924",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/136/Items/2026-12-04/7771fa63-9fdb-4e2f-8023-0895bcdf45bfnjpa_12041.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/136/Items/2026-12-04/7c003e32-690b-4f31-99d3-ed348f03a16fnjpa_12042.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/136/Items/2026-12-04/fd9e4c96-ddef-4bd0-846d-7ebda9acb15fnjpa_12043.jpg"
+    ],
+    "description": "Maxell UR 90 Blank Audio Cassettes\nLot of 4 Audio Tapes\nPosition IEC Type I Normal Bias, 90 Minutes\nThis lot of four Maxell UR 90 audio cassette tapes features the iconic \"Blown Away\" artwork packaging. Renowned for consistent quality and low-noise performance, the UR series is engineered for reliable everyday audio and voice recording. Each cassette provides up to 90 minutes of total recording time (45 minutes per side) and is compatible with standard Type I cassette decks and portable players.\nLot includes four (4) individual Maxell UR 90 blank cassette tapes\nNormal Bias Position IEC Type I magnetic tape formulation\n90 minutes total recording capacity (135 meters / 45 minutes per side)\nEach tape is factory sealed in original manufacturer shrink wrap with individual protective case\nCondition:\nAll four cassette tapes are brand new and factory sealed in their original cellophane packaging. Wrappers are intact with minimal shelf wear. No tears, punctures, or breaks observed in the plastic wrap.",
+    "score_reasons": [
+      "Opportunity term 'factory sealed' in description (+18)",
+      "Opportunity term 'sealed' in title (+6)",
+      "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
+      "Opportunity term cap limited keyword stacking; effective contributions are shown",
+      "Target keyword 'maxell' in title (+5)",
+      "Shipping is calculated and not included in the price (-3)",
+      "Base score (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "sealed-vintage-media",
+        "label": "Sealed Vintage Media",
+        "score": 30,
+        "relative_score": 0.833,
+        "score_reasons": [
+          "Opportunity term 'factory sealed' in description (+18)",
+          "Opportunity term 'sealed' in title (+6)",
+          "Only the top 3 opportunity term matches count; 1 weaker overlap(s) ignored",
+          "Opportunity term cap limited keyword stacking; effective contributions are shown",
+          "Target keyword 'maxell' in title (+5)",
+          "Shipping is calculated and not included in the price (-3)",
+          "Base score (+4)"
+        ],
+        "matched_keywords": [
+          "maxell"
+        ]
+      }
+    ]
+  },
   "285539065": {
     "item_id": "285539065",
     "listing_url": "https://shopgoodwill.com/item/285539065",
@@ -92,6 +131,7 @@
     "score_reasons": [
       "Opportunity term 'collection' in description (+7)",
       "Target keyword 'tourmaline' in title (+10)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -99,11 +139,12 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 16,
-        "relative_score": 0.533,
+        "score": 20,
+        "relative_score": 0.667,
         "score_reasons": [
           "Opportunity term 'collection' in description (+7)",
           "Target keyword 'tourmaline' in title (+10)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -147,7 +188,7 @@
     "item_id": "ctbids-50380-5900856",
     "listing_url": "https://ctbids.com/estate-sale/50380/item/5900856/c1960s-Frankoma-Art-Pottery-833-Syrup-Honey-Jug-w-Cork-Stopper-Oklahoma-USA",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900856_Fjx3J6.webp"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900856_hKKKsx.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -170,6 +211,35 @@
       }
     ]
   },
+  "ctbids-50494-5914680": {
+    "item_id": "ctbids-50494-5914680",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914680/Vintage-1992-Long-John-Silver-s-Santa-Maria-Columbus-Voyage-Glass-Beer-Mug",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5890829_HhajnU.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50096-5884003": {
     "item_id": "ctbids-50096-5884003",
     "listing_url": "https://ctbids.com/estate-sale/50096/item/5884003/Mixed-Collection-Of-African-Dolls-Mattel-Barbie-Bride-1992-Olmec-Toys-Couple-Plastic-Softbody",
@@ -179,6 +249,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -186,10 +257,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
+        "score": 9,
+        "relative_score": 0.265,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -206,6 +278,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -213,10 +286,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 8,
+        "relative_score": 0.235,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -224,15 +298,15 @@
       }
     ]
   },
-  "ctbids-50494-5914680": {
-    "item_id": "ctbids-50494-5914680",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914680/Vintage-1992-Long-John-Silver-s-Santa-Maria-Columbus-Voyage-Glass-Beer-Mug",
+  "ctbids-45651-5896007": {
+    "item_id": "ctbids-45651-5896007",
+    "listing_url": "https://ctbids.com/estate-sale/45651/item/5896007/North-Coast-Trading-Cribbage-Board-Etched-Lighthouse-Scene-Cream-4-Wood-Pegs-Instruction-Sheet",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5890829_HhajnU.webp"
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5896007_z4A5Gb.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -240,12 +314,209 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 5,
+        "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45651-5894418": {
+    "item_id": "ctbids-45651-5894418",
+    "listing_url": "https://ctbids.com/estate-sale/45651/item/5894418/Simple-Works-by-Chris-Crouch-and-Susan-Drake-Hardcover-with-Dust-Jacket-Simple-Ideas-for-Life",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-27T27736b/5894418_JxSF8J.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45651-5895896": {
+    "item_id": "ctbids-45651-5895896",
+    "listing_url": "https://ctbids.com/estate-sale/45651/item/5895896/The-Hideaway-Grill-Cave-Creek-AZ-Long-Sleeve-Tee-Hanes-Heavyweight-Adult-M-Black-Orange-Graphics",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5895896_zgkpZO.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50494-5918866": {
+    "item_id": "ctbids-50494-5918866",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5918866/Chevrolet-Los-Angeles-1966-Annual-Outing-Old-Fashioned-Glass-Frosted-Blue-Print-Gold-Trim",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5918866_xo0DGQ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50494-5914643": {
+    "item_id": "ctbids-50494-5914643",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914643/Set-of-4-French-Style-Paneled-Glass-Jam-Jars-3-Red-Snap-Lids-500-and-375-ml-Kitchen-Storage",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5893806_o5MaR4.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50494-5914700": {
+    "item_id": "ctbids-50494-5914700",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914700/Dark-Bronze-Table-Lamp-Base-with-Sculpted-Baluster-Stem-Brass-Harness-Inline-Switch-23-in",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5870332_s2bs5i.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50494-5914786": {
+    "item_id": "ctbids-50494-5914786",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914786/Ornate-White-Easel-Back-Tabletop-Picture-Frame",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5906213_zvj0yw.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "285800658": {
+    "item_id": "285800658",
+    "listing_url": "https://shopgoodwill.com/item/285800658",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/9ea08121-3072-4855-aa82-c69e59a8603cha05_11091.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/86a18144-d520-435e-984a-56c479c4e7d9ha05_11092.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/31cdb9ce-3452-4d8c-a156-be91c2166a3eha05_11093.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/fd688ed4-bfaf-413d-865f-0916061248d3ha05_11094.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/707a514e-7ef0-4077-b7bb-6a09a809d939ha05_11095.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/680c23a9-8d29-4411-ac10-b60adf8569e4ha05_11096.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/9ee9b217-f400-4ac8-a7b8-30f8a8953ecbha05_11097.jpg"
+    ],
+    "description": "Unsorted Amethyst/Howlite/Shungite/Aventurine Tumbled Rock Lot\nCondition appears to be Used - Good to Fair - shows light to moderate signs of wear.\nThis item measures approximately 5\" x 3\" x 2\".\nAdditional Details\n: As-is. Mineral composition/names have NOT been authenticated or verified.\nUsed items Disclaimer:\nAll items are\nUSED\nunless otherwise noted. All items are sold\nAS FOUND\nand\nAS IS\n. We describe our items to the best of our ability however we are not experts in any field. All measurements are approximate.\nSigns of wear may include marks, scratches, scuffs, dirt, and other signs of use.",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+2)",
+      "1 bid near close (+2)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 3,
+        "relative_score": 0.1,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+2)",
+          "1 bid near close (+2)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -285,6 +556,114 @@
           "Lower-priority term 'tumbled stones' in description (-10)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50206-5898121": {
+    "item_id": "ctbids-50206-5898121",
+    "listing_url": "https://ctbids.com/estate-sale/50206/item/5898121/Pair-Of-Framed-Rosslyn-Chapel-Prints-Gothic-Interiors",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5898121_rd6ONz.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45651-5895918": {
+    "item_id": "ctbids-45651-5895918",
+    "listing_url": "https://ctbids.com/estate-sale/45651/item/5895918/Colorado-Clothing-Women-s-Sherpa-Fleece-Vest-Size-Large-Cream-Tan-Zip-Front-Mock-Neck-Quilted-L",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-28T15eeda/5895918_tcoriS.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50193-5883088": {
+    "item_id": "ctbids-50193-5883088",
+    "listing_url": "https://ctbids.com/estate-sale/50193/item/5883088/Sewing-Accoutrements",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5883088_MjB5pf.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50266-5899308": {
+    "item_id": "ctbids-50266-5899308",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899308/Signed-c1970s-Tonala-Mexican-Folk-Art-Stoneware-Pitcher-Vase-Bird-Blue-Flowers",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899308_sReNOK.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -342,61 +721,11 @@
       }
     ]
   },
-  "ctbids-45651-5896007": {
-    "item_id": "ctbids-45651-5896007",
-    "listing_url": "https://ctbids.com/estate-sale/45651/item/5896007/North-Coast-Trading-Cribbage-Board-Etched-Lighthouse-Scene-Cream-4-Wood-Pegs-Instruction-Sheet",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5896007_z4A5Gb.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50206-5898106": {
     "item_id": "ctbids-50206-5898106",
     "listing_url": "https://ctbids.com/estate-sale/50206/item/5898106/Assorted-White-Ivory-Table-Linens-With-Floral-Lace-And-Cutwork",
     "images": [
       "https://image.ctbids.com/seller/2026-11-30T0afca8/5898106_9CbUo2.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50206-5898121": {
-    "item_id": "ctbids-50206-5898121",
-    "listing_url": "https://ctbids.com/estate-sale/50206/item/5898121/Pair-Of-Framed-Rosslyn-Chapel-Prints-Gothic-Interiors",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5898121_rd6ONz.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -442,61 +771,11 @@
       }
     ]
   },
-  "ctbids-45651-5894418": {
-    "item_id": "ctbids-45651-5894418",
-    "listing_url": "https://ctbids.com/estate-sale/45651/item/5894418/Simple-Works-by-Chris-Crouch-and-Susan-Drake-Hardcover-with-Dust-Jacket-Simple-Ideas-for-Life",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-27T27736b/5894418_JxSF8J.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-49916-5848355": {
     "item_id": "ctbids-49916-5848355",
     "listing_url": "https://ctbids.com/estate-sale/49916/item/5848355/HOKA-Arahi-7-Women-s-Running-Shoes-Size-9B-in-Box-New-Barefoot-Walking-Shoes-Size-41",
     "images": [
       "https://image.ctbids.com/seller/2026-11-27T27736b/5848355_WKepwO.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-45651-5895896": {
-    "item_id": "ctbids-45651-5895896",
-    "listing_url": "https://ctbids.com/estate-sale/45651/item/5895896/The-Hideaway-Grill-Cave-Creek-AZ-Long-Sleeve-Tee-Hanes-Heavyweight-Adult-M-Black-Orange-Graphics",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5895896_zgkpZO.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -542,56 +821,6 @@
       }
     ]
   },
-  "ctbids-45651-5895918": {
-    "item_id": "ctbids-45651-5895918",
-    "listing_url": "https://ctbids.com/estate-sale/45651/item/5895918/Colorado-Clothing-Women-s-Sherpa-Fleece-Vest-Size-Large-Cream-Tan-Zip-Front-Mock-Neck-Quilted-L",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-28T15eeda/5895918_tcoriS.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50494-5918866": {
-    "item_id": "ctbids-50494-5918866",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5918866/Chevrolet-Los-Angeles-1966-Annual-Outing-Old-Fashioned-Glass-Frosted-Blue-Print-Gold-Trim",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5918866_xo0DGQ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50096-5864084": {
     "item_id": "ctbids-50096-5864084",
     "listing_url": "https://ctbids.com/estate-sale/50096/item/5864084/Mid-century-Starburst-Brooch-Pin-Atomic-Flair",
@@ -617,136 +846,11 @@
       }
     ]
   },
-  "ctbids-50494-5914643": {
-    "item_id": "ctbids-50494-5914643",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914643/Set-of-4-French-Style-Paneled-Glass-Jam-Jars-3-Red-Snap-Lids-500-and-375-ml-Kitchen-Storage",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5893806_o5MaR4.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50494-5914700": {
-    "item_id": "ctbids-50494-5914700",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914700/Dark-Bronze-Table-Lamp-Base-with-Sculpted-Baluster-Stem-Brass-Harness-Inline-Switch-23-in",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5870332_s2bs5i.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50494-5914786": {
-    "item_id": "ctbids-50494-5914786",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914786/Ornate-White-Easel-Back-Tabletop-Picture-Frame",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5906213_zvj0yw.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50193-5883088": {
-    "item_id": "ctbids-50193-5883088",
-    "listing_url": "https://ctbids.com/estate-sale/50193/item/5883088/Sewing-Accoutrements",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5883088_MjB5pf.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50266-5899308": {
-    "item_id": "ctbids-50266-5899308",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899308/Signed-c1970s-Tonala-Mexican-Folk-Art-Stoneware-Pitcher-Vase-Bird-Blue-Flowers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5899308_NZ0Zv1.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50266-5900905": {
     "item_id": "ctbids-50266-5900905",
     "listing_url": "https://ctbids.com/estate-sale/50266/item/5900905/Hammered-Gold-Tone-Cabochon-Button-Earrings",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5900905_QIvBXt.webp"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900905_cGEQgu.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -771,7 +875,7 @@
     "item_id": "ctbids-50266-5900910",
     "listing_url": "https://ctbids.com/estate-sale/50266/item/5900910/Vtg-Artisan-Poured-Marbled-Amber-Lucite-Gold-Leaf-Textured-Diamond-Shaped-Large-Clip-On-Earrings",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5900910_qyPb6o.webp"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900910_MiNBjk.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -796,7 +900,7 @@
     "item_id": "ctbids-50266-5902068",
     "listing_url": "https://ctbids.com/estate-sale/50266/item/5902068/Vtg-Boho-Gold-Tone-Speckled-Yellow-Acrylic-Bead-Sunburst-Pendant-Tassel-Drop-Necklace",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5902068_Wn6DLf.webp"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5902068_Dwa3yZ.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -846,7 +950,7 @@
     "item_id": "ctbids-50266-5899069",
     "listing_url": "https://ctbids.com/estate-sale/50266/item/5899069/Beautiful-Vtg-80s-Green-Abalone-Shell-Inlay-Gold-Tone-Double-Square-Drop-Earrings",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5899069_rNyCfh.webp"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899069_Be7n1O.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -862,39 +966,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "285800658": {
-    "item_id": "285800658",
-    "listing_url": "https://shopgoodwill.com/item/285800658",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/9ea08121-3072-4855-aa82-c69e59a8603cha05_11091.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/86a18144-d520-435e-984a-56c479c4e7d9ha05_11092.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/31cdb9ce-3452-4d8c-a156-be91c2166a3eha05_11093.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/fd688ed4-bfaf-413d-865f-0916061248d3ha05_11094.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/707a514e-7ef0-4077-b7bb-6a09a809d939ha05_11095.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/680c23a9-8d29-4411-ac10-b60adf8569e4ha05_11096.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/50/Items/2026-11-09/9ee9b217-f400-4ac8-a7b8-30f8a8953ecbha05_11097.jpg"
-    ],
-    "description": "Unsorted Amethyst/Howlite/Shungite/Aventurine Tumbled Rock Lot\nCondition appears to be Used - Good to Fair - shows light to moderate signs of wear.\nThis item measures approximately 5\" x 3\" x 2\".\nAdditional Details\n: As-is. Mineral composition/names have NOT been authenticated or verified.\nUsed items Disclaimer:\nAll items are\nUSED\nunless otherwise noted. All items are sold\nAS FOUND\nand\nAS IS\n. We describe our items to the best of our ability however we are not experts in any field. All measurements are approximate.\nSigns of wear may include marks, scratches, scuffs, dirt, and other signs of use.",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+2)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 1,
-        "relative_score": 0.033,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+2)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
         ],
         "matched_keywords": []
       }
