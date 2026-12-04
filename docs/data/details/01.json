@@ -1,4 +1,51 @@
 {
+  "286419640": {
+    "item_id": "286419640",
+    "listing_url": "https://shopgoodwill.com/item/286419640",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/658224ae-15ef-4f1c-ba74-969f4ada9893inas_12041.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/f57046a6-3969-460c-bea7-717ff740ff4einas_12042.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/dd9d5467-0ce1-48c5-8e8d-ccfcf6ccf0a2inas_12043.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/b42f3141-e2df-4681-a517-05fb3eae1bfdinas_12044.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/5b2c8ab9-9890-407f-bb22-eb5723609613inas_12045.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/94e3e52e-eb56-42f5-bf63-b7de541413b2inas_12046.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/2/Item/2026-12-04/7aac66f9-afbb-412b-8381-a8fcb646ca06inas_12047.jpg"
+    ],
+    "description": "This listing includes six Maxell XL II 90-minute blank audio cassette tapes. Each tape is IEC Type II (High/CrO2) with high resonance damping mechanisms for wide dynamic range and low distortion. The tapes come in original sealed gold and black packaging, marked 135m/440ft. They are labeled ideal for CD quality audio recording. Items are sealed and were not tested, sold as is.",
+    "score_reasons": [
+      "Opportunity term 'sealed' in title (+12)",
+      "Lower-priority term 'as is' in description (-3)",
+      "Target keyword 'type ii' in title (+8)",
+      "Target keyword 'xl ii' in title (+8)",
+      "Target keyword 'maxell' in title (+5)",
+      "High-value signal 'maxell xl ii' in title (+12)",
+      "Shipping is calculated and not included in the price (-3)",
+      "Base score (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "sealed-vintage-media",
+        "label": "Sealed Vintage Media",
+        "score": 43,
+        "relative_score": 1.194,
+        "score_reasons": [
+          "Opportunity term 'sealed' in title (+12)",
+          "Lower-priority term 'as is' in description (-3)",
+          "Target keyword 'type ii' in title (+8)",
+          "Target keyword 'xl ii' in title (+8)",
+          "Target keyword 'maxell' in title (+5)",
+          "High-value signal 'maxell xl ii' in title (+12)",
+          "Shipping is calculated and not included in the price (-3)",
+          "Base score (+4)"
+        ],
+        "matched_keywords": [
+          "maxell",
+          "type ii",
+          "xl ii"
+        ]
+      }
+    ]
+  },
   "ctbids-50266-5899295": {
     "item_id": "ctbids-50266-5899295",
     "listing_url": "https://ctbids.com/estate-sale/50266/item/5899295/Vtg-Tiffany-Style-Stained-Glass-Mini-Fairy-Lamp-Votive-Candle-Holder-w-Ornate-Relief-Bronze-Base",
@@ -73,33 +120,6 @@
       }
     ]
   },
-  "ctbids-50380-5900867": {
-    "item_id": "ctbids-50380-5900867",
-    "listing_url": "https://ctbids.com/estate-sale/50380/item/5900867/Vtg-Hand-Painted-Celestial-Sun-Moon-Face-Ceramic-Studio-Art-Pottery-Wall-Plaque",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900867_Nkn4XR.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "High-value signal 'art pottery' in title (+14)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 15,
-        "relative_score": 0.441,
-        "score_reasons": [
-          "High-value signal 'art pottery' in title (+14)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50494-5914795": {
     "item_id": "ctbids-50494-5914795",
     "listing_url": "https://ctbids.com/estate-sale/50494/item/5914795/Elizabeth-Gray-Royal-Rose-Lace-Valance-Creamy-Vanilla-80-x-12-in-Sealed-Package",
@@ -122,6 +142,33 @@
         "score_reasons": [
           "Opportunity term 'sealed' in title (+6)",
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50380-5900867": {
+    "item_id": "ctbids-50380-5900867",
+    "listing_url": "https://ctbids.com/estate-sale/50380/item/5900867/Vtg-Hand-Painted-Celestial-Sun-Moon-Face-Ceramic-Studio-Art-Pottery-Wall-Plaque",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5900867_Nkn4XR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "High-value signal 'art pottery' in title (+14)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 15,
+        "relative_score": 0.441,
+        "score_reasons": [
+          "High-value signal 'art pottery' in title (+14)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -164,16 +211,15 @@
       }
     ]
   },
-  "ctbids-50494-5914554": {
-    "item_id": "ctbids-50494-5914554",
-    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914554/Vintage-Amber-Depression-Glass-Floral-Starburst-Dinner-Plate-Scroll-Pattern",
+  "ctbids-50206-5880086": {
+    "item_id": "ctbids-50206-5880086",
+    "listing_url": "https://ctbids.com/estate-sale/50206/item/5880086/Collection-Of-4-Prints-Of-Historic-Military-Events",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5394621_2qLd3E.webp"
+      "https://image.ctbids.com/seller/2026-11-22T087cc9/5880086_6pkOjG.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "0 bids near close (+4)",
+      "Opportunity term 'collection' in title (+6)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -181,11 +227,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 10,
-        "relative_score": 0.294,
+        "score": 7,
+        "relative_score": 0.206,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "0 bids near close (+4)",
+          "Opportunity term 'collection' in title (+6)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -198,6 +243,35 @@
     "listing_url": "https://ctbids.com/estate-sale/50096/item/5870202/Santa-Claus-Christmas-Double-Jigger-Shot-Metal-Cup-Vintage-Kris-Kringle-Silver-Tone",
     "images": [
       "https://image.ctbids.com/seller/2026-11-19T4be6c0/5870202_NQKfpq.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50494-5914554": {
+    "item_id": "ctbids-50494-5914554",
+    "listing_url": "https://ctbids.com/estate-sale/50494/item/5914554/Vintage-Amber-Depression-Glass-Floral-Starburst-Dinner-Plate-Scroll-Pattern",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5394621_2qLd3E.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -251,28 +325,31 @@
       }
     ]
   },
-  "ctbids-50206-5880086": {
-    "item_id": "ctbids-50206-5880086",
-    "listing_url": "https://ctbids.com/estate-sale/50206/item/5880086/Collection-Of-4-Prints-Of-Historic-Military-Events",
+  "286423616": {
+    "item_id": "286423616",
+    "listing_url": "https://shopgoodwill.com/item/286423616",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-22T087cc9/5880086_6pkOjG.webp"
+      "https://shopgoodwillimages.azureedge.net/production/68/Items/2026-11-19/f3f2e0ab-2227-4099-919a-d9b7630babd4ca26_11191.png",
+      "https://shopgoodwillimages.azureedge.net/production/68/Items/2026-11-19/f3f2e0ab-2227-4099-919a-d9b7630babd4ca26_11192.png"
     ],
-    "description": "",
+    "description": "Title:\nVintage Avon Ultra Crystal Collection perfume and soap set\nManufacturer: Avon\nCondition: like new, boxes have wear\nDimensions: various\nSTORE# shop",
     "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'collection' in title (+7)",
+      "Opportunity term 'vintage' in title (+5)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 11,
+        "relative_score": 0.367,
         "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'collection' in title (+7)",
+          "Opportunity term 'vintage' in title (+5)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -327,35 +404,6 @@
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
           "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50096-5874019": {
-    "item_id": "ctbids-50096-5874019",
-    "listing_url": "https://ctbids.com/estate-sale/50096/item/5874019/Acrylic-Paperweight-Lot-Seahorse-Shells-Flower-Fish",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-20T6a80bb/5874019_idbKdN.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -444,33 +492,6 @@
       }
     ]
   },
-  "ctbids-45651-5854816": {
-    "item_id": "ctbids-45651-5854816",
-    "listing_url": "https://ctbids.com/estate-sale/45651/item/5854816/40-oz-Insulated-Stainless-Steel-Tumbler-with-Handle-Navy-Blue-Straw-Lid-BPA-Free-Etched-Logo",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-15T3beb48/5854816_Bh7pn7.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-45651-5895971": {
     "item_id": "ctbids-45651-5895971",
     "listing_url": "https://ctbids.com/estate-sale/45651/item/5895971/Kauai-Made-Triangular-Glass-Candle-Holder-Handcrafted-Sea-Glass-Seashells-Sand-Beach-Decor",
@@ -518,6 +539,33 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50096-5874019": {
+    "item_id": "ctbids-50096-5874019",
+    "listing_url": "https://ctbids.com/estate-sale/50096/item/5874019/Acrylic-Paperweight-Lot-Seahorse-Shells-Flower-Fish",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-20T6a80bb/5874019_idbKdN.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -660,11 +708,11 @@
       }
     ]
   },
-  "ctbids-50266-5890525": {
-    "item_id": "ctbids-50266-5890525",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5890525/Retro-Vtg-Olive-Military-Green-Zigzag-Squiggle-Lightning-Bolt-Post-Earrings",
+  "ctbids-50266-5898535": {
+    "item_id": "ctbids-50266-5898535",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5898535/Vtg-2004-North-Pole-Patriot-Santa-Claus-Other-Police-Patriotic-Themed-Ornaments-3",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5890525_yBDQGV.webp"
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5855870_8wMWeB.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -687,11 +735,11 @@
       }
     ]
   },
-  "ctbids-50266-5899758": {
-    "item_id": "ctbids-50266-5899758",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899758/Vtg-Handmade-Boho-Tribal-Carved-Cream-Bead-Black-Gemstone-Double-Layered-Chip-Bead-Necklace",
+  "ctbids-50266-5898557": {
+    "item_id": "ctbids-50266-5898557",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5898557/Vtg-Capezio-Puffy-Rib-Link-Gold-Tone-Rectangular-Quartz-Ladies-Bracelet-Watch",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899758_6L62av.webp"
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5881840_FKUN7w.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -714,15 +762,15 @@
       }
     ]
   },
-  "ctbids-49916-5916842": {
-    "item_id": "ctbids-49916-5916842",
-    "listing_url": "https://ctbids.com/estate-sale/49916/item/5916842/Retro-Wood-Bluetooth-Music-Center-Turntable-CD-Cassette-AM-FM-Radio",
+  "ctbids-45651-5854816": {
+    "item_id": "ctbids-45651-5854816",
+    "listing_url": "https://ctbids.com/estate-sale/45651/item/5854816/40-oz-Insulated-Stainless-Steel-Tumbler-with-Handle-Navy-Blue-Straw-Lid-BPA-Free-Etched-Logo",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5916842_LJkV6b.webp"
+      "https://image.ctbids.com/seller/2026-11-15T3beb48/5854816_Bh7pn7.webp"
     ],
     "description": "",
     "score_reasons": [
-      "2 bids near close (+2)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -733,7 +781,7 @@
         "score": 3,
         "relative_score": 0.088,
         "score_reasons": [
-          "2 bids near close (+2)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -768,35 +816,134 @@
       }
     ]
   },
-  "286251920": {
-    "item_id": "286251920",
-    "listing_url": "https://shopgoodwill.com/item/286251920",
+  "ctbids-50266-5890525": {
+    "item_id": "ctbids-50266-5890525",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5890525/Retro-Vtg-Olive-Military-Green-Zigzag-Squiggle-Lightning-Bolt-Post-Earrings",
     "images": [
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/41a95707-7222-47c1-86de-520ee87dcadfnkel_12031.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/6b6d419d-6f00-4bf2-adba-476e7df80848nkel_12032.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/912a8998-a442-46ca-9318-8acc7f8cd246nkel_12033.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/9a911147-548d-4ca9-b600-f052ce908f15nkel_12034.jpg"
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5890525_yBDQGV.webp"
     ],
-    "description": "Product Overview:\nThis lot features a variety of collectible minerals, crystals, and polished stone art pieces, including geode halves, quartz clusters, and agate slices with artistic designs.\n\nSpecifications:\n- White quartz geode half\n- Gray and white agate geode half\n- Cluster of clear quartz points\n- Polished agate slice with green dragon illustration\n- Broken agate slice featuring wolf and forest art, signed by artist Andrea Mega\n- Polished red jasper heart\n\nCondition:\nItems exhibit natural variations and minor wear consistent with their material properties.",
+    "description": "",
     "score_reasons": [
-      "Opportunity term 'mixed' in title (+2)",
-      "Opportunity term 'lot' in title (+2)",
-      "Opportunity term 'minerals' in title (+1)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
     ],
     "hunt_scores": [
       {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 4,
-        "relative_score": 0.133,
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "Opportunity term 'mixed' in title (+2)",
-          "Opportunity term 'lot' in title (+2)",
-          "Opportunity term 'minerals' in title (+1)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50266-5899758": {
+    "item_id": "ctbids-50266-5899758",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899758/Vtg-Handmade-Boho-Tribal-Carved-Cream-Bead-Black-Gemstone-Double-Layered-Chip-Bead-Necklace",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899758_6L62av.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50266-5902067": {
+    "item_id": "ctbids-50266-5902067",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5902067/Retro-c1980s-Handcrafted-Brown-Wood-Gold-Tone-Brass-Block-Bangle-Bracelet-Statement-Cuff",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5902067_yS0Nfp.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50266-5899283": {
+    "item_id": "ctbids-50266-5899283",
+    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899283/Large-Vtg-Australian-Mudi-Dudi-Tribe-Wattle-Wood-Boomerang",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899283_FLgqzW.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49916-5916842": {
+    "item_id": "ctbids-49916-5916842",
+    "listing_url": "https://ctbids.com/estate-sale/49916/item/5916842/Retro-Wood-Bluetooth-Music-Center-Turntable-CD-Cassette-AM-FM-Radio",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5916842_LJkV6b.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -877,101 +1024,35 @@
       }
     ]
   },
-  "ctbids-50266-5898535": {
-    "item_id": "ctbids-50266-5898535",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5898535/Vtg-2004-North-Pole-Patriot-Santa-Claus-Other-Police-Patriotic-Themed-Ornaments-3",
+  "286251920": {
+    "item_id": "286251920",
+    "listing_url": "https://shopgoodwill.com/item/286251920",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5855870_8wMWeB.webp"
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/41a95707-7222-47c1-86de-520ee87dcadfnkel_12031.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/6b6d419d-6f00-4bf2-adba-476e7df80848nkel_12032.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/912a8998-a442-46ca-9318-8acc7f8cd246nkel_12033.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-03/9a911147-548d-4ca9-b600-f052ce908f15nkel_12034.jpg"
     ],
-    "description": "",
+    "description": "Product Overview:\nThis lot features a variety of collectible minerals, crystals, and polished stone art pieces, including geode halves, quartz clusters, and agate slices with artistic designs.\n\nSpecifications:\n- White quartz geode half\n- Gray and white agate geode half\n- Cluster of clear quartz points\n- Polished agate slice with green dragon illustration\n- Broken agate slice featuring wolf and forest art, signed by artist Andrea Mega\n- Polished red jasper heart\n\nCondition:\nItems exhibit natural variations and minor wear consistent with their material properties.",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'mixed' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Opportunity term 'minerals' in title (+1)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 4,
+        "relative_score": 0.133,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50266-5902067": {
-    "item_id": "ctbids-50266-5902067",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5902067/Retro-c1980s-Handcrafted-Brown-Wood-Gold-Tone-Brass-Block-Bangle-Bracelet-Statement-Cuff",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5902067_yS0Nfp.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50266-5898557": {
-    "item_id": "ctbids-50266-5898557",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5898557/Vtg-Capezio-Puffy-Rib-Link-Gold-Tone-Rectangular-Quartz-Ladies-Bracelet-Watch",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5881840_FKUN7w.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50266-5899283": {
-    "item_id": "ctbids-50266-5899283",
-    "listing_url": "https://ctbids.com/estate-sale/50266/item/5899283/Large-Vtg-Australian-Mudi-Dudi-Tribe-Wattle-Wood-Boomerang",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5899283_FLgqzW.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'mixed' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Opportunity term 'minerals' in title (+1)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
