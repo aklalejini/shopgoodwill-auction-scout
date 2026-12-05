@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T13:24:11.707956+00:00",
-  "active_count": 2467,
-  "high_priority_count": 33,
+  "generated_at": "2026-12-05T21:52:24.245954+00:00",
+  "active_count": 2475,
+  "high_priority_count": 29,
   "archived_count": 1000,
   "search_failures": [
     "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 33,
-  "relevance_filtered_count": 706,
-  "potentially_high_value_count": 33,
+  "detail_requests_completed": 29,
+  "relevance_filtered_count": 691,
+  "potentially_high_value_count": 29,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 71
+    "images_processed": 72
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -24,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 467,
-      "detail_requests_attempted": 13
+      "active_count": 475,
+      "detail_requests_attempted": 9
     },
     {
       "id": "gsa-auctions",
@@ -50,7 +50,7 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 335
+      "active_count": 341
     },
     {
       "id": "sealed-vintage-media",
@@ -70,7 +70,7 @@
     {
       "id": "estate-tobacco-pipes",
       "label": "Estate Tobacco Pipes",
-      "active_count": 45
+      "active_count": 47
     },
     {
       "id": "glass-insulators",
