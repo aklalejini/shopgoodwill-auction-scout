@@ -66,6 +66,7 @@
     "score_reasons": [
       "Opportunity term 'collection' in description (+7)",
       "Opportunity term 'specimen' in description (+4)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -73,13 +74,72 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 10,
-        "relative_score": 0.333,
+        "score": 14,
+        "relative_score": 0.467,
         "score_reasons": [
           "Opportunity term 'collection' in description (+7)",
           "Opportunity term 'specimen' in description (+4)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5923012": {
+    "item_id": "ctbids-50544-5923012",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5923012/Tara-s-Collection-Handmade-Pink-Rose-Gold-Photo-Frame-Approx-8-10",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5906761_n6A9yI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 11,
+        "relative_score": 0.324,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5922840": {
+    "item_id": "ctbids-50544-5922840",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922840/Vintage-Y2K-2000-Millennium-Candle-Gold-Clock-Face-with-Glitter-and-Stars-New-Year-s-Eve-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5711524_ROBuIX.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -141,6 +201,33 @@
       }
     ]
   },
+  "ctbids-50243-5880211": {
+    "item_id": "ctbids-50243-5880211",
+    "listing_url": "https://ctbids.com/estate-sale/50243/item/5880211/Pok-mon-TCG-Scarlet-Violet-White-Flare-Booster-Bundle-6-Booster-Packs-Sealed",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-27T27736b/5880211_3FeOwI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'sealed' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'sealed' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "286259372": {
     "item_id": "286259372",
     "listing_url": "https://shopgoodwill.com/item/286259372",
@@ -172,60 +259,6 @@
           "Opportunity term 'minerals' in title (+1)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5923012": {
-    "item_id": "ctbids-50544-5923012",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5923012/Tara-s-Collection-Handmade-Pink-Rose-Gold-Photo-Frame-Approx-8-10",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5906761_n6A9yI.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50243-5880211": {
-    "item_id": "ctbids-50243-5880211",
-    "listing_url": "https://ctbids.com/estate-sale/50243/item/5880211/Pok-mon-TCG-Scarlet-Violet-White-Flare-Booster-Bundle-6-Booster-Packs-Sealed",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-27T27736b/5880211_3FeOwI.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'sealed' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'sealed' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -274,15 +307,15 @@
       }
     ]
   },
-  "ctbids-50544-5922840": {
-    "item_id": "ctbids-50544-5922840",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922840/Vintage-Y2K-2000-Millennium-Candle-Gold-Clock-Face-with-Glitter-and-Stars-New-Year-s-Eve-Decor",
+  "ctbids-50544-5930097": {
+    "item_id": "ctbids-50544-5930097",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5930097/Hand-Painted-Porcelain-Shaker-Cobalt-Blue-Trim-Pink-Iris-Flowers-Cork-Stopper-Japan",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5711524_ROBuIX.webp"
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930097_ZX1Nmq.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -290,10 +323,253 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 5,
+        "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5930142": {
+    "item_id": "ctbids-50544-5930142",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5930142/Barry-Manilow-My-Dream-Duets-CD-Verve-2014-Whitney-Houston-Judy-Garland-John-Denver",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930142_m1tbAN.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5923008": {
+    "item_id": "ctbids-50544-5923008",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5923008/Set-of-4-Textured-Hammered-Glass-Highball-Tumblers-Clear-Thick-Weighted-Base-Barware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5904262_nAzSeZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5930760": {
+    "item_id": "ctbids-50544-5930760",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5930760/Camellia-Botanical-Placemat-Blush-Pink-Floral-Gold-Tone-Edge-Green-Felt-Back",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930760_UfEose.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5922835": {
+    "item_id": "ctbids-50544-5922835",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922835/Clear-Pressed-Glass-Highball-Tumbler-with-Pointed-Panel-Design-and-Diamond-Base-6-in-Tall",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5765467_2GBmyO.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5929713": {
+    "item_id": "ctbids-50544-5929713",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5929713/Two-Tier-Silver-Tone-Dessert-Stand-Grape-Vine-Rim-Pierced-Design-Footed-Base-9-In",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5929713_u9F3Lt.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50243-5908974": {
+    "item_id": "ctbids-50243-5908974",
+    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908974/Pokemon-Cards-Binder-Page-Tornadus-Deino-Lillipup-Lampent-Roggenrola-Swanna",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908974_7NtpY0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5922962": {
+    "item_id": "ctbids-50544-5922962",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922962/Set-of-2-Pressed-Glass-Punch-Cups-Pinwheel-and-Hobstar-Pattern-Clear-Applied-Handles",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5899793_lnsl62.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50243-5908981": {
+    "item_id": "ctbids-50243-5908981",
+    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908981/Pokemon-Cards-Binder-Page-Toxtricity-Tyranitar-Krookodile-ex-Xerneas-Goodra",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908981_w9diOj.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50243-5908923": {
+    "item_id": "ctbids-50243-5908923",
+    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908923/Pokemon-Cards-Binder-Page-Goldeen-Heatran-Zapdos-Xerneas-Cranidos-Charcadet",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908923_KAidL2.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -355,6 +631,141 @@
       }
     ]
   },
+  "ctbids-50247-5885949": {
+    "item_id": "ctbids-50247-5885949",
+    "listing_url": "https://ctbids.com/estate-sale/50247/item/5885949/Bathroom-Lot-Wicker-Hampers-and-Baskets-Rolled-Rugs-Glass-Scale-Abalone-Shell",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5885949_GwpCzj.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50209-5889681": {
+    "item_id": "ctbids-50209-5889681",
+    "listing_url": "https://ctbids.com/estate-sale/50209/item/5889681/Signed-Mary-Ann-T-Davis-Watercolor-Painting",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-25Tbd1ed7/5889681_0b1fqR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50544-5922956": {
+    "item_id": "ctbids-50544-5922956",
+    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922956/LIFE-Magazine-March-1991-In-Time-of-War-Gulf-War-Soldier-Cover-Marlboro-Back-Cover-Ad",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5897166_UaoCWh.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50209-5893223": {
+    "item_id": "ctbids-50209-5893223",
+    "listing_url": "https://ctbids.com/estate-sale/50209/item/5893223/Robert-Kennedy-Watercolor-Art-Print-of-Lewis-Wharf-Boston-Massachusetts",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-25Tbd1ed7/5893223_EnEn6k.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50243-5908900": {
+    "item_id": "ctbids-50243-5908900",
+    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908900/Pokemon-Cards-Binder-Page-Mightyena-Tropius-Bayleef-Slugma-Kirlia",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908900_49cRj6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "286421506": {
     "item_id": "286421506",
     "listing_url": "https://shopgoodwill.com/item/286421506",
@@ -388,15 +799,15 @@
       }
     ]
   },
-  "ctbids-50247-5885949": {
-    "item_id": "ctbids-50247-5885949",
-    "listing_url": "https://ctbids.com/estate-sale/50247/item/5885949/Bathroom-Lot-Wicker-Hampers-and-Baskets-Rolled-Rugs-Glass-Scale-Abalone-Shell",
+  "ctbids-50339-5911691": {
+    "item_id": "ctbids-50339-5911691",
+    "listing_url": "https://ctbids.com/estate-sale/50339/item/5911691/Florida-Furniture-Industries-Dressers",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5885949_GwpCzj.webp"
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5911691_n8YiaS.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -404,10 +815,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -465,86 +876,11 @@
       }
     ]
   },
-  "ctbids-50544-5923008": {
-    "item_id": "ctbids-50544-5923008",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5923008/Set-of-4-Textured-Hammered-Glass-Highball-Tumblers-Clear-Thick-Weighted-Base-Barware",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5904262_nAzSeZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5922835": {
-    "item_id": "ctbids-50544-5922835",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922835/Clear-Pressed-Glass-Highball-Tumbler-with-Pointed-Panel-Design-and-Diamond-Base-6-in-Tall",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5765467_2GBmyO.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-49391-5912614": {
     "item_id": "ctbids-49391-5912614",
     "listing_url": "https://ctbids.com/estate-sale/49391/item/5912614/10K-Gold-Bamboo-Panel-Bracelet",
     "images": [
       "https://image.ctbids.com/seller/2026-12-02T58ecf6/5912614_5F0tGa.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50209-5889681": {
-    "item_id": "ctbids-50209-5889681",
-    "listing_url": "https://ctbids.com/estate-sale/50209/item/5889681/Signed-Mary-Ann-T-Davis-Watercolor-Painting",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-25Tbd1ed7/5889681_0b1fqR.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -640,136 +976,11 @@
       }
     ]
   },
-  "ctbids-50544-5922956": {
-    "item_id": "ctbids-50544-5922956",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922956/LIFE-Magazine-March-1991-In-Time-of-War-Gulf-War-Soldier-Cover-Marlboro-Back-Cover-Ad",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5897166_UaoCWh.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50243-5908974": {
-    "item_id": "ctbids-50243-5908974",
-    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908974/Pokemon-Cards-Binder-Page-Tornadus-Deino-Lillipup-Lampent-Roggenrola-Swanna",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908974_7NtpY0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5922962": {
-    "item_id": "ctbids-50544-5922962",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922962/Set-of-2-Pressed-Glass-Punch-Cups-Pinwheel-and-Hobstar-Pattern-Clear-Applied-Handles",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5899793_lnsl62.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50453-5907515": {
     "item_id": "ctbids-50453-5907515",
     "listing_url": "https://ctbids.com/estate-sale/50453/item/5907515/1937-D-1939-S-1939-D-Key-Date-Silver-Washington-Quarters-3-Total",
     "images": [
       "https://image.ctbids.com/seller/2026-12-01T4e051a/5907515_LLD8OU.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50209-5893223": {
-    "item_id": "ctbids-50209-5893223",
-    "listing_url": "https://ctbids.com/estate-sale/50209/item/5893223/Robert-Kennedy-Watercolor-Art-Print-of-Lewis-Wharf-Boston-Massachusetts",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-25Tbd1ed7/5893223_EnEn6k.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50243-5908981": {
-    "item_id": "ctbids-50243-5908981",
-    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908981/Pokemon-Cards-Binder-Page-Toxtricity-Tyranitar-Krookodile-ex-Xerneas-Goodra",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908981_w9diOj.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -820,56 +1031,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50107/item/5889363/Cincinnati-Reds-Pitcher-Cups-Mugs-More",
     "images": [
       "https://image.ctbids.com/seller/2026-12-03T8a1a98/5889363_3WdFHG.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50243-5908900": {
-    "item_id": "ctbids-50243-5908900",
-    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908900/Pokemon-Cards-Binder-Page-Mightyena-Tropius-Bayleef-Slugma-Kirlia",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908900_49cRj6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50243-5908923": {
-    "item_id": "ctbids-50243-5908923",
-    "listing_url": "https://ctbids.com/estate-sale/50243/item/5908923/Pokemon-Cards-Binder-Page-Goldeen-Heatran-Zapdos-Xerneas-Cranidos-Charcadet",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5908923_KAidL2.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -945,31 +1106,6 @@
     "listing_url": "https://ctbids.com/estate-sale/49998/item/5853835/1975-Topps-Baseball-Card-Carlton-Fisk-Boston-Red-Sox-Card-80",
     "images": [
       "https://image.ctbids.com/seller/2026-11-15T3beb48/5853835_xyKyb6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50339-5911691": {
-    "item_id": "ctbids-50339-5911691",
-    "listing_url": "https://ctbids.com/estate-sale/50339/item/5911691/Florida-Furniture-Industries-Dressers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5911691_n8YiaS.webp"
     ],
     "description": "",
     "score_reasons": [
