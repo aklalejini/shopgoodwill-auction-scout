@@ -16,6 +16,7 @@
       "Opportunity term 'lot' in description (+5)",
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -23,13 +24,14 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 35,
-        "relative_score": 1.167,
+        "score": 40,
+        "relative_score": 1.333,
         "score_reasons": [
           "Opportunity term 'as found' in description (+7)",
           "Opportunity term 'lot' in description (+5)",
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -127,16 +129,15 @@
       }
     ]
   },
-  "ctbids-50544-5922923": {
-    "item_id": "ctbids-50544-5922923",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922923/Vintage-Wooden-3-Track-Cribbage-Board-Long-Narrow-Game-Board-No-Pegs",
+  "ctbids-50302-5924777": {
+    "item_id": "ctbids-50302-5924777",
+    "listing_url": "https://ctbids.com/estate-sale/50302/item/5924777/925-Sterling-Silver-Rose-Gold-Hoop-Earrings-with-Clear-Baguette-Stones",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5891961_C2O6Et.webp"
+      "https://image.ctbids.com/seller/2026-12-06T1de0c2/5924777_eoyMLl.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "0 bids near close (+4)",
+      "High-value signal 'sterling silver' in title (+18)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -144,11 +145,37 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 10,
-        "relative_score": 0.294,
+        "score": 19,
+        "relative_score": 0.559,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "0 bids near close (+4)",
+          "High-value signal 'sterling silver' in title (+18)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50302-5923879": {
+    "item_id": "ctbids-50302-5923879",
+    "listing_url": "https://ctbids.com/estate-sale/50302/item/5923879/925-Sterling-Silver-Textured-Link-Chain-Necklace",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5923879_CzP4xu.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "High-value signal 'sterling silver' in title (+18)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 19,
+        "relative_score": 0.559,
+        "score_reasons": [
+          "High-value signal 'sterling silver' in title (+18)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -243,35 +270,6 @@
       }
     ]
   },
-  "ctbids-50339-5906005": {
-    "item_id": "ctbids-50339-5906005",
-    "listing_url": "https://ctbids.com/estate-sale/50339/item/5906005/Vintage-Art-Deco-Style-Serving-Bowls",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-01T4e051a/5906005_ypvYwL.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50351-5901301": {
     "item_id": "ctbids-50351-5901301",
     "listing_url": "https://ctbids.com/estate-sale/50351/item/5901301/NASCAR-Sprint-Car-Racing-Boston-Celtics-Hat-Collection-Includes-Apparent-Autographs",
@@ -292,168 +290,6 @@
         "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50209-5888834": {
-    "item_id": "ctbids-50209-5888834",
-    "listing_url": "https://ctbids.com/estate-sale/50209/item/5888834/2-Vintage-Floral-Frogs-Metal-Feat-Blue-Ribbon-Flower-Holder",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5888834_pJG1FF.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5922990": {
-    "item_id": "ctbids-50544-5922990",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922990/Set-of-2-Clear-Glass-Ribbed-Soda-Fountain-Glasses-Footed-Tall-Tapered-Shape-Banded-Rim",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5903960_k7KVbW.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5922996": {
-    "item_id": "ctbids-50544-5922996",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5922996/Death-Valley-California-Tall-Cordial-Shot-Glass-Scotty-s-Castle-Furnace-Creek-Sand-Dunes-Souvenir",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5904016_YbNOHZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5930754": {
-    "item_id": "ctbids-50544-5930754",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5930754/Maritime-Tall-Ship-Seascape-Painting-on-Canvas-Ornate-Wood-Frame-Nautical-Wall-Art",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930754_O9xxjm.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5930758": {
-    "item_id": "ctbids-50544-5930758",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5930758/Set-of-50-Mainstays-Wild-Honeysuckle-Scented-Tealight-Candles-Made-in-USA-Ivory",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930758_Pke6pn.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50544-5923015": {
-    "item_id": "ctbids-50544-5923015",
-    "listing_url": "https://ctbids.com/estate-sale/50544/item/5923015/Set-of-4-Faceted-Clear-Glass-Rocks-Tumblers-Rounded-Square-Rim-Whiskey-Old-Fashioned-Glasses",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5909335_hXFH6Q.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -542,6 +378,60 @@
       }
     ]
   },
+  "ctbids-50339-5906005": {
+    "item_id": "ctbids-50339-5906005",
+    "listing_url": "https://ctbids.com/estate-sale/50339/item/5906005/Vintage-Art-Deco-Style-Serving-Bowls",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-01T4e051a/5906005_ypvYwL.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50524-5923582": {
+    "item_id": "ctbids-50524-5923582",
+    "listing_url": "https://ctbids.com/estate-sale/50524/item/5923582/Le-Suit-Kasper-for-ASL-Black-Peach-Pink-Navy-Skirt-Suits-Sizes-8-12",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5923582_6h52R0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "286130249": {
     "item_id": "286130249",
     "listing_url": "https://shopgoodwill.com/item/286130249",
@@ -585,15 +475,15 @@
       }
     ]
   },
-  "ctbids-50209-5888833": {
-    "item_id": "ctbids-50209-5888833",
-    "listing_url": "https://ctbids.com/estate-sale/50209/item/5888833/The-First-Book-of-Boats-by-Margaret-Gossett-2-Sailing-Books",
+  "ctbids-49968-5864536": {
+    "item_id": "ctbids-49968-5864536",
+    "listing_url": "https://ctbids.com/estate-sale/49968/item/5864536/Vintage-Trinket-Boxes-And-Tray",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5888833_816P2l.webp"
+      "https://image.ctbids.com/seller/2026-11-17Tc60367/5864536_CqpHph.webp"
     ],
     "description": "",
     "score_reasons": [
-      "2 bids near close (+2)",
+      "Opportunity term 'vintage' in title (+5)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -601,10 +491,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
+        "score": 6,
+        "relative_score": 0.176,
         "score_reasons": [
-          "2 bids near close (+2)",
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -612,82 +502,34 @@
       }
     ]
   },
-  "ctbids-50209-5892616": {
-    "item_id": "ctbids-50209-5892616",
-    "listing_url": "https://ctbids.com/estate-sale/50209/item/5892616/Flatweave-Kilim-Style-Rug",
+  "286041490": {
+    "item_id": "286041490",
+    "listing_url": "https://shopgoodwill.com/item/286041490",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-25Tbd1ed7/5892616_60D8YI.webp"
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/4057cd41-2dc1-480b-8123-a027fd3eedf5ecom_12011.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/821ad2f0-4e37-478c-96fd-2d218948089decom_12012.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/ab4412c3-f222-41ca-a944-686a587e6b1cecom_12013.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/a52d2732-2333-426f-9055-6f99bafe86d8ecom_12014.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/f29a14ab-143d-4a23-a086-5e8ea90102a1ecom_12015.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/c8683d82-7d0e-4817-aae9-f3aa31f16b54ecom_12016.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/5bed7bb7-8f27-4f75-82d8-a294c5a16c49ecom_12017.jpg"
     ],
-    "description": "",
+    "description": "Brand\n: Kaisar\nItems\n: Pair of Natural Polished Agate Crystal Geode Stone Bookends\nCondition\n: Open box\nIMPORTANT! HANDLING TIMES ON ALL ORDERS MAY TAKE UP TO 5 BUSSINESS DAYS TO SHIP.",
     "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
         "score": 3,
-        "relative_score": 0.088,
+        "relative_score": 0.1,
         "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50524-5923582": {
-    "item_id": "ctbids-50524-5923582",
-    "listing_url": "https://ctbids.com/estate-sale/50524/item/5923582/Le-Suit-Kasper-for-ASL-Black-Peach-Pink-Navy-Skirt-Suits-Sizes-8-12",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5923582_6h52R0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49998-5847930": {
-    "item_id": "ctbids-49998-5847930",
-    "listing_url": "https://ctbids.com/estate-sale/49998/item/5847930/1978-Topps-Baseball-Card-Nolan-Ryan-California-Angles-Card-400",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-14T23166e/5847930_91PteF.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -713,56 +555,6 @@
         "relative_score": 0.088,
         "score_reasons": [
           "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49391-5912587": {
-    "item_id": "ctbids-49391-5912587",
-    "listing_url": "https://ctbids.com/estate-sale/49391/item/5912587/5-Slot-Collector-Box-Of-Sports-Cards",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5912587_EPHrl0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50107-5883448": {
-    "item_id": "ctbids-50107-5883448",
-    "listing_url": "https://ctbids.com/estate-sale/50107/item/5883448/Jim-Shore-Disney-Traditions-Beware-of-Hitchhiking-Ghosts-Figurine-w-Box",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5883448_ull5vq.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -820,34 +612,26 @@
       }
     ]
   },
-  "286041490": {
-    "item_id": "286041490",
-    "listing_url": "https://shopgoodwill.com/item/286041490",
+  "ctbids-49998-5847930": {
+    "item_id": "ctbids-49998-5847930",
+    "listing_url": "https://ctbids.com/estate-sale/49998/item/5847930/1978-Topps-Baseball-Card-Nolan-Ryan-California-Angles-Card-400",
     "images": [
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/4057cd41-2dc1-480b-8123-a027fd3eedf5ecom_12011.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/821ad2f0-4e37-478c-96fd-2d218948089decom_12012.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/ab4412c3-f222-41ca-a944-686a587e6b1cecom_12013.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/a52d2732-2333-426f-9055-6f99bafe86d8ecom_12014.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/f29a14ab-143d-4a23-a086-5e8ea90102a1ecom_12015.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/c8683d82-7d0e-4817-aae9-f3aa31f16b54ecom_12016.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/62/Items/2026-12-01/5bed7bb7-8f27-4f75-82d8-a294c5a16c49ecom_12017.jpg"
+      "https://image.ctbids.com/seller/2026-11-14T23166e/5847930_91PteF.webp"
     ],
-    "description": "Brand\n: Kaisar\nItems\n: Pair of Natural Polished Agate Crystal Geode Stone Bookends\nCondition\n: Open box\nIMPORTANT! HANDLING TIMES ON ALL ORDERS MAY TAKE UP TO 5 BUSSINESS DAYS TO SHIP.",
+    "description": "",
     "score_reasons": [
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+1)"
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
     ],
     "hunt_scores": [
       {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
         "score_reasons": [
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+1)"
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -871,9 +655,10 @@
       "Opportunity term 'minerals' in title (+1)",
       "Lower-priority term 'tumbled stones' in title (-10)",
       "Lower-priority term 'metaphysical' in description (-10)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)",
-      "Score boundary adjustment (+16)"
+      "Score boundary adjustment (+12)"
     ],
     "hunt_scores": [
       {
@@ -887,9 +672,10 @@
           "Opportunity term 'minerals' in title (+1)",
           "Lower-priority term 'tumbled stones' in title (-10)",
           "Lower-priority term 'metaphysical' in description (-10)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
-          "Score boundary adjustment (+16)"
+          "Score boundary adjustment (+12)"
         ],
         "matched_keywords": []
       }
@@ -925,6 +711,206 @@
     "listing_url": "https://ctbids.com/estate-sale/50303/item/5911006/Harbour-Lights-Maryland-1-Drum-Point-Concord-Point",
     "images": [
       "https://image.ctbids.com/seller/2026-12-02T58ecf6/5911006_h3H4vl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49962-5907449": {
+    "item_id": "ctbids-49962-5907449",
+    "listing_url": "https://ctbids.com/estate-sale/49962/item/5907449/Silverplated-Serviceware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5907449_t77BeZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49968-5864516": {
+    "item_id": "ctbids-49968-5864516",
+    "listing_url": "https://ctbids.com/estate-sale/49968/item/5864516/Pair-Of-Bar-Stools",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-17Tc60367/5864516_gafjLl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50503-5925958": {
+    "item_id": "ctbids-50503-5925958",
+    "listing_url": "https://ctbids.com/estate-sale/50503/item/5925958/Glazed-Ceramic-Teapot-Shaped-Like-A-Sitting-Scottish-Terrier",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5925958_zmK54b.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50306-5887834": {
+    "item_id": "ctbids-50306-5887834",
+    "listing_url": "https://ctbids.com/estate-sale/50306/item/5887834/Various-Artists",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5887834_Bus86G.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50396-5913097": {
+    "item_id": "ctbids-50396-5913097",
+    "listing_url": "https://ctbids.com/estate-sale/50396/item/5913097/Fenton-Pink-Molded-Scroll-Bell-Glass-Lotus-Lily-Flowers-Votive-Holders",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5913097_lGOj7u.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50143-5907685": {
+    "item_id": "ctbids-50143-5907685",
+    "listing_url": "https://ctbids.com/estate-sale/50143/item/5907685/Lamp-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-01T4e051a/5907685_rNp2TZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50334-5894746": {
+    "item_id": "ctbids-50334-5894746",
+    "listing_url": "https://ctbids.com/estate-sale/50334/item/5894746/Doctor-Who-Dalek-Figurines-Slitheen-Bust-in-Original-Box",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-27T27736b/5894746_BIBKza.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49298-5900263": {
+    "item_id": "ctbids-49298-5900263",
+    "listing_url": "https://ctbids.com/estate-sale/49298/item/5900263/Mid-century-Modern-Barware-Set-From-Thailand-And-Wooden-Ice-Bucket-possibly-Teak",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5900263_VCiiOm.webp"
     ],
     "description": "",
     "score_reasons": [
