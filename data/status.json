@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-14T15:35:00.276264+00:00",
-  "active_count": 2475,
-  "high_priority_count": 24,
+  "generated_at": "2026-12-15T12:38:25.009240+00:00",
+  "active_count": 2461,
+  "high_priority_count": 27,
   "archived_count": 1000,
   "search_failures": [
-    "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 48,
-  "relevance_filtered_count": 754,
-  "potentially_high_value_count": 24,
+  "detail_requests_completed": 97,
+  "relevance_filtered_count": 727,
+  "potentially_high_value_count": 27,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 72
+    "images_processed": 68
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -24,8 +23,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 475,
-      "detail_requests_attempted": 28
+      "active_count": 461,
+      "detail_requests_attempted": 77
     },
     {
       "id": "gsa-auctions",
@@ -50,7 +49,7 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 332
+      "active_count": 318
     },
     {
       "id": "sealed-vintage-media",
@@ -60,22 +59,22 @@
     {
       "id": "vintage-electron-tubes",
       "label": "Vintage Electron Tubes",
-      "active_count": 9
+      "active_count": 8
     },
     {
       "id": "vintage-pens",
       "label": "Vintage Pens",
-      "active_count": 40
+      "active_count": 39
     },
     {
       "id": "estate-tobacco-pipes",
       "label": "Estate Tobacco Pipes",
-      "active_count": 55
+      "active_count": 52
     },
     {
       "id": "glass-insulators",
       "label": "Glass Insulators",
-      "active_count": 29
+      "active_count": 28
     },
     {
       "id": "local-government-surplus",
