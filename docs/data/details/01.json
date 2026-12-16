@@ -1,4 +1,31 @@
 {
+  "ctbids-50693-5945831": {
+    "item_id": "ctbids-50693-5945831",
+    "listing_url": "https://ctbids.com/estate-sale/50693/item/5945831/14k-Gold-Jewelry-Pieces",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5945831_F4LuHZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "High-value signal '14k' in title (+22)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 23,
+        "relative_score": 0.676,
+        "score_reasons": [
+          "High-value signal '14k' in title (+22)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "287201083": {
     "item_id": "287201083",
     "listing_url": "https://shopgoodwill.com/item/287201083",
@@ -32,33 +59,6 @@
           "Only 2 listing photos (-6)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50693-5945831": {
-    "item_id": "ctbids-50693-5945831",
-    "listing_url": "https://ctbids.com/estate-sale/50693/item/5945831/14k-Gold-Jewelry-Pieces",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5945831_F4LuHZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "High-value signal '14k' in title (+22)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 23,
-        "relative_score": 0.676,
-        "score_reasons": [
-          "High-value signal '14k' in title (+22)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -106,6 +106,7 @@
       "Opportunity term 'mixed' in title (+2)",
       "Opportunity term 'lot' in title (+2)",
       "Target keyword 'fluorite' in title (+9)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -113,12 +114,13 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 12,
-        "relative_score": 0.4,
+        "score": 16,
+        "relative_score": 0.533,
         "score_reasons": [
           "Opportunity term 'mixed' in title (+2)",
           "Opportunity term 'lot' in title (+2)",
           "Target keyword 'fluorite' in title (+9)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -213,60 +215,6 @@
       }
     ]
   },
-  "ctbids-50505-5945007": {
-    "item_id": "ctbids-50505-5945007",
-    "listing_url": "https://ctbids.com/estate-sale/50505/item/5945007/Artist-Collection-Paper-Paints-Brushes-More",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5945007_BfVnm7.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50648-5936501": {
-    "item_id": "ctbids-50648-5936501",
-    "listing_url": "https://ctbids.com/estate-sale/50648/item/5936501/Waterford-Crystal-Times-Square-Collection-Hope-For-Healing-Ball-Ornament-in-Box-100th-Anniversary",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5936501_DTVsk8.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50693-5941418": {
     "item_id": "ctbids-50693-5941418",
     "listing_url": "https://ctbids.com/estate-sale/50693/item/5941418/Vintage-Annalee",
@@ -314,6 +262,116 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50505-5945007": {
+    "item_id": "ctbids-50505-5945007",
+    "listing_url": "https://ctbids.com/estate-sale/50505/item/5945007/Artist-Collection-Paper-Paints-Brushes-More",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5945007_BfVnm7.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50671-5931978": {
+    "item_id": "ctbids-50671-5931978",
+    "listing_url": "https://ctbids.com/estate-sale/50671/item/5931978/Mystery-Lot-Of-Books-About-WWII",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5931978_4tIOsI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50648-5936501": {
+    "item_id": "ctbids-50648-5936501",
+    "listing_url": "https://ctbids.com/estate-sale/50648/item/5936501/Waterford-Crystal-Times-Square-Collection-Hope-For-Healing-Ball-Ornament-in-Box-100th-Anniversary",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5936501_DTVsk8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50679-5947072": {
+    "item_id": "ctbids-50679-5947072",
+    "listing_url": "https://ctbids.com/estate-sale/50679/item/5947072/Eddie-Fisher-45-RPM-Vinyl-People-Like-You-Come-Love-RCA-Victor-47-9070-MGM-Sleeve",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-12T58727e/5869880_cW13Wy.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -402,15 +460,15 @@
       }
     ]
   },
-  "ctbids-50671-5931978": {
-    "item_id": "ctbids-50671-5931978",
-    "listing_url": "https://ctbids.com/estate-sale/50671/item/5931978/Mystery-Lot-Of-Books-About-WWII",
+  "ctbids-50679-5947205": {
+    "item_id": "ctbids-50679-5947205",
+    "listing_url": "https://ctbids.com/estate-sale/50679/item/5947205/Ned-Miller-45-RPM-Vinyl-Single-Invisible-Tears-Old-Restless-Ocean-Fabor-128-ABC-Paramount-Sleev",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5931978_4tIOsI.webp"
+      "https://image.ctbids.com/seller/2026-12-12T58727e/5935038_0CWyDh.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -421,7 +479,7 @@
         "score": 5,
         "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -449,6 +507,114 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50451-5929696": {
+    "item_id": "ctbids-50451-5929696",
+    "listing_url": "https://ctbids.com/estate-sale/50451/item/5929696/Smoky-Amber-Optic-Glass-Vase",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5929696_gxMqjj.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50505-5932110": {
+    "item_id": "ctbids-50505-5932110",
+    "listing_url": "https://ctbids.com/estate-sale/50505/item/5932110/WWI-British-Tank-Model-By-Carton-China",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5932110_xYJg9z.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50505-5928204": {
+    "item_id": "ctbids-50505-5928204",
+    "listing_url": "https://ctbids.com/estate-sale/50505/item/5928204/Bin-Of-Christmas-Decor-Decorations-Cards-More",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5928204_lI84kU.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50451-5933631": {
+    "item_id": "ctbids-50451-5933631",
+    "listing_url": "https://ctbids.com/estate-sale/50451/item/5933631/Thrilljoy-Pix-Katniss-Everdeen-Figure",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5933631_xmufjl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -506,86 +672,11 @@
       }
     ]
   },
-  "ctbids-50679-5947072": {
-    "item_id": "ctbids-50679-5947072",
-    "listing_url": "https://ctbids.com/estate-sale/50679/item/5947072/Eddie-Fisher-45-RPM-Vinyl-People-Like-You-Come-Love-RCA-Victor-47-9070-MGM-Sleeve",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-12T58727e/5869880_cW13Wy.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50614-5933460": {
     "item_id": "ctbids-50614-5933460",
     "listing_url": "https://ctbids.com/estate-sale/50614/item/5933460/Framed-Victorian-Style-Oil-Paintings-22-X-17",
     "images": [
       "https://image.ctbids.com/seller/2026-12-10T4ecb41/5933460_sEABC6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50451-5929696": {
-    "item_id": "ctbids-50451-5929696",
-    "listing_url": "https://ctbids.com/estate-sale/50451/item/5929696/Smoky-Amber-Optic-Glass-Vase",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-07T9c7443/5929696_gxMqjj.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50679-5947205": {
-    "item_id": "ctbids-50679-5947205",
-    "listing_url": "https://ctbids.com/estate-sale/50679/item/5947205/Ned-Miller-45-RPM-Vinyl-Single-Invisible-Tears-Old-Restless-Ocean-Fabor-128-ABC-Paramount-Sleev",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-12T58727e/5935038_0CWyDh.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -706,86 +797,11 @@
       }
     ]
   },
-  "ctbids-50505-5932110": {
-    "item_id": "ctbids-50505-5932110",
-    "listing_url": "https://ctbids.com/estate-sale/50505/item/5932110/WWI-British-Tank-Model-By-Carton-China",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5932110_xYJg9z.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50446-5911921": {
     "item_id": "ctbids-50446-5911921",
     "listing_url": "https://ctbids.com/estate-sale/50446/item/5911921/Atelier-Soleil-Chinoiserie-Plates-Plus-Red-Dragon-Plates",
     "images": [
       "https://image.ctbids.com/seller/2026-12-03T8a1a98/5911921_eYRK9T.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50505-5928204": {
-    "item_id": "ctbids-50505-5928204",
-    "listing_url": "https://ctbids.com/estate-sale/50505/item/5928204/Bin-Of-Christmas-Decor-Decorations-Cards-More",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-07T9c7443/5928204_lI84kU.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50451-5933631": {
-    "item_id": "ctbids-50451-5933631",
-    "listing_url": "https://ctbids.com/estate-sale/50451/item/5933631/Thrilljoy-Pix-Katniss-Everdeen-Figure",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5933631_xmufjl.webp"
     ],
     "description": "",
     "score_reasons": [
