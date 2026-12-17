@@ -90,7 +90,6 @@
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
       "Opportunity term 'vintage' in title (+5)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -98,14 +97,59 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 14,
-        "relative_score": 0.412,
+        "score": 12,
+        "relative_score": 0.353,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'vintage' in title (+5)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287126979": {
+    "item_id": "287126979",
+    "listing_url": "https://shopgoodwill.com/item/287126979",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/84735336-b3fe-4547-8210-fa2ecfef65c6anay_12031.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/db8a2c0c-b1db-494f-b5db-3f5c98fe2124anay_12032.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/7a84635a-8fe9-43b4-a8f0-d453f86f7af3anay_12033.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/c7cce95e-c7c0-4a93-8efa-7fc80722001eanay_12034.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/be36573d-939b-43ac-ba9c-00826533b3f5anay_12035.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/7dde352a-0e38-4a5c-8c91-6065bc99d81aanay_12036.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/54785b01-c28d-456f-9e52-67601ad8b4a8anay_12037.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/f1f959ad-1d47-4acd-b50d-60b7c4307414anay_12038.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/b675c11d-3a74-4b20-bc9c-62141468172eanay_12039.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/1a883663-fc5d-4793-bffe-7036f95bebf5anay_120310.jpg"
+    ],
+    "description": "Condition:\nRocks may be chipped, scuffed, & Worn down. Unknown Minerals.\nBrand/Markings:\nRestricted for combined shipping (y/n)\n: No\nRestrictions due to: fragility, use of specialty box, lots, actual weight/dimensional weight over 20 pounds.\nStore\n: College Place\nAdditional Information\nItems will not be individually wrapped. If items powers on, no other functions were tested. Not professionally evaluated, tested, or serviced.\nPlease keep in mind as you bid, this item has not been professionally serviced or tested. This item is not eligible for a return or refund.\nClothing Lots: Items will not have measurements. These are donated, used items that have not been cleaned. Some wrinkling, dust, loose threads, snags, and light odors may be present. Although we have carefully looked at this item we may have missed some holes, rips, seam tears, stains or other flaws. Fur items may have imperfections obscured underneath fur, such as tears in seams. Wool items may have moth holes that have been missed.\nThis item is sold as a lot. We define a \"lot\" as two or more items sold together as one auction. Exact pieces are not accounted for. The condition of individual items varies. Not all item details will appear in the photographs.\nWe do not accept returns for any lot listings.\nPlease take this into consideration when bidding.\nAdditional Information\nThis auction is sold as a collection. The condition of individual items varies. Not all item details will appear in the photographs or listing.\nThis auction is non-returnable.\nPlease take this into consideration when bidding.\nDisclaimers\nThis is a donated, used item that has not been cleaned. Some scuffs, dents, markings, other blemishes, and light odors may be present. Although we have carefully looked at this item we may have missed some flaws may be present from age and use.\nIf you have questions about what you see in the photos, please contact us before you place a bid. There are no additional photos for this listing.",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'specimen' in title (+4)",
+      "Opportunity term 'lot' in description (+2)",
+      "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "20 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 12,
+        "relative_score": 0.4,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'specimen' in title (+4)",
+          "Opportunity term 'lot' in description (+2)",
+          "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "20 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -140,77 +184,6 @@
           "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287126979": {
-    "item_id": "287126979",
-    "listing_url": "https://shopgoodwill.com/item/287126979",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/84735336-b3fe-4547-8210-fa2ecfef65c6anay_12031.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/db8a2c0c-b1db-494f-b5db-3f5c98fe2124anay_12032.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/7a84635a-8fe9-43b4-a8f0-d453f86f7af3anay_12033.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/c7cce95e-c7c0-4a93-8efa-7fc80722001eanay_12034.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/be36573d-939b-43ac-ba9c-00826533b3f5anay_12035.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/7dde352a-0e38-4a5c-8c91-6065bc99d81aanay_12036.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/54785b01-c28d-456f-9e52-67601ad8b4a8anay_12037.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/f1f959ad-1d47-4acd-b50d-60b7c4307414anay_12038.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/b675c11d-3a74-4b20-bc9c-62141468172eanay_12039.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/155/Items/2026-12-03/1a883663-fc5d-4793-bffe-7036f95bebf5anay_120310.jpg"
-    ],
-    "description": "Condition:\nRocks may be chipped, scuffed, & Worn down. Unknown Minerals.\nBrand/Markings:\nRestricted for combined shipping (y/n)\n: No\nRestrictions due to: fragility, use of specialty box, lots, actual weight/dimensional weight over 20 pounds.\nStore\n: College Place\nAdditional Information\nItems will not be individually wrapped. If items powers on, no other functions were tested. Not professionally evaluated, tested, or serviced.\nPlease keep in mind as you bid, this item has not been professionally serviced or tested. This item is not eligible for a return or refund.\nClothing Lots: Items will not have measurements. These are donated, used items that have not been cleaned. Some wrinkling, dust, loose threads, snags, and light odors may be present. Although we have carefully looked at this item we may have missed some holes, rips, seam tears, stains or other flaws. Fur items may have imperfections obscured underneath fur, such as tears in seams. Wool items may have moth holes that have been missed.\nThis item is sold as a lot. We define a \"lot\" as two or more items sold together as one auction. Exact pieces are not accounted for. The condition of individual items varies. Not all item details will appear in the photographs.\nWe do not accept returns for any lot listings.\nPlease take this into consideration when bidding.\nAdditional Information\nThis auction is sold as a collection. The condition of individual items varies. Not all item details will appear in the photographs or listing.\nThis auction is non-returnable.\nPlease take this into consideration when bidding.\nDisclaimers\nThis is a donated, used item that has not been cleaned. Some scuffs, dents, markings, other blemishes, and light odors may be present. Although we have carefully looked at this item we may have missed some flaws may be present from age and use.\nIf you have questions about what you see in the photos, please contact us before you place a bid. There are no additional photos for this listing.",
-    "score_reasons": [
-      "Opportunity term 'collection' in description (+7)",
-      "Opportunity term 'specimen' in title (+4)",
-      "Opportunity term 'lot' in description (+2)",
-      "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
-      "Shipping is calculated and not included in the price (-6)",
-      "20 lb lot has unresolved shipping cost (-4)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 8,
-        "relative_score": 0.267,
-        "score_reasons": [
-          "Opportunity term 'collection' in description (+7)",
-          "Opportunity term 'specimen' in title (+4)",
-          "Opportunity term 'lot' in description (+2)",
-          "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
-          "Shipping is calculated and not included in the price (-6)",
-          "20 lb lot has unresolved shipping cost (-4)",
-          "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50180-5915630": {
-    "item_id": "ctbids-50180-5915630",
-    "listing_url": "https://ctbids.com/estate-sale/50180/item/5915630/Decorative-Starfish-and-Seashell-Collection-in-Mesh-Bags",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5915630_V1fIez.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -263,6 +236,60 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50180-5915630": {
+    "item_id": "ctbids-50180-5915630",
+    "listing_url": "https://ctbids.com/estate-sale/50180/item/5915630/Decorative-Starfish-and-Seashell-Collection-in-Mesh-Bags",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5915630_V1fIez.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50821-5957010": {
+    "item_id": "ctbids-50821-5957010",
+    "listing_url": "https://ctbids.com/estate-sale/50821/item/5957010/Square-Wood-Framed-Trivet-Coaster-Reddish-Brown-Stained-Frame-Six-Block-Inlay-Tabletop-Decor-4-I",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-16T291606/5881895_6ZDVvA.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -324,33 +351,6 @@
       }
     ]
   },
-  "ctbids-50821-5957010": {
-    "item_id": "ctbids-50821-5957010",
-    "listing_url": "https://ctbids.com/estate-sale/50821/item/5957010/Square-Wood-Framed-Trivet-Coaster-Reddish-Brown-Stained-Frame-Six-Block-Inlay-Tabletop-Decor-4-I",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-16T291606/5881895_6ZDVvA.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50329-5928349": {
     "item_id": "ctbids-50329-5928349",
     "listing_url": "https://ctbids.com/estate-sale/50329/item/5928349/Burgendy-Wing-Back-Arm-Chair-With-Queen-Anne-Wood-Legs",
@@ -378,11 +378,11 @@
       }
     ]
   },
-  "ctbids-50226-5887349": {
-    "item_id": "ctbids-50226-5887349",
-    "listing_url": "https://ctbids.com/estate-sale/50226/item/5887349/President-George-W-Bush-Singing-Doll",
+  "ctbids-50821-5960875": {
+    "item_id": "ctbids-50821-5960875",
+    "listing_url": "https://ctbids.com/estate-sale/50821/item/5960875/All-in-Motion-Men-s-Short-Sleeve-Polo-Shirt-Size-L-Green-Navy-Trim-Placket-Performance-Knit",
     "images": [
-      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5887349_L3jNHS.webp"
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960875_hWCq2e.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -534,6 +534,33 @@
     "listing_url": "https://ctbids.com/estate-sale/50764/item/5949912/Iron-Man-Men-s-Watch",
     "images": [
       "https://image.ctbids.com/seller/2026-12-14T27c7d8/5949912_vOI0QD.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50226-5887349": {
+    "item_id": "ctbids-50226-5887349",
+    "listing_url": "https://ctbids.com/estate-sale/50226/item/5887349/President-George-W-Bush-Singing-Doll",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-24Ta80cc5/5887349_L3jNHS.webp"
     ],
     "description": "",
     "score_reasons": [
