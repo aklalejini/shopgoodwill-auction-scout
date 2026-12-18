@@ -22,6 +22,7 @@
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
       "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "9 lb lot has unresolved shipping cost (-3)",
       "Base score (+5)"
@@ -30,8 +31,8 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 40,
-        "relative_score": 1.333,
+        "score": 45,
+        "relative_score": 1.5,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Lower-priority term 'chipping' in description (-10)",
@@ -39,6 +40,7 @@
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
           "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "9 lb lot has unresolved shipping cost (-3)",
           "Base score (+5)"
@@ -224,6 +226,93 @@
       }
     ]
   },
+  "ctbids-50756-5963384": {
+    "item_id": "ctbids-50756-5963384",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963384/Vintage-Dicksons-Class-of-1992-Graduation-Coffee-Mug-Inspirational-Ceramic-Cup",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5406830_7i77U1.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50657-5938493": {
+    "item_id": "ctbids-50657-5938493",
+    "listing_url": "https://ctbids.com/estate-sale/50657/item/5938493/Vintage-Americraft-Handwoven-Southwestern-Geometric-Table-Runner",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5938493_LxBBmE.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50657-5943260": {
+    "item_id": "ctbids-50657-5943260",
+    "listing_url": "https://ctbids.com/estate-sale/50657/item/5943260/Vintage-Floral-Embroidered-Printed-Linens",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943260_Hjmjua.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "287586158": {
     "item_id": "287586158",
     "listing_url": "https://shopgoodwill.com/item/287586158",
@@ -297,60 +386,6 @@
       }
     ]
   },
-  "ctbids-50657-5938493": {
-    "item_id": "ctbids-50657-5938493",
-    "listing_url": "https://ctbids.com/estate-sale/50657/item/5938493/Vintage-Americraft-Handwoven-Southwestern-Geometric-Table-Runner",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5938493_LxBBmE.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50657-5943260": {
-    "item_id": "ctbids-50657-5943260",
-    "listing_url": "https://ctbids.com/estate-sale/50657/item/5943260/Vintage-Floral-Embroidered-Printed-Linens",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943260_Hjmjua.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50657-5939220": {
     "item_id": "ctbids-50657-5939220",
     "listing_url": "https://ctbids.com/estate-sale/50657/item/5939220/Vintage-Handkerchiefs-Embroidered-Linens-Patchwork-Quilt-Squares",
@@ -405,6 +440,168 @@
       }
     ]
   },
+  "ctbids-50756-5959879": {
+    "item_id": "ctbids-50756-5959879",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5959879/Brant-Short-Sleeve-Button-Up-Shirt-Brown-Tan-and-Orange-Geometric-Print-Pointed-Collar",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-16T291606/5959879_2HnD66.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963353": {
+    "item_id": "ctbids-50756-5963353",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963353/Plush-Yellow-Duck-Easter-Basket-Holder-with-White-Woven-Basket-Organza-Bow-and-Orange-Feet",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5926386_6PfPrH.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50543-5923123": {
+    "item_id": "ctbids-50543-5923123",
+    "listing_url": "https://ctbids.com/estate-sale/50543/item/5923123/Rustic-Square-Wood-Planter-Box-Bark-and-Twig-Trim-Moss-Wood-Slices-and-Stone-Accents",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5854847_9M0DX0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963454": {
+    "item_id": "ctbids-50756-5963454",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963454/Set-of-4-1990s-Hip-Hop-and-R-B-CDs-TLC-Creep-Wreckx-N-Effect-Hard-or-Smooth-Father-MC",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5829966_6ua6sd.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963471": {
+    "item_id": "ctbids-50756-5963471",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963471/Chaleur-Martin-Ansolabehere-Hansel-and-Gretel-Coffee-Mug-Candy-House-Art-Gingerbread-Men",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5830044_6fuzla.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963497": {
+    "item_id": "ctbids-50756-5963497",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963497/Chic-Quartz-Wristwatch-Two-Tone-Gold-and-Silver-Case-Champagne-Dial-Brown-Leather-Strap",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5899421_lfR1U0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50395-5943209": {
     "item_id": "ctbids-50395-5943209",
     "listing_url": "https://ctbids.com/estate-sale/50395/item/5943209/Teenage-Mutant-Ninja-Turtles-Action-Figure-Lot",
@@ -425,6 +622,114 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5931628": {
+    "item_id": "ctbids-50223-5931628",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5931628/Vintage-McCoy-Turquoise-Pea-Pod-Bean-Pot-Canisters",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5931628_yWJClc.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45783-5943663": {
+    "item_id": "ctbids-45783-5943663",
+    "listing_url": "https://ctbids.com/estate-sale/45783/item/5943663/Vintage-Early-American-Cinderella-Pyrex-Mixing-Bowl-Set",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5943663_jRuRY0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5943232": {
+    "item_id": "ctbids-50395-5943232",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943232/Disney-Atlantis-Toy-Set",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943232_BS2VUi.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5939657": {
+    "item_id": "ctbids-50395-5939657",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5939657/Heroes-Of-Middle-Earth-Gift-Pack",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5939657_2yGxMQ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -457,111 +762,11 @@
       }
     ]
   },
-  "ctbids-50543-5923123": {
-    "item_id": "ctbids-50543-5923123",
-    "listing_url": "https://ctbids.com/estate-sale/50543/item/5923123/Rustic-Square-Wood-Planter-Box-Bark-and-Twig-Trim-Moss-Wood-Slices-and-Stone-Accents",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5854847_9M0DX0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50327-5919634": {
     "item_id": "ctbids-50327-5919634",
     "listing_url": "https://ctbids.com/estate-sale/50327/item/5919634/Capodimonte-Balloon-Lady-Porcelain-Figurine-Marked-1970",
     "images": [
       "https://image.ctbids.com/seller/2026-12-04T455e9e/5919634_n0GHrc.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5943232": {
-    "item_id": "ctbids-50395-5943232",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943232/Disney-Atlantis-Toy-Set",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943232_BS2VUi.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5939657": {
-    "item_id": "ctbids-50395-5939657",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5939657/Heroes-Of-Middle-Earth-Gift-Pack",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5939657_2yGxMQ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5939716": {
-    "item_id": "ctbids-50395-5939716",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5939716/MA1A-ABRAMS-radio-Control-Tank",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5939716_8wHhZO.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -645,6 +850,108 @@
           "Opportunity term 'lot' in title (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5939716": {
+    "item_id": "ctbids-50395-5939716",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5939716/MA1A-ABRAMS-radio-Control-Tank",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5939716_8wHhZO.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287676963": {
+    "item_id": "287676963",
+    "listing_url": "https://shopgoodwill.com/item/287676963",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/2268b3a0-1b56-4de9-850b-675fb1dec315rton_12121.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/0e94fe9e-6bb8-4df9-a01b-bd5304852a09rton_12122.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/e1a04f0b-3abc-4723-b520-49eb3df63686rton_12123.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/1e2d2017-015e-4ed7-9329-72c044d4247brton_12124.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/48b0bf74-a8aa-4b6f-80c6-b8af46c911b2rton_12125.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/008f79b2-4820-4d5a-8926-7fa49b2646c0rton_12126.jpg"
+    ],
+    "description": "Item Description:\nRock Mineral Fossil - Geode Crystal Tree Sets, etc.\nApproximate Measurements (inches):\n9.5 x 10 x 4.75 Sizes Vary\nWeight (in lbs):\n3.5\nCondition:\nLOT Auction: Items are not tested or inspected for damages and are sold AS-IS. LOT auctions are not fully inventoried prior to shipment and may not be returned either partially or fully for any reason.\nSpecial Notes:\nAll items are sold AS-IS. Please study images for more details as they are part of the description.\nPlease note that all items are sold as is, NO REFUNDS.",
+    "score_reasons": [
+      "Opportunity term 'assorted' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Lower-priority term 'crystal tree' in title (-14)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+11)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'assorted' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Lower-priority term 'crystal tree' in title (-14)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+11)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287860644": {
+    "item_id": "287860644",
+    "listing_url": "https://shopgoodwill.com/item/287860644",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/9d7abd9e-9861-4efc-9679-cfb776e059e4olds_12101.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/0133dfd9-7249-4aee-b7c9-1d790f50c603olds_12102.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/4ad314e2-e1f7-488e-b075-177fff08fcc9olds_12103.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/0c2b06d1-3bcb-4079-8d62-6f2ae935e5f2olds_12104.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/48fdf5c7-b842-4d7e-aa08-1bc2163ec1ceolds_12105.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/5ef2ee51-cf5c-43d2-ba46-5865784b397folds_12106.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/4ad751b1-0d55-4d90-8169-8d393b8aeb16olds_12107.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/a1ed6e78-6943-45b4-8584-3cbbf6c31be9olds_12108.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/7c387644-12e5-4d9c-b731-d9ad568abdd9olds_12109.jpg"
+    ],
+    "description": "Item Description: LOT OF 3 STONES/CRYSTALS INCLUDING AN AMETHYST, AND AGATE GEODE AND STONE ELEPHANT FIGURE\nSize: 6.2LB\nAll Electronics are\nUNTESTED\nunless otherwise stated. All of our items featured are DONATIONS and all sales are FINAL. All BIDS are placed by the buyer with the understanding that this is a donated item that may contain unseen faults by our staff and is ultimately SOLD AS-IS as all available information is presented. Items come strictly as pictured and should be assumed to be AS-IS with possible unseen defects. We are NOT experts in any field. SOLD AS IS.\nThis is a USED item donated to Palmetto Goodwill. This item is pre-owned and may contain unseen flaws and imperfections in addition to the information listed here. Please see images for further detail and ask any questions you may have before making a bid.Due to inconsistencies in monitor display, colors shown may not be true to item's actual color. Please expect a slight color shift. Item may have wear and tear from usage. SOLD AS IS.\nAll items are sold AS-IS. We do our very best to describe and list items accurately. With that said, we are not experts in any one particular field. If you see a mistake we have made, please feel free to let us know.\nNo refunds will be issued without prior authorization and all requests are handled on a case by case basis. If you have a question about an item, please ask prior to bidding.\nPlease be aware that we will not permit refunds for items lost by shipping agency.\nPlease be aware that our customer service is monitored Monday-Friday 8am-4pm. Any emails sent outside those business hours or on holidays will be responded to the following business day.",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+2)",
+      "Shipping is calculated and not included in the price (-6)",
+      "6.2 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)",
+      "Score boundary adjustment (+3)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+2)",
+          "Shipping is calculated and not included in the price (-6)",
+          "6.2 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)",
+          "Score boundary adjustment (+3)"
         ],
         "matched_keywords": []
       }
@@ -800,39 +1107,276 @@
       }
     ]
   },
-  "287676963": {
-    "item_id": "287676963",
-    "listing_url": "https://shopgoodwill.com/item/287676963",
+  "ctbids-50760-5956477": {
+    "item_id": "ctbids-50760-5956477",
+    "listing_url": "https://ctbids.com/estate-sale/50760/item/5956477/PICKUP-GUIDELINES",
     "images": [
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/2268b3a0-1b56-4de9-850b-675fb1dec315rton_12121.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/0e94fe9e-6bb8-4df9-a01b-bd5304852a09rton_12122.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/e1a04f0b-3abc-4723-b520-49eb3df63686rton_12123.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/1e2d2017-015e-4ed7-9329-72c044d4247brton_12124.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/48b0bf74-a8aa-4b6f-80c6-b8af46c911b2rton_12125.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-12/008f79b2-4820-4d5a-8926-7fa49b2646c0rton_12126.jpg"
+      "https://image.ctbids.com/seller/2026-12-16T291606/5956477_wT5YBU.webp"
     ],
-    "description": "Item Description:\nRock Mineral Fossil - Geode Crystal Tree Sets, etc.\nApproximate Measurements (inches):\n9.5 x 10 x 4.75 Sizes Vary\nWeight (in lbs):\n3.5\nCondition:\nLOT Auction: Items are not tested or inspected for damages and are sold AS-IS. LOT auctions are not fully inventoried prior to shipment and may not be returned either partially or fully for any reason.\nSpecial Notes:\nAll items are sold AS-IS. Please study images for more details as they are part of the description.\nPlease note that all items are sold as is, NO REFUNDS.",
+    "description": "",
     "score_reasons": [
-      "Opportunity term 'assorted' in title (+2)",
-      "Opportunity term 'lot' in title (+2)",
-      "Lower-priority term 'crystal tree' in title (-14)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+11)"
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
     ],
     "hunt_scores": [
       {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
         "score_reasons": [
-          "Opportunity term 'assorted' in title (+2)",
-          "Opportunity term 'lot' in title (+2)",
-          "Lower-priority term 'crystal tree' in title (-14)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+11)"
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50650-5942377": {
+    "item_id": "ctbids-50650-5942377",
+    "listing_url": "https://ctbids.com/estate-sale/50650/item/5942377/Kitchen-Appliances-Crock-Pot-Keurig-Single-Cup-Not-Tested",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-13T13dffe/5942377_GmtI0S.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5921360": {
+    "item_id": "ctbids-50223-5921360",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5921360/Wade-Of-California-Ashtray-Copper-Bowl",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921360_QsIKfx.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50650-5943779": {
+    "item_id": "ctbids-50650-5943779",
+    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943779/Magic-Bullet-Blender-13-Piece-Set-Base-2-Blades-6-Cups-Mugs-4-Comfort-Lip-Rings",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943779_6ur0f7.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5865527": {
+    "item_id": "ctbids-50027-5865527",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5865527/MMS022-Women-s-German-Dirndl-Dress",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-18T6d6c17/5865527_dbmxKK.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5924854": {
+    "item_id": "ctbids-50027-5924854",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5924854/MMS120-Pink-White-Jade-Bangle-Bracelet-New",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-06T1de0c2/5817356_cXy4TJ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5924867": {
+    "item_id": "ctbids-50027-5924867",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5924867/MMS129-Lavender-Green-White-Jade-Bangle-Bracelet-New",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-06T1de0c2/5817374_MtK3O8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5930673": {
+    "item_id": "ctbids-50027-5930673",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5930673/MMS150-Na-Wailele-Scenic-Art-Photo-On-Metal-Of-The-Koolau-Mountains-By-Shane-Meyers",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930673_yb8SA8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5902908": {
+    "item_id": "ctbids-50027-5902908",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5902908/MMS085-Framed-Scenic-Art-Print-Of-Kawailoa-Beach",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-01T4e051a/5902908_CWQi44.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50630-5936889": {
+    "item_id": "ctbids-50630-5936889",
+    "listing_url": "https://ctbids.com/estate-sale/50630/item/5936889/Rare-March-1992-Playboy-Anna-Nicole-Smith-Cover",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5936889_5UXe8a.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50512-5916149": {
+    "item_id": "ctbids-50512-5916149",
+    "listing_url": "https://ctbids.com/estate-sale/50512/item/5916149/6-Finance-Books-Annuities-Florida-Workers-Compensation-FCCI-Story-Some-Signed",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5916149_O3m4T5.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -907,45 +1451,6 @@
           "Opportunity term 'lot' in title (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287860644": {
-    "item_id": "287860644",
-    "listing_url": "https://shopgoodwill.com/item/287860644",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/9d7abd9e-9861-4efc-9679-cfb776e059e4olds_12101.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/0133dfd9-7249-4aee-b7c9-1d790f50c603olds_12102.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/4ad314e2-e1f7-488e-b075-177fff08fcc9olds_12103.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/0c2b06d1-3bcb-4079-8d62-6f2ae935e5f2olds_12104.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/48fdf5c7-b842-4d7e-aa08-1bc2163ec1ceolds_12105.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/5ef2ee51-cf5c-43d2-ba46-5865784b397folds_12106.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/4ad751b1-0d55-4d90-8169-8d393b8aeb16olds_12107.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/a1ed6e78-6943-45b4-8584-3cbbf6c31be9olds_12108.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/177/Items/2026-12-10/7c387644-12e5-4d9c-b731-d9ad568abdd9olds_12109.jpg"
-    ],
-    "description": "Item Description: LOT OF 3 STONES/CRYSTALS INCLUDING AN AMETHYST, AND AGATE GEODE AND STONE ELEPHANT FIGURE\nSize: 6.2LB\nAll Electronics are\nUNTESTED\nunless otherwise stated. All of our items featured are DONATIONS and all sales are FINAL. All BIDS are placed by the buyer with the understanding that this is a donated item that may contain unseen faults by our staff and is ultimately SOLD AS-IS as all available information is presented. Items come strictly as pictured and should be assumed to be AS-IS with possible unseen defects. We are NOT experts in any field. SOLD AS IS.\nThis is a USED item donated to Palmetto Goodwill. This item is pre-owned and may contain unseen flaws and imperfections in addition to the information listed here. Please see images for further detail and ask any questions you may have before making a bid.Due to inconsistencies in monitor display, colors shown may not be true to item's actual color. Please expect a slight color shift. Item may have wear and tear from usage. SOLD AS IS.\nAll items are sold AS-IS. We do our very best to describe and list items accurately. With that said, we are not experts in any one particular field. If you see a mistake we have made, please feel free to let us know.\nNo refunds will be issued without prior authorization and all requests are handled on a case by case basis. If you have a question about an item, please ask prior to bidding.\nPlease be aware that we will not permit refunds for items lost by shipping agency.\nPlease be aware that our customer service is monitored Monday-Friday 8am-4pm. Any emails sent outside those business hours or on holidays will be responded to the following business day.",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+2)",
-      "Shipping is calculated and not included in the price (-6)",
-      "6.2 lb lot has unresolved shipping cost (-4)",
-      "Base score (+5)",
-      "Score boundary adjustment (+3)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+2)",
-          "Shipping is calculated and not included in the price (-6)",
-          "6.2 lb lot has unresolved shipping cost (-4)",
-          "Base score (+5)",
-          "Score boundary adjustment (+3)"
         ],
         "matched_keywords": []
       }

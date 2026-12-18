@@ -15,6 +15,7 @@
     "score_reasons": [
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -22,11 +23,12 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 23,
-        "relative_score": 0.767,
+        "score": 28,
+        "relative_score": 0.933,
         "score_reasons": [
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -142,42 +144,16 @@
       }
     ]
   },
-  "ctbids-50394-5915125": {
-    "item_id": "ctbids-50394-5915125",
-    "listing_url": "https://ctbids.com/estate-sale/50394/item/5915125/Batman-TV-Series-Movie-DVDs-Collection",
+  "ctbids-50756-5963532": {
+    "item_id": "ctbids-50756-5963532",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963532/Harry-and-the-Lady-Next-Door-by-Gene-Zion-Vintage-I-Can-Read-Hardcover-Harper-Row",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5915125_TM6V96.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50657-5938296": {
-    "item_id": "ctbids-50657-5938296",
-    "listing_url": "https://ctbids.com/estate-sale/50657/item/5938296/Vintage-Classical-Figural-Oil-Lamp-Cut-Glass-Font-Square-Base",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5938296_VbQUVp.webp"
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5949369_7QNVBS.webp"
     ],
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -185,10 +161,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 10,
+        "relative_score": 0.294,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -205,6 +182,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -212,10 +190,40 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 10,
+        "relative_score": 0.294,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50394-5915125": {
+    "item_id": "ctbids-50394-5915125",
+    "listing_url": "https://ctbids.com/estate-sale/50394/item/5915125/Batman-TV-Series-Movie-DVDs-Collection",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-03T8a1a98/5915125_TM6V96.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 9,
+        "relative_score": 0.265,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -228,6 +236,35 @@
     "listing_url": "https://ctbids.com/estate-sale/50657/item/5941266/Vintage-African-Orchid-Planting-Pots-McCoy-and-Others",
     "images": [
       "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941266_8l6MiP.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50657-5938296": {
+    "item_id": "ctbids-50657-5938296",
+    "listing_url": "https://ctbids.com/estate-sale/50657/item/5938296/Vintage-Classical-Figural-Oil-Lamp-Cut-Glass-Font-Square-Base",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5938296_VbQUVp.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -270,6 +307,114 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50543-5923109": {
+    "item_id": "ctbids-50543-5923109",
+    "listing_url": "https://ctbids.com/estate-sale/50543/item/5923109/Lighted-Round-Vanity-Mirror-Brass-Tone-and-Chrome-Beaded-Stem-Adjustable-Tilt-Inline-Switch",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5854783_pB7Cjc.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963533": {
+    "item_id": "ctbids-50756-5963533",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963533/Set-of-5-Children-s-Books-How-Many-Kisses-Good-Night-The-Telephone-Book-and-More",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5949377_FCGwqt.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50394-5932838": {
+    "item_id": "ctbids-50394-5932838",
+    "listing_url": "https://ctbids.com/estate-sale/50394/item/5932838/Anchor-Hocking-Punch-Bowl-Set",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5932838_9A1vgO.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50756-5963491": {
+    "item_id": "ctbids-50756-5963491",
+    "listing_url": "https://ctbids.com/estate-sale/50756/item/5963491/Set-of-2-Porcelain-Garlic-Dipping-Dishes-Hand-Painted-Garlic-Bulb-Sauce-Bowls-Gift-Box-3-5-in",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5856429_MPqN0N.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -358,6 +503,222 @@
       }
     ]
   },
+  "ctbids-50394-5924202": {
+    "item_id": "ctbids-50394-5924202",
+    "listing_url": "https://ctbids.com/estate-sale/50394/item/5924202/Performing-Arts-Wall-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-05T0034ff/5924202_Vst6Vg.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50394-5941019": {
+    "item_id": "ctbids-50394-5941019",
+    "listing_url": "https://ctbids.com/estate-sale/50394/item/5941019/Anchor-Hocking-Ball-More",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941019_H6g6jd.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50327-5895455": {
+    "item_id": "ctbids-50327-5895455",
+    "listing_url": "https://ctbids.com/estate-sale/50327/item/5895455/Mickey-Minnie-Mouse-Figurines-and-Whimsical-Dachshund-Collectibles",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5895455_DYpqps.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50657-5943310": {
+    "item_id": "ctbids-50657-5943310",
+    "listing_url": "https://ctbids.com/estate-sale/50657/item/5943310/Framed-Pastoral-Print-of-Young-Shepherdess-and-Lamb",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943310_cU0Crj.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5943200": {
+    "item_id": "ctbids-50395-5943200",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943200/Muffy-Vanderbear-Set-2",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943200_GOceEZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5943206": {
+    "item_id": "ctbids-50395-5943206",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943206/Hot-Wheels-Star-Trek-Enterprise-Klingon-Bird-Prey",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5943206_zLC8dB.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50395-5943207": {
+    "item_id": "ctbids-50395-5943207",
+    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943207/New-2003-Dr-Seuss-Cat-In-The-Hat-RC-Radio-Shack-Exclusive",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943207_zKNTp2.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50657-5941648": {
+    "item_id": "ctbids-50657-5941648",
+    "listing_url": "https://ctbids.com/estate-sale/50657/item/5941648/Girl-With-Gold-Butterfly",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941648_K9GMAd.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50736-5950441": {
     "item_id": "ctbids-50736-5950441",
     "listing_url": "https://ctbids.com/estate-sale/50736/item/5950441/Lot-of-various-comics-including-My-Name-is-Chaos-Comics",
@@ -378,56 +739,6 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50543-5923109": {
-    "item_id": "ctbids-50543-5923109",
-    "listing_url": "https://ctbids.com/estate-sale/50543/item/5923109/Lighted-Round-Vanity-Mirror-Brass-Tone-and-Chrome-Beaded-Stem-Adjustable-Tilt-Inline-Switch",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5854783_pB7Cjc.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50394-5924202": {
-    "item_id": "ctbids-50394-5924202",
-    "listing_url": "https://ctbids.com/estate-sale/50394/item/5924202/Performing-Arts-Wall-Decor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-05T0034ff/5924202_Vst6Vg.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -460,211 +771,11 @@
       }
     ]
   },
-  "ctbids-50394-5932838": {
-    "item_id": "ctbids-50394-5932838",
-    "listing_url": "https://ctbids.com/estate-sale/50394/item/5932838/Anchor-Hocking-Punch-Bowl-Set",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5932838_9A1vgO.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50394-5941019": {
-    "item_id": "ctbids-50394-5941019",
-    "listing_url": "https://ctbids.com/estate-sale/50394/item/5941019/Anchor-Hocking-Ball-More",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941019_H6g6jd.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50642-5939188": {
     "item_id": "ctbids-50642-5939188",
     "listing_url": "https://ctbids.com/estate-sale/50642/item/5939188/10-karat-gold-and-ruby-pin",
     "images": [
       "https://image.ctbids.com/seller/2026-12-11T451215/5939188_FixKrc.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50327-5895455": {
-    "item_id": "ctbids-50327-5895455",
-    "listing_url": "https://ctbids.com/estate-sale/50327/item/5895455/Mickey-Minnie-Mouse-Figurines-and-Whimsical-Dachshund-Collectibles",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-02T58ecf6/5895455_DYpqps.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50657-5943310": {
-    "item_id": "ctbids-50657-5943310",
-    "listing_url": "https://ctbids.com/estate-sale/50657/item/5943310/Framed-Pastoral-Print-of-Young-Shepherdess-and-Lamb",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943310_cU0Crj.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5943200": {
-    "item_id": "ctbids-50395-5943200",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943200/Muffy-Vanderbear-Set-2",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943200_GOceEZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5943206": {
-    "item_id": "ctbids-50395-5943206",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943206/Hot-Wheels-Star-Trek-Enterprise-Klingon-Bird-Prey",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5943206_zLC8dB.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50395-5943207": {
-    "item_id": "ctbids-50395-5943207",
-    "listing_url": "https://ctbids.com/estate-sale/50395/item/5943207/New-2003-Dr-Seuss-Cat-In-The-Hat-RC-Radio-Shack-Exclusive",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5943207_zKNTp2.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50657-5941648": {
-    "item_id": "ctbids-50657-5941648",
-    "listing_url": "https://ctbids.com/estate-sale/50657/item/5941648/Girl-With-Gold-Butterfly",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941648_K9GMAd.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -785,6 +896,281 @@
       }
     ]
   },
+  "ctbids-50760-5953423": {
+    "item_id": "ctbids-50760-5953423",
+    "listing_url": "https://ctbids.com/estate-sale/50760/item/5953423/Bulldog-Brand-1996-Old-Dominion-Knife-Collectors-1-of-125-Doctor-s-Knife-055-Solingen-Germany",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5953423_BTbK9h.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50757-5949163": {
+    "item_id": "ctbids-50757-5949163",
+    "listing_url": "https://ctbids.com/estate-sale/50757/item/5949163/1994-Classic-Johnny-Damon-Cream-of-the-Crop-C-5-WCG-10-Gem-Mint",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5147675_nI8oBi.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45783-5313178": {
+    "item_id": "ctbids-45783-5313178",
+    "listing_url": "https://ctbids.com/estate-sale/45783/item/5313178/A-Leather-Bag-A-Beaded-Crossbody-Bag-5-Bags-Of-Tin-Cones-2-Mini-Burden-Bags",
+    "images": [
+      "https://image.ctbids.com/seller/2026-06-18Tf0d2e8/5313178_Rd10zl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45783-5313179": {
+    "item_id": "ctbids-45783-5313179",
+    "listing_url": "https://ctbids.com/estate-sale/45783/item/5313179/Memorex-Movie-Recorder-And-Konica-Camera-In-Bag",
+    "images": [
+      "https://image.ctbids.com/seller/2026-06-18Tf0d2e8/5313179_pPDrwi.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5921637": {
+    "item_id": "ctbids-50223-5921637",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5921637/Wedgewood-Sage-Re-Tangular-Trinket-Box-And-Heart-Shaped-Jewelry-Dishes",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921637_Ck28jA.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-45783-5944015": {
+    "item_id": "ctbids-45783-5944015",
+    "listing_url": "https://ctbids.com/estate-sale/45783/item/5944015/1900-Morgan-Silver-Dollar-Bolo-Tie",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5944015_YHBeRR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5879051": {
+    "item_id": "ctbids-50027-5879051",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5879051/MMS034-Enerzen-Advanced-Portable-Air-Purification-System",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-21T8939e2/5879051_DxgsI6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5930431": {
+    "item_id": "ctbids-50027-5930431",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5930431/MMS146-Framed-Hand-Painted-Fish-Collage-By-Renee-Fakhrai",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930431_1AFvdP.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5935499": {
+    "item_id": "ctbids-50027-5935499",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5935499/MMS154-Pok-mon-Giant-Mug-Life-Size-Puzzle-Plush",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5935499_NKg3Pr.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50027-5902745": {
+    "item_id": "ctbids-50027-5902745",
+    "listing_url": "https://ctbids.com/estate-sale/50027/item/5902745/MMS082-Framed-Art-Photo-Of-A-Wave",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5902745_Z1EKWR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50373-5910383": {
+    "item_id": "ctbids-50373-5910383",
+    "listing_url": "https://ctbids.com/estate-sale/50373/item/5910383/JW425CF10-6-Vinyl-LPs-Kool-the-Gang-Patti-Austin-Rebbie-Jackson",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5910383_nUTrPc.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "287749126": {
     "item_id": "287749126",
     "listing_url": "https://shopgoodwill.com/item/287749126",
@@ -825,6 +1211,45 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+7)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5925455": {
+    "item_id": "ctbids-50223-5925455",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5925455/Vintage-Never-Used-SAAB-Case-With-Tire-Pressure-Gauge-Flashlight-Pen",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-06T1de0c2/5925455_H3CEWz.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-12)",
+      "Base score (+5)",
+      "Score boundary adjustment (+7)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "vintage-pens",
+        "label": "Vintage Pens",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Only 1 listing photo (-12)",
+          "Base score (+5)",
+          "Score boundary adjustment (+7)"
+        ],
+        "matched_keywords": []
+      },
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
