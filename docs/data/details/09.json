@@ -17,6 +17,7 @@
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
       "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -24,8 +25,8 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 57,
-        "relative_score": 1.9,
+        "score": 62,
+        "relative_score": 2.067,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'assorted' in title (+4)",
@@ -33,6 +34,7 @@
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
           "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -91,6 +93,60 @@
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50760-5949300": {
+    "item_id": "ctbids-50760-5949300",
+    "listing_url": "https://ctbids.com/estate-sale/50760/item/5949300/SHIPPING-COSTS",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5949300_v39BVF.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50757-5949146": {
+    "item_id": "ctbids-50757-5949146",
+    "listing_url": "https://ctbids.com/estate-sale/50757/item/5949146/2021-22-Donruss-Optic-PJ-Washington-Jr-110-Silver-Prizm-Pulsar-CCG-Gem-Mint-10",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5801215_Kx2UHh.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -187,6 +243,7 @@
     ],
     "description": "",
     "score_reasons": [
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -194,9 +251,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -212,6 +270,7 @@
     ],
     "description": "",
     "score_reasons": [
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -219,84 +278,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50223-5922026": {
-    "item_id": "ctbids-50223-5922026",
-    "listing_url": "https://ctbids.com/estate-sale/50223/item/5922026/Shur-Dri-Submersibke-Utility-Pump",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5922026_VtzslJ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50760-5949300": {
-    "item_id": "ctbids-50760-5949300",
-    "listing_url": "https://ctbids.com/estate-sale/50760/item/5949300/SHIPPING-COSTS",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5949300_v39BVF.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50757-5949146": {
-    "item_id": "ctbids-50757-5949146",
-    "listing_url": "https://ctbids.com/estate-sale/50757/item/5949146/2021-22-Donruss-Optic-PJ-Washington-Jr-110-Silver-Prizm-Pulsar-CCG-Gem-Mint-10",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5801215_Kx2UHh.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -312,6 +297,7 @@
     ],
     "description": "",
     "score_reasons": [
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -319,9 +305,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -334,6 +321,33 @@
     "listing_url": "https://ctbids.com/estate-sale/50650/item/5943826/Various-Lights-Batteries-Surge-Protector-Extension-Cord-Infrared-Thermometer-Charger",
     "images": [
       "https://image.ctbids.com/seller/2026-12-13T13dffe/5943826_XjxP1o.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5922026": {
+    "item_id": "ctbids-50223-5922026",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5922026/Shur-Dri-Submersibke-Utility-Pump",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5922026_VtzslJ.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -788,40 +802,6 @@
       }
     ]
   },
-  "287625323": {
-    "item_id": "287625323",
-    "listing_url": "https://shopgoodwill.com/item/287625323",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/efd596ad-0216-46c9-bd95-ee648a20d611ianL_12151.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/c3fd162d-24a9-4d02-9630-2e50ca2878edianL_12152.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/41df564c-86e3-4bd3-b986-314771c3f1f8ianL_12153.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/96ff1910-b101-4668-90fa-b2b0ffb019b9ianL_12154.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/4ff54b7c-995f-4a48-a229-c4feb9127f99ianL_12155.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/7f463a39-2d95-4f49-bae4-f67860ba0669ianL_12156.jpg"
-    ],
-    "description": "This listing includes two vintage Avon Deluxe lipsticks in the shade Clear Red. Each lipstick is housed in its original decorative metal tube, one gold-tone and one brushed silver-tone, both featuring a jeweled snowflake design on the lid. The lipsticks are unused with the original bullet shape intact. Both original cardboard boxes are included, showing wear and discoloration typical of age. Manufactured by Avon Products, Inc., New York, N.Y., these lipsticks are marked Clear Red on the boxes and tube bases. These items are suitable for collection or display as vintage cosmetics. *Lipsticks are unused. Goodwill INW does not recommend using expired/vintage cosmetic products. Goodwill INW is not responsible for any adverse reactions that may occur if products are used*",
-    "score_reasons": [
-      "Lower-priority term 'used' in description (-4)",
-      "Shipping is calculated and not included in the price (-5)",
-      "Base score (+5)",
-      "Score boundary adjustment (+4)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "vintage-electron-tubes",
-        "label": "Vintage Electron Tubes",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Lower-priority term 'used' in description (-4)",
-          "Shipping is calculated and not included in the price (-5)",
-          "Base score (+5)",
-          "Score boundary adjustment (+4)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "287724205": {
     "item_id": "287724205",
     "listing_url": "https://shopgoodwill.com/item/287724205",
@@ -854,6 +834,40 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+7)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287625323": {
+    "item_id": "287625323",
+    "listing_url": "https://shopgoodwill.com/item/287625323",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/efd596ad-0216-46c9-bd95-ee648a20d611ianL_12151.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/c3fd162d-24a9-4d02-9630-2e50ca2878edianL_12152.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/41df564c-86e3-4bd3-b986-314771c3f1f8ianL_12153.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/96ff1910-b101-4668-90fa-b2b0ffb019b9ianL_12154.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/4ff54b7c-995f-4a48-a229-c4feb9127f99ianL_12155.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-15/7f463a39-2d95-4f49-bae4-f67860ba0669ianL_12156.jpg"
+    ],
+    "description": "This listing includes two vintage Avon Deluxe lipsticks in the shade Clear Red. Each lipstick is housed in its original decorative metal tube, one gold-tone and one brushed silver-tone, both featuring a jeweled snowflake design on the lid. The lipsticks are unused with the original bullet shape intact. Both original cardboard boxes are included, showing wear and discoloration typical of age. Manufactured by Avon Products, Inc., New York, N.Y., these lipsticks are marked Clear Red on the boxes and tube bases. These items are suitable for collection or display as vintage cosmetics. *Lipsticks are unused. Goodwill INW does not recommend using expired/vintage cosmetic products. Goodwill INW is not responsible for any adverse reactions that may occur if products are used*",
+    "score_reasons": [
+      "Lower-priority term 'used' in description (-4)",
+      "Shipping is calculated and not included in the price (-5)",
+      "Base score (+5)",
+      "Score boundary adjustment (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "vintage-electron-tubes",
+        "label": "Vintage Electron Tubes",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Lower-priority term 'used' in description (-4)",
+          "Shipping is calculated and not included in the price (-5)",
+          "Base score (+5)",
+          "Score boundary adjustment (+4)"
         ],
         "matched_keywords": []
       }

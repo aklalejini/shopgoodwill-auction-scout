@@ -221,6 +221,7 @@
       "Opportunity term 'specimen' in title (+4)",
       "Opportunity term 'assorted' in description (+2)",
       "Only the top 3 opportunity term matches count; 4 weaker overlap(s) ignored",
+      "1 bid near close (+2)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -228,13 +229,14 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 12,
-        "relative_score": 0.4,
+        "score": 14,
+        "relative_score": 0.467,
         "score_reasons": [
           "Opportunity term 'collection' in title (+7)",
           "Opportunity term 'specimen' in title (+4)",
           "Opportunity term 'assorted' in description (+2)",
           "Only the top 3 opportunity term matches count; 4 weaker overlap(s) ignored",
+          "1 bid near close (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -296,6 +298,33 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50650-5943476": {
+    "item_id": "ctbids-50650-5943476",
+    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943476/Child-s-Play-Basket-With-Dolls-Light-Up-Stuffed-Animal-2-Little-Trolls",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943476_sAJnuk.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -438,14 +467,15 @@
       }
     ]
   },
-  "ctbids-50760-5949288": {
-    "item_id": "ctbids-50760-5949288",
-    "listing_url": "https://ctbids.com/estate-sale/50760/item/5949288/Case-XX-6254-HBSS-Jigged-Bone-Hobo-Trapper-Pocket-Knife-with-Tin",
+  "ctbids-50650-5943541": {
+    "item_id": "ctbids-50650-5943541",
+    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943541/Fun-Kitchen-TGI-FRIDAY-Tall-Drink-Glass-2-Flower-Vases-Small-Plant-Holder",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5949288_YdlmQR.webp"
+      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943541_bJXwdJ.webp"
     ],
     "description": "",
     "score_reasons": [
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -453,9 +483,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -463,11 +494,92 @@
       }
     ]
   },
-  "ctbids-50650-5943541": {
-    "item_id": "ctbids-50650-5943541",
-    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943541/Fun-Kitchen-TGI-FRIDAY-Tall-Drink-Glass-2-Flower-Vases-Small-Plant-Holder",
+  "ctbids-45783-5945315": {
+    "item_id": "ctbids-45783-5945315",
+    "listing_url": "https://ctbids.com/estate-sale/45783/item/5945315/Women-s-Athletic-Wear-Pants-Size-XS-S",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943541_bJXwdJ.webp"
+      "https://image.ctbids.com/seller/2026-12-11T451215/5945315_m8cEi0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50223-5927563": {
+    "item_id": "ctbids-50223-5927563",
+    "listing_url": "https://ctbids.com/estate-sale/50223/item/5927563/Pottery-Barn-Circular-Spiral-Wrought-Iron-Wall-Mounted-30-Inch-Candle-Holder",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5927563_Lbu5g4.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50650-5943793": {
+    "item_id": "ctbids-50650-5943793",
+    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943793/11-Brockway-Flower-Of-The-Month-Glass-Tumblers-5-H-8-12-Ounces",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943793_N78vBB.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50760-5949288": {
+    "item_id": "ctbids-50760-5949288",
+    "listing_url": "https://ctbids.com/estate-sale/50760/item/5949288/Case-XX-6254-HBSS-Jigged-Bone-Hobo-Trapper-Pocket-Knife-with-Tin",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5949288_YdlmQR.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -513,101 +625,70 @@
       }
     ]
   },
-  "ctbids-50650-5943476": {
-    "item_id": "ctbids-50650-5943476",
-    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943476/Child-s-Play-Basket-With-Dolls-Light-Up-Stuffed-Animal-2-Little-Trolls",
+  "287900139": {
+    "item_id": "287900139",
+    "listing_url": "https://shopgoodwill.com/item/287900139",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943476_sAJnuk.webp"
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/aed370dd-cbc2-4661-ab3d-c8376e290374port_12171.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/4e8f53ea-0d0b-4a8d-81a0-696c9f4fcea8port_12172.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3bbd54f8-6eb5-4b98-9abd-09a41f09d31cport_12173.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3f079db6-922c-43a9-a08e-ef7f1e72d1ddport_12174.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/56b6fe9b-7b43-4c3b-8cc5-bfb76464eef4port_12175.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3ebf44b6-d83e-4436-bc8e-6fb76b527f10port_12176.jpg"
     ],
-    "description": "",
+    "description": "Sodalite Mineral Specimen\nPolished Oval Palm Stone / Paperweight\nNatural Blue Sodalite with Orange and Black Matrix Inclusions\nThis polished sodalite specimen features deep royal blue banding accented by grey, black, and reddish-orange mineral inclusions. Cut with a smooth domed top and a flat base, this substantial piece functions well as a display stone, paperweight, or meditation palm stone. Sodalite is a tectosilicate mineral prized by collectors for its rich blue hue and varied crystalline patterns.\nNatural polished sodalite displaying rich blue coloration and contrast veining\nSmoothly contoured oval cabochon / freeform shape with a flat bottom for stable display\nSubstantial hand-feel suitable for lapidary collections or desk display\nMeasures approximately 6.6 inches long by 3.6 inches wide by 1.8 inches high\nCondition:\nHigh-gloss polish across the domed surface. Natural internal fissure lines, minor surface pits, and texture variations inherent to natural geological stone formation. Underside is flat with minor edge irregularities typical of lapidary cutting.",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'specimen' in title (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 3,
+        "relative_score": 0.1,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'specimen' in title (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
     ]
   },
-  "ctbids-45783-5945315": {
-    "item_id": "ctbids-45783-5945315",
-    "listing_url": "https://ctbids.com/estate-sale/45783/item/5945315/Women-s-Athletic-Wear-Pants-Size-XS-S",
+  "287341510": {
+    "item_id": "287341510",
+    "listing_url": "https://shopgoodwill.com/item/287341510",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5945315_m8cEi0.webp"
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/52b9b6e4-b125-4ddc-9bf1-a1955a514937port_11141.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/2fd3ded8-da5f-4322-a7e7-a43ad2a61b7bport_11142.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/074496b6-f9de-4c29-a94e-a72b0b227bb0port_11143.jpg"
     ],
-    "description": "",
+    "description": "Carved Mineral Egg Specimen\nPolished Stone Egg Display Piece\nLavender and Cream Natural Crystal\nThis decorative egg-shaped display specimen is carved and hand-polished from natural mineral stone. It showcases banded layers ranging from soft lavender and violet to warm cream and translucent grey matrix. Polished mineral eggs have been cherished as decorative accents, meditation stones, and lapidary collector specimens for centuries, highlighting the intrinsic geological beauty and natural crystallization of the earth.\nSmoothly polished egg form suitable for display stands or desktop arrangement\nFeatures natural mineral banding in shades of lavender, violet, and off-white\nSubstantial solid stone construction with high-gloss polished finish\nNatural inclusions, fissures, and color zoning unique to the specimen\nCondition:\nSmooth high-gloss polish across the entire exterior. Minor natural internal veins and surface fissures characteristic of natural crystalline stone. Free of notable chips, post-production impact fractures, or repairs.",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'specimen' in title (+4)",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'carved' in title (-7)",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+8)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50223-5927563": {
-    "item_id": "ctbids-50223-5927563",
-    "listing_url": "https://ctbids.com/estate-sale/50223/item/5927563/Pottery-Barn-Circular-Spiral-Wrought-Iron-Wall-Mounted-30-Inch-Candle-Holder",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-07T9c7443/5927563_Lbu5g4.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50650-5943793": {
-    "item_id": "ctbids-50650-5943793",
-    "listing_url": "https://ctbids.com/estate-sale/50650/item/5943793/11-Brockway-Flower-Of-The-Month-Glass-Tumblers-5-H-8-12-Ounces",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-13T13dffe/5943793_N78vBB.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'specimen' in title (+4)",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'carved' in title (-7)",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+8)"
         ],
         "matched_keywords": []
       }
@@ -658,38 +739,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287900139": {
-    "item_id": "287900139",
-    "listing_url": "https://shopgoodwill.com/item/287900139",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/aed370dd-cbc2-4661-ab3d-c8376e290374port_12171.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/4e8f53ea-0d0b-4a8d-81a0-696c9f4fcea8port_12172.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3bbd54f8-6eb5-4b98-9abd-09a41f09d31cport_12173.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3f079db6-922c-43a9-a08e-ef7f1e72d1ddport_12174.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/56b6fe9b-7b43-4c3b-8cc5-bfb76464eef4port_12175.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-17/3ebf44b6-d83e-4436-bc8e-6fb76b527f10port_12176.jpg"
-    ],
-    "description": "Sodalite Mineral Specimen\nPolished Oval Palm Stone / Paperweight\nNatural Blue Sodalite with Orange and Black Matrix Inclusions\nThis polished sodalite specimen features deep royal blue banding accented by grey, black, and reddish-orange mineral inclusions. Cut with a smooth domed top and a flat base, this substantial piece functions well as a display stone, paperweight, or meditation palm stone. Sodalite is a tectosilicate mineral prized by collectors for its rich blue hue and varied crystalline patterns.\nNatural polished sodalite displaying rich blue coloration and contrast veining\nSmoothly contoured oval cabochon / freeform shape with a flat bottom for stable display\nSubstantial hand-feel suitable for lapidary collections or desk display\nMeasures approximately 6.6 inches long by 3.6 inches wide by 1.8 inches high\nCondition:\nHigh-gloss polish across the domed surface. Natural internal fissure lines, minor surface pits, and texture variations inherent to natural geological stone formation. Underside is flat with minor edge irregularities typical of lapidary cutting.",
-    "score_reasons": [
-      "Opportunity term 'specimen' in title (+4)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 3,
-        "relative_score": 0.1,
-        "score_reasons": [
-          "Opportunity term 'specimen' in title (+4)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -915,41 +964,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287341510": {
-    "item_id": "287341510",
-    "listing_url": "https://shopgoodwill.com/item/287341510",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/52b9b6e4-b125-4ddc-9bf1-a1955a514937port_11141.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/2fd3ded8-da5f-4322-a7e7-a43ad2a61b7bport_11142.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-11-14/074496b6-f9de-4c29-a94e-a72b0b227bb0port_11143.jpg"
-    ],
-    "description": "Carved Mineral Egg Specimen\nPolished Stone Egg Display Piece\nLavender and Cream Natural Crystal\nThis decorative egg-shaped display specimen is carved and hand-polished from natural mineral stone. It showcases banded layers ranging from soft lavender and violet to warm cream and translucent grey matrix. Polished mineral eggs have been cherished as decorative accents, meditation stones, and lapidary collector specimens for centuries, highlighting the intrinsic geological beauty and natural crystallization of the earth.\nSmoothly polished egg form suitable for display stands or desktop arrangement\nFeatures natural mineral banding in shades of lavender, violet, and off-white\nSubstantial solid stone construction with high-gloss polished finish\nNatural inclusions, fissures, and color zoning unique to the specimen\nCondition:\nSmooth high-gloss polish across the entire exterior. Minor natural internal veins and surface fissures characteristic of natural crystalline stone. Free of notable chips, post-production impact fractures, or repairs.",
-    "score_reasons": [
-      "Opportunity term 'specimen' in title (+4)",
-      "Lower-priority term 'decorative' in description (-8)",
-      "Lower-priority term 'carved' in title (-7)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+12)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'specimen' in title (+4)",
-          "Lower-priority term 'decorative' in description (-8)",
-          "Lower-priority term 'carved' in title (-7)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+12)"
         ],
         "matched_keywords": []
       }
