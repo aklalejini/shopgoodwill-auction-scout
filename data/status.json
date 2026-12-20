@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T08:00:30.577752+00:00",
-  "active_count": 2500,
-  "high_priority_count": 13,
+  "generated_at": "2026-12-20T14:28:13.210831+00:00",
+  "active_count": 2501,
+  "high_priority_count": 14,
   "archived_count": 1000,
   "search_failures": [
     "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 54,
-  "relevance_filtered_count": 728,
-  "potentially_high_value_count": 13,
+  "detail_requests_completed": 21,
+  "relevance_filtered_count": 731,
+  "potentially_high_value_count": 14,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 66
+    "images_processed": 72
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -24,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 500,
-      "detail_requests_attempted": 34
+      "active_count": 501,
+      "detail_requests_attempted": 1
     },
     {
       "id": "gsa-auctions",
@@ -50,7 +50,7 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 336
+      "active_count": 337
     },
     {
       "id": "sealed-vintage-media",
