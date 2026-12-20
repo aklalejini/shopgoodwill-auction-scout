@@ -45,7 +45,6 @@
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
       "High-value signal 'art pottery' in title (+14)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -53,12 +52,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 23,
-        "relative_score": 0.676,
+        "score": 21,
+        "relative_score": 0.618,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "High-value signal 'art pottery' in title (+14)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -203,6 +201,35 @@
       }
     ]
   },
+  "ctbids-50628-5950453": {
+    "item_id": "ctbids-50628-5950453",
+    "listing_url": "https://ctbids.com/estate-sale/50628/item/5950453/Vintage-Watch-Lot",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5918405_gCT5CI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "286974716": {
     "item_id": "286974716",
     "listing_url": "https://shopgoodwill.com/item/286974716",
@@ -274,35 +301,6 @@
         "matched_keywords": [
           "parker"
         ]
-      }
-    ]
-  },
-  "ctbids-50628-5950453": {
-    "item_id": "ctbids-50628-5950453",
-    "listing_url": "https://ctbids.com/estate-sale/50628/item/5950453/Vintage-Watch-Lot",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5918405_gCT5CI.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 10,
-        "relative_score": 0.294,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
       }
     ]
   },
@@ -1084,9 +1082,10 @@
     "score_reasons": [
       "Opportunity term 'assorted' in title (+2)",
       "Lower-priority term 'decor' in title (-8)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)",
-      "Score boundary adjustment (+7)"
+      "Score boundary adjustment (+3)"
     ],
     "hunt_scores": [
       {
@@ -1097,9 +1096,10 @@
         "score_reasons": [
           "Opportunity term 'assorted' in title (+2)",
           "Lower-priority term 'decor' in title (-8)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
-          "Score boundary adjustment (+7)"
+          "Score boundary adjustment (+3)"
         ],
         "matched_keywords": []
       }

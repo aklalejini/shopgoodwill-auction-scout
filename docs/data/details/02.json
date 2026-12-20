@@ -16,6 +16,7 @@
       "Opportunity term 'specimen' in description (+4)",
       "Opportunity term 'assorted' in description (+2)",
       "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+      "0 bids near close (+4)",
       "Flat shipping is only $0.01 (+10)",
       "Base score (+5)"
     ],
@@ -23,13 +24,14 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 28,
-        "relative_score": 0.933,
+        "score": 32,
+        "relative_score": 1.067,
         "score_reasons": [
           "Opportunity term 'collection' in title (+7)",
           "Opportunity term 'specimen' in description (+4)",
           "Opportunity term 'assorted' in description (+2)",
           "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+          "0 bids near close (+4)",
           "Flat shipping is only $0.01 (+10)",
           "Base score (+5)"
         ],
@@ -105,11 +107,13 @@
   "ctbids-50659-5952216": {
     "item_id": "ctbids-50659-5952216",
     "listing_url": "https://ctbids.com/estate-sale/50659/item/5952216/Dark-Green-Sterling-Silver-Trillion-Ring",
-    "images": [],
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5952216_ZLEItE.webp"
+    ],
     "description": "",
     "score_reasons": [
       "High-value signal 'sterling silver' in title (+18)",
-      "Only 0 listing photos (-5)",
+      "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
     "hunt_scores": [
@@ -120,7 +124,7 @@
         "relative_score": 0.559,
         "score_reasons": [
           "High-value signal 'sterling silver' in title (+18)",
-          "Only 0 listing photos (-5)",
+          "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
         "matched_keywords": []
@@ -700,6 +704,33 @@
       }
     ]
   },
+  "ctbids-50793-5953894": {
+    "item_id": "ctbids-50793-5953894",
+    "listing_url": "https://ctbids.com/estate-sale/50793/item/5953894/Mikasa-Mediterrania-Rick-Rack-4037-BR-Lidded-Sugar-Bowl-Creamer",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5953894_7DB4O8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "287895299": {
     "item_id": "287895299",
     "listing_url": "https://shopgoodwill.com/item/287895299",
@@ -768,60 +799,6 @@
           "Lower-priority term 'tumbled stones' in description (-10)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50793-5953894": {
-    "item_id": "ctbids-50793-5953894",
-    "listing_url": "https://ctbids.com/estate-sale/50793/item/5953894/Mikasa-Mediterrania-Rick-Rack-4037-BR-Lidded-Sugar-Bowl-Creamer",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5953894_7DB4O8.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50587-5928392": {
-    "item_id": "ctbids-50587-5928392",
-    "listing_url": "https://ctbids.com/estate-sale/50587/item/5928392/Sears-Craftsman-4-x-36-in-Belt-6-in-Disc-Sander-with-a-1-3-HP-motor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-07T9c7443/5928392_1oC396.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -957,6 +934,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50815/item/5960717/Framed-1998-Cross-Stitch-Teapot-Wall-Art-A-True-Friend-is-a-Found-Treasure",
     "images": [
       "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960717_Hfk0eO.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50587-5928392": {
+    "item_id": "ctbids-50587-5928392",
+    "listing_url": "https://ctbids.com/estate-sale/50587/item/5928392/Sears-Craftsman-4-x-36-in-Belt-6-in-Disc-Sander-with-a-1-3-HP-motor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-07T9c7443/5928392_1oC396.webp"
     ],
     "description": "",
     "score_reasons": [

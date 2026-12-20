@@ -1,7 +1,7 @@
 {
   "8:2": {
     "id": "8:2",
-    "count": 23,
+    "count": 27,
     "item_ids": [
       "288087354",
       "288039487",
@@ -25,6 +25,10 @@
       "288184358",
       "288185037",
       "288190575",
+      "288199972",
+      "288200181",
+      "288199542",
+      "288198907",
       "287275239"
     ],
     "combined_shipping_unavailable": false,
@@ -59,121 +63,6 @@
     "close_window_hours": 72,
     "seller_id": "122",
     "seller": "Goodwill of the Olympics and Rainier Region"
-  },
-  "122:1": {
-    "id": "122:1",
-    "count": 11,
-    "item_ids": [
-      "287454618",
-      "287458884",
-      "287482788",
-      "287452944",
-      "287496527",
-      "287583522",
-      "287583458",
-      "287586399",
-      "287736733",
-      "287734629",
-      "287870404"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "122",
-    "seller": "Goodwill of the Olympics and Rainier Region"
-  },
-  "28:1": {
-    "id": "28:1",
-    "count": 3,
-    "item_ids": [
-      "287548537",
-      "287535935",
-      "287624582"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "28",
-    "seller": "Goodwill Industries of Northwest Ohio"
-  },
-  "59:1": {
-    "id": "59:1",
-    "count": 15,
-    "item_ids": [
-      "287486445",
-      "287498375",
-      "287620632",
-      "287624678",
-      "287621612",
-      "287608695",
-      "287593497",
-      "287621311",
-      "287621853",
-      "287592443",
-      "287603704",
-      "287620869",
-      "287621737",
-      "287742874",
-      "287778593"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "59",
-    "seller": "Goodwill Industries of Lane & South Coast Counties"
-  },
-  "134:1": {
-    "id": "134:1",
-    "count": 7,
-    "item_ids": [
-      "287664986",
-      "287467326",
-      "287521091",
-      "287552974",
-      "287467212",
-      "287557507",
-      "287612199"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "134",
-    "seller": "Goodwill of North Central Wisconsin"
-  },
-  "ctbids-379:1": {
-    "id": "ctbids-379:1",
-    "count": 3,
-    "item_ids": [
-      "ctbids-50654-5936376",
-      "ctbids-50654-5946829",
-      "ctbids-50654-5946846"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "ctbids-379",
-    "seller": "Venice, FL"
-  },
-  "192:1": {
-    "id": "192:1",
-    "count": 4,
-    "item_ids": [
-      "287761188",
-      "287912040",
-      "288039667",
-      "288036213"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "192",
-    "seller": "Easterseals-Goodwill Northern Rocky Mountain -SLC"
-  },
-  "102:1": {
-    "id": "102:1",
-    "count": 2,
-    "item_ids": [
-      "288158761",
-      "288145061"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "102",
-    "seller": "Goodwill of Central Iowa"
   },
   "8:1": {
     "id": "8:1",
@@ -221,6 +110,70 @@
     "seller_id": "8",
     "seller": "Goodwill Industries of the Columbia Willamette"
   },
+  "134:1": {
+    "id": "134:1",
+    "count": 7,
+    "item_ids": [
+      "287664986",
+      "287467326",
+      "287521091",
+      "287552974",
+      "287467212",
+      "287557507",
+      "287612199"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "134",
+    "seller": "Goodwill of North Central Wisconsin"
+  },
+  "ctbids-379:1": {
+    "id": "ctbids-379:1",
+    "count": 3,
+    "item_ids": [
+      "ctbids-50654-5936376",
+      "ctbids-50654-5946829",
+      "ctbids-50654-5946846"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "ctbids-379",
+    "seller": "Venice, FL"
+  },
+  "122:1": {
+    "id": "122:1",
+    "count": 11,
+    "item_ids": [
+      "287454618",
+      "287458884",
+      "287482788",
+      "287452944",
+      "287496527",
+      "287583522",
+      "287583458",
+      "287586399",
+      "287736733",
+      "287734629",
+      "287870404"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "122",
+    "seller": "Goodwill of the Olympics and Rainier Region"
+  },
+  "28:1": {
+    "id": "28:1",
+    "count": 3,
+    "item_ids": [
+      "287548537",
+      "287535935",
+      "287624582"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "28",
+    "seller": "Goodwill Industries of Northwest Ohio"
+  },
   "ctbids-538:1": {
     "id": "ctbids-538:1",
     "count": 9,
@@ -239,6 +192,71 @@
     "close_window_hours": 72,
     "seller_id": "ctbids-538",
     "seller": "Arlington Virginia"
+  },
+  "59:1": {
+    "id": "59:1",
+    "count": 15,
+    "item_ids": [
+      "287486445",
+      "287498375",
+      "287620632",
+      "287624678",
+      "287621612",
+      "287608695",
+      "287593497",
+      "287621311",
+      "287621853",
+      "287592443",
+      "287603704",
+      "287620869",
+      "287621737",
+      "287742874",
+      "287778593"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "59",
+    "seller": "Goodwill Industries of Lane & South Coast Counties"
+  },
+  "192:1": {
+    "id": "192:1",
+    "count": 4,
+    "item_ids": [
+      "287761188",
+      "287912040",
+      "288039667",
+      "288036213"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "192",
+    "seller": "Easterseals-Goodwill Northern Rocky Mountain -SLC"
+  },
+  "102:1": {
+    "id": "102:1",
+    "count": 2,
+    "item_ids": [
+      "288158761",
+      "288145061"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "102",
+    "seller": "Goodwill of Central Iowa"
+  },
+  "ctbids-443:1": {
+    "id": "ctbids-443:1",
+    "count": 4,
+    "item_ids": [
+      "ctbids-50628-5941474",
+      "ctbids-50628-5941891",
+      "ctbids-50628-5941908",
+      "ctbids-50628-5941956"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "ctbids-443",
+    "seller": "Fuquay-Varina & South Raleigh, NC"
   },
   "5:1": {
     "id": "5:1",
@@ -297,57 +315,6 @@
     "close_window_hours": 72,
     "seller_id": "136",
     "seller": "Goodwill Industries of Southern NJ & Philadelphia"
-  },
-  "122:4": {
-    "id": "122:4",
-    "count": 3,
-    "item_ids": [
-      "284530894",
-      "284527788",
-      "284544711"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "122",
-    "seller": "Goodwill of the Olympics and Rainier Region"
-  },
-  "ctbids-443:1": {
-    "id": "ctbids-443:1",
-    "count": 4,
-    "item_ids": [
-      "ctbids-50628-5941474",
-      "ctbids-50628-5941891",
-      "ctbids-50628-5941908",
-      "ctbids-50628-5941956"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "ctbids-443",
-    "seller": "Fuquay-Varina & South Raleigh, NC"
-  },
-  "87:1": {
-    "id": "87:1",
-    "count": 2,
-    "item_ids": [
-      "287893617",
-      "288031387"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "87",
-    "seller": "Goodwill Industries of Greater Cleveland & East Central Ohio"
-  },
-  "171:1": {
-    "id": "171:1",
-    "count": 2,
-    "item_ids": [
-      "287755725",
-      "287772778"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "171",
-    "seller": "Goodwill Industries of Northeast Iowa, Inc."
   },
   "ctbids-50117:1": {
     "id": "ctbids-50117:1",
@@ -456,7 +423,7 @@
   },
   "ctbids-50842:1": {
     "id": "ctbids-50842:1",
-    "count": 372,
+    "count": 374,
     "item_ids": [
       "ctbids-50842-5963203",
       "ctbids-50842-5966835",
@@ -826,15 +793,54 @@
       "ctbids-50842-5966797",
       "ctbids-50842-5966895",
       "ctbids-50842-5966934",
+      "ctbids-50842-5967444",
       "ctbids-50842-5966793",
       "ctbids-50842-5966798",
       "ctbids-50842-5966902",
-      "ctbids-50842-5966935"
+      "ctbids-50842-5966935",
+      "ctbids-50842-5967447"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
     "seller_id": "ctbids-50842",
     "seller": "Irvine & Lake Forest"
+  },
+  "122:4": {
+    "id": "122:4",
+    "count": 3,
+    "item_ids": [
+      "284530894",
+      "284527788",
+      "284544711"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "122",
+    "seller": "Goodwill of the Olympics and Rainier Region"
+  },
+  "87:1": {
+    "id": "87:1",
+    "count": 2,
+    "item_ids": [
+      "287893617",
+      "288031387"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "87",
+    "seller": "Goodwill Industries of Greater Cleveland & East Central Ohio"
+  },
+  "171:1": {
+    "id": "171:1",
+    "count": 2,
+    "item_ids": [
+      "287755725",
+      "287772778"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "171",
+    "seller": "Goodwill Industries of Northeast Iowa, Inc."
   },
   "15:2": {
     "id": "15:2",
@@ -848,49 +854,9 @@
     "seller_id": "15",
     "seller": "Southern Oregon Goodwill Industries"
   },
-  "146:2": {
-    "id": "146:2",
-    "count": 2,
-    "item_ids": [
-      "288018625",
-      "288025778"
-    ],
-    "combined_shipping_unavailable": true,
-    "close_window_hours": 72,
-    "seller_id": "146",
-    "seller": "Corbet Rd NCPA Dubois"
-  },
-  "15:1": {
-    "id": "15:1",
-    "count": 3,
-    "item_ids": [
-      "287498460",
-      "287503423",
-      "287503389"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "15",
-    "seller": "Southern Oregon Goodwill Industries"
-  },
-  "386:1": {
-    "id": "386:1",
-    "count": 5,
-    "item_ids": [
-      "287966581",
-      "288106651",
-      "288183210",
-      "288180802",
-      "288181105"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "386",
-    "seller": "Goodwill Newark Ohio"
-  },
   "ctbids-50659:1": {
     "id": "ctbids-50659:1",
-    "count": 102,
+    "count": 100,
     "item_ids": [
       "ctbids-50659-5941759",
       "ctbids-50659-5952135",
@@ -991,9 +957,7 @@
       "ctbids-50659-5951398",
       "ctbids-50659-5951417",
       "ctbids-50659-5951399",
-      "ctbids-50659-5951420",
-      "ctbids-50659-5951400",
-      "ctbids-50659-5951423"
+      "ctbids-50659-5951420"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
@@ -1141,6 +1105,18 @@
     "seller_id": "ctbids-50557",
     "seller": "Jupiter & Stuart"
   },
+  "146:2": {
+    "id": "146:2",
+    "count": 2,
+    "item_ids": [
+      "288018625",
+      "288025778"
+    ],
+    "combined_shipping_unavailable": true,
+    "close_window_hours": 72,
+    "seller_id": "146",
+    "seller": "Corbet Rd NCPA Dubois"
+  },
   "19:1": {
     "id": "19:1",
     "count": 7,
@@ -1158,23 +1134,51 @@
     "seller_id": "19",
     "seller": "Goodwill Industries of the Inland Northwest"
   },
-  "106:1": {
-    "id": "106:1",
+  "15:1": {
+    "id": "15:1",
+    "count": 3,
+    "item_ids": [
+      "287498460",
+      "287503423",
+      "287503389"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "15",
+    "seller": "Southern Oregon Goodwill Industries"
+  },
+  "386:1": {
+    "id": "386:1",
+    "count": 5,
+    "item_ids": [
+      "287966581",
+      "288106651",
+      "288183210",
+      "288180802",
+      "288181105"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "386",
+    "seller": "Goodwill Newark Ohio"
+  },
+  "73:1": {
+    "id": "73:1",
     "count": 8,
     "item_ids": [
-      "287477880",
-      "287614264",
-      "287590479",
-      "287330784",
-      "287592687",
-      "287327817",
-      "288062548",
-      "287722686"
+      "287584999",
+      "287602771",
+      "287593477",
+      "287767496",
+      "287749163",
+      "287782451",
+      "287690051",
+      "287772918"
     ],
-    "combined_shipping_unavailable": true,
+    "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "106",
-    "seller": "Goodwill-Easter Seals MN"
+    "seller_id": "73",
+    "seller": "Goodwill of Colorado"
   },
   "ctbids-50654:1": {
     "id": "ctbids-50654:1",
@@ -1496,23 +1500,35 @@
     "seller_id": "ctbids-50761",
     "seller": "Tewksbury, MA"
   },
-  "73:1": {
-    "id": "73:1",
+  "106:1": {
+    "id": "106:1",
     "count": 8,
     "item_ids": [
-      "287584999",
-      "287602771",
-      "287593477",
-      "287767496",
-      "287749163",
-      "287782451",
-      "287690051",
-      "287772918"
+      "287477880",
+      "287614264",
+      "287590479",
+      "287330784",
+      "287592687",
+      "287327817",
+      "288062548",
+      "287722686"
+    ],
+    "combined_shipping_unavailable": true,
+    "close_window_hours": 72,
+    "seller_id": "106",
+    "seller": "Goodwill-Easter Seals MN"
+  },
+  "344:1": {
+    "id": "344:1",
+    "count": 2,
+    "item_ids": [
+      "287691210",
+      "287836071"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "73",
-    "seller": "Goodwill of Colorado"
+    "seller_id": "344",
+    "seller": "Zanesville Welfare Organization and Goodwill Industries, Inc."
   },
   "ctbids-50793:1": {
     "id": "ctbids-50793:1",
@@ -1822,21 +1838,6 @@
     "seller_id": "145",
     "seller": "Rappahannock Goodwill Industries Inc."
   },
-  "12:1": {
-    "id": "12:1",
-    "count": 5,
-    "item_ids": [
-      "287233029",
-      "287103588",
-      "286589011",
-      "286974716",
-      "287507038"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "12",
-    "seller": "Goodwill Industries of San Diego County"
-  },
   "ctbids-50512:1": {
     "id": "ctbids-50512:1",
     "count": 15,
@@ -1881,18 +1882,6 @@
     "seller_id": "ctbids-50532",
     "seller": "Twin Cities Central"
   },
-  "344:1": {
-    "id": "344:1",
-    "count": 2,
-    "item_ids": [
-      "287691210",
-      "287836071"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "344",
-    "seller": "Zanesville Welfare Organization and Goodwill Industries, Inc."
-  },
   "ctbids-50526:1": {
     "id": "ctbids-50526:1",
     "count": 14,
@@ -1917,44 +1906,20 @@
     "seller_id": "ctbids-50526",
     "seller": "San Antonio Central, TX"
   },
-  "148:1": {
-    "id": "148:1",
-    "count": 17,
+  "12:1": {
+    "id": "12:1",
+    "count": 5,
     "item_ids": [
-      "287925489",
-      "287961295",
-      "287958099",
-      "288101674",
-      "288088141",
-      "288076383",
-      "288101654",
-      "288094826",
-      "288098475",
-      "288063826",
-      "288183820",
-      "288175770",
-      "288150064",
-      "288135170",
-      "288150000",
-      "288182034",
-      "288149924"
+      "287233029",
+      "287103588",
+      "286589011",
+      "286974716",
+      "287507038"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "148",
-    "seller": "Goodwill Industries of Southern Arizona"
-  },
-  "77:1": {
-    "id": "77:1",
-    "count": 2,
-    "item_ids": [
-      "287608262",
-      "287831507"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "77",
-    "seller": "Goodwill Industries of Southwestern Michigan"
+    "seller_id": "12",
+    "seller": "Goodwill Industries of San Diego County"
   },
   "147:1": {
     "id": "147:1",
@@ -1975,42 +1940,6 @@
     "close_window_hours": 72,
     "seller_id": "147",
     "seller": "Goodwill of Southern Nevada"
-  },
-  "29:2": {
-    "id": "29:2",
-    "count": 14,
-    "item_ids": [
-      "287755789",
-      "287750242",
-      "287801866",
-      "287746488",
-      "287756230",
-      "287753880",
-      "287753644",
-      "287934193",
-      "287911725",
-      "287900785",
-      "287901129",
-      "287926618",
-      "287900139",
-      "287901525"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "29",
-    "seller": "Goodwill of Greater Milwaukee and Chicago"
-  },
-  "84:1": {
-    "id": "84:1",
-    "count": 2,
-    "item_ids": [
-      "287586689",
-      "287860510"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "84",
-    "seller": "Youngstown Area Goodwill Industries, Inc."
   },
   "ctbids-50841:1": {
     "id": "ctbids-50841:1",
@@ -2472,89 +2401,81 @@
     "seller_id": "ctbids-50841",
     "seller": "Irvine & Lake Forest"
   },
-  "58:1": {
-    "id": "58:1",
-    "count": 2,
+  "148:1": {
+    "id": "148:1",
+    "count": 18,
     "item_ids": [
-      "288142113",
-      "288028416"
+      "287925489",
+      "287961295",
+      "287958099",
+      "288101674",
+      "288088141",
+      "288076383",
+      "288101654",
+      "288094826",
+      "288098475",
+      "288063826",
+      "288183820",
+      "288175770",
+      "288150064",
+      "288135170",
+      "288150000",
+      "288182034",
+      "288149924",
+      "288202102"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "58",
-    "seller": "Goodwill of Western Missouri & Eastern Kansas"
+    "seller_id": "148",
+    "seller": "Goodwill Industries of Southern Arizona"
   },
-  "134:2": {
-    "id": "134:2",
+  "77:1": {
+    "id": "77:1",
     "count": 2,
     "item_ids": [
-      "287955238",
-      "287877151"
+      "287608262",
+      "287831507"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "134",
-    "seller": "Goodwill of North Central Wisconsin"
+    "seller_id": "77",
+    "seller": "Goodwill Industries of Southwestern Michigan"
   },
-  "352:2": {
-    "id": "352:2",
-    "count": 2,
+  "29:2": {
+    "id": "29:2",
+    "count": 14,
     "item_ids": [
-      "287960905",
-      "288031101"
-    ],
-    "combined_shipping_unavailable": true,
-    "close_window_hours": 72,
-    "seller_id": "352",
-    "seller": "Brookville NCPA"
-  },
-  "29:3": {
-    "id": "29:3",
-    "count": 9,
-    "item_ids": [
-      "288133266",
-      "288129163",
-      "288148530",
-      "288133330",
-      "288129599",
-      "288121348",
-      "288182465",
-      "288183203",
-      "288128800"
+      "287755789",
+      "287750242",
+      "287801866",
+      "287746488",
+      "287756230",
+      "287753880",
+      "287753644",
+      "287934193",
+      "287911725",
+      "287900785",
+      "287901129",
+      "287926618",
+      "287900139",
+      "287901525"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
     "seller_id": "29",
     "seller": "Goodwill of Greater Milwaukee and Chicago"
   },
-  "66:1": {
-    "id": "66:1",
-    "count": 6,
+  "84:1": {
+    "id": "84:1",
+    "count": 2,
     "item_ids": [
-      "287605606",
-      "287659633",
-      "287672188",
-      "287754833",
-      "287729784",
-      "287889618"
+      "287586689",
+      "287860510"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "66",
-    "seller": "Goodwill-Suncoast"
-  },
-  "86:1": {
-    "id": "86:1",
-    "count": 3,
-    "item_ids": [
-      "287617147",
-      "287724205",
-      "288061289"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "86",
-    "seller": "Goodwill Industries of West Michigan, Inc."
+    "seller_id": "84",
+    "seller": "Youngstown Area Goodwill Industries, Inc."
   },
   "ctbids-50373:1": {
     "id": "ctbids-50373:1",
@@ -2697,31 +2618,76 @@
     "seller_id": "ctbids-50431",
     "seller": "Gilbert, AZ"
   },
-  "62:1": {
-    "id": "62:1",
-    "count": 4,
+  "58:1": {
+    "id": "58:1",
+    "count": 2,
     "item_ids": [
-      "288073420",
-      "287489059",
-      "287621599",
-      "287627762"
+      "288142113",
+      "288028416"
     ],
     "combined_shipping_unavailable": false,
     "close_window_hours": 72,
-    "seller_id": "62",
-    "seller": "Goodwill Industries of San Francisco"
+    "seller_id": "58",
+    "seller": "Goodwill of Western Missouri & Eastern Kansas"
   },
-  "17:1": {
-    "id": "17:1",
+  "134:2": {
+    "id": "134:2",
     "count": 2,
     "item_ids": [
-      "288190918",
-      "288191412"
+      "287955238",
+      "287877151"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "134",
+    "seller": "Goodwill of North Central Wisconsin"
+  },
+  "352:2": {
+    "id": "352:2",
+    "count": 2,
+    "item_ids": [
+      "287960905",
+      "288031101"
     ],
     "combined_shipping_unavailable": true,
     "close_window_hours": 72,
-    "seller_id": "17",
-    "seller": "Goodwill of The Finger Lakes"
+    "seller_id": "352",
+    "seller": "Brookville NCPA"
+  },
+  "29:3": {
+    "id": "29:3",
+    "count": 9,
+    "item_ids": [
+      "288133266",
+      "288129163",
+      "288148530",
+      "288133330",
+      "288129599",
+      "288121348",
+      "288182465",
+      "288183203",
+      "288128800"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "29",
+    "seller": "Goodwill of Greater Milwaukee and Chicago"
+  },
+  "66:1": {
+    "id": "66:1",
+    "count": 6,
+    "item_ids": [
+      "287605606",
+      "287659633",
+      "287672188",
+      "287754833",
+      "287729784",
+      "287889618"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "66",
+    "seller": "Goodwill-Suncoast"
   },
   "ctbids-50607:1": {
     "id": "ctbids-50607:1",
@@ -2767,6 +2733,45 @@
     "close_window_hours": 72,
     "seller_id": "ctbids-50709",
     "seller": "Elgin, IL"
+  },
+  "86:1": {
+    "id": "86:1",
+    "count": 3,
+    "item_ids": [
+      "287617147",
+      "287724205",
+      "288061289"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "86",
+    "seller": "Goodwill Industries of West Michigan, Inc."
+  },
+  "62:1": {
+    "id": "62:1",
+    "count": 4,
+    "item_ids": [
+      "288073420",
+      "287489059",
+      "287621599",
+      "287627762"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "62",
+    "seller": "Goodwill Industries of San Francisco"
+  },
+  "17:1": {
+    "id": "17:1",
+    "count": 2,
+    "item_ids": [
+      "288190918",
+      "288191412"
+    ],
+    "combined_shipping_unavailable": true,
+    "close_window_hours": 72,
+    "seller_id": "17",
+    "seller": "Goodwill of The Finger Lakes"
   },
   "ctbids-49663:1": {
     "id": "ctbids-49663:1",
@@ -2903,6 +2908,52 @@
     "seller_id": "ctbids-49663",
     "seller": "Columbia West, SC"
   },
+  "ctbids-50815:1": {
+    "id": "ctbids-50815:1",
+    "count": 24,
+    "item_ids": [
+      "ctbids-50815-5960695",
+      "ctbids-50815-5959358",
+      "ctbids-50815-5960699",
+      "ctbids-50815-5960707",
+      "ctbids-50815-5956243",
+      "ctbids-50815-5960709",
+      "ctbids-50815-5959760",
+      "ctbids-50815-5960717",
+      "ctbids-50815-5959232",
+      "ctbids-50815-5960718",
+      "ctbids-50815-5956207",
+      "ctbids-50815-5960719",
+      "ctbids-50815-5956267",
+      "ctbids-50815-5960721",
+      "ctbids-50815-5959796",
+      "ctbids-50815-5960724",
+      "ctbids-50815-5960399",
+      "ctbids-50815-5960726",
+      "ctbids-50815-5960727",
+      "ctbids-50815-5960388",
+      "ctbids-50815-5960730",
+      "ctbids-50815-5956227",
+      "ctbids-50815-5959743",
+      "ctbids-50815-5960737"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "ctbids-50815",
+    "seller": "Dublin & Westerville, OH"
+  },
+  "107:1": {
+    "id": "107:1",
+    "count": 2,
+    "item_ids": [
+      "287721305",
+      "287747743"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "107",
+    "seller": "Goodwill Columbus"
+  },
   "26:1": {
     "id": "26:1",
     "count": 2,
@@ -2968,80 +3019,6 @@
     "seller_id": "25",
     "seller": "Goodwill Industries of Kentucky - Lexington"
   },
-  "136:2": {
-    "id": "136:2",
-    "count": 2,
-    "item_ids": [
-      "288113666",
-      "288004716"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "136",
-    "seller": "Goodwill Industries of Southern NJ & Philadelphia"
-  },
-  "ctbids-50815:1": {
-    "id": "ctbids-50815:1",
-    "count": 24,
-    "item_ids": [
-      "ctbids-50815-5960695",
-      "ctbids-50815-5959358",
-      "ctbids-50815-5960699",
-      "ctbids-50815-5960707",
-      "ctbids-50815-5956243",
-      "ctbids-50815-5960709",
-      "ctbids-50815-5959760",
-      "ctbids-50815-5960717",
-      "ctbids-50815-5959232",
-      "ctbids-50815-5960718",
-      "ctbids-50815-5956207",
-      "ctbids-50815-5960719",
-      "ctbids-50815-5956267",
-      "ctbids-50815-5960721",
-      "ctbids-50815-5959796",
-      "ctbids-50815-5960724",
-      "ctbids-50815-5960399",
-      "ctbids-50815-5960726",
-      "ctbids-50815-5960727",
-      "ctbids-50815-5960388",
-      "ctbids-50815-5960730",
-      "ctbids-50815-5956227",
-      "ctbids-50815-5959743",
-      "ctbids-50815-5960737"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "ctbids-50815",
-    "seller": "Dublin & Westerville, OH"
-  },
-  "107:1": {
-    "id": "107:1",
-    "count": 2,
-    "item_ids": [
-      "287721305",
-      "287747743"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "107",
-    "seller": "Goodwill Columbus"
-  },
-  "155:1": {
-    "id": "155:1",
-    "count": 6,
-    "item_ids": [
-      "287536104",
-      "287832714",
-      "287777058",
-      "287911524",
-      "287911573",
-      "287930576"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "155",
-    "seller": "Goodwill Industries of the Columbia, Inc. Pasco, WA"
-  },
   "ctbids-50013:1": {
     "id": "ctbids-50013:1",
     "count": 16,
@@ -3067,6 +3044,34 @@
     "close_window_hours": 72,
     "seller_id": "ctbids-50013",
     "seller": "North Denver, Longmont and Boulder"
+  },
+  "136:2": {
+    "id": "136:2",
+    "count": 2,
+    "item_ids": [
+      "288113666",
+      "288004716"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "136",
+    "seller": "Goodwill Industries of Southern NJ & Philadelphia"
+  },
+  "155:1": {
+    "id": "155:1",
+    "count": 6,
+    "item_ids": [
+      "287536104",
+      "287832714",
+      "287777058",
+      "287911524",
+      "287911573",
+      "287930576"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "155",
+    "seller": "Goodwill Industries of the Columbia, Inc. Pasco, WA"
   },
   "26:2": {
     "id": "26:2",
@@ -3138,6 +3143,31 @@
     "seller_id": "2",
     "seller": "Goodwill of Orange County"
   },
+  "ctbids-50415:1": {
+    "id": "ctbids-50415:1",
+    "count": 15,
+    "item_ids": [
+      "ctbids-50415-5901160",
+      "ctbids-50415-5901163",
+      "ctbids-50415-5901473",
+      "ctbids-50415-5901475",
+      "ctbids-50415-5901476",
+      "ctbids-50415-5901477",
+      "ctbids-50415-5901481",
+      "ctbids-50415-5901482",
+      "ctbids-50415-5901483",
+      "ctbids-50415-5901484",
+      "ctbids-50415-5901486",
+      "ctbids-50415-5907037",
+      "ctbids-50415-5907038",
+      "ctbids-50415-5907039",
+      "ctbids-50415-5907040"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "ctbids-50415",
+    "seller": "Caring Transitions of East Denver"
+  },
   "159:1": {
     "id": "159:1",
     "count": 2,
@@ -3186,6 +3216,18 @@
     "seller_id": "155",
     "seller": "Goodwill Industries of the Columbia, Inc. Pasco, WA"
   },
+  "148:2": {
+    "id": "148:2",
+    "count": 2,
+    "item_ids": [
+      "288200062",
+      "288199519"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "148",
+    "seller": "Goodwill Industries of Southern Arizona"
+  },
   "19:2": {
     "id": "19:2",
     "count": 6,
@@ -3201,31 +3243,6 @@
     "close_window_hours": 72,
     "seller_id": "19",
     "seller": "Goodwill Industries of the Inland Northwest"
-  },
-  "ctbids-50415:1": {
-    "id": "ctbids-50415:1",
-    "count": 15,
-    "item_ids": [
-      "ctbids-50415-5901160",
-      "ctbids-50415-5901163",
-      "ctbids-50415-5901473",
-      "ctbids-50415-5901475",
-      "ctbids-50415-5901476",
-      "ctbids-50415-5901477",
-      "ctbids-50415-5901481",
-      "ctbids-50415-5901482",
-      "ctbids-50415-5901483",
-      "ctbids-50415-5901484",
-      "ctbids-50415-5901486",
-      "ctbids-50415-5907037",
-      "ctbids-50415-5907038",
-      "ctbids-50415-5907039",
-      "ctbids-50415-5907040"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "ctbids-50415",
-    "seller": "Caring Transitions of East Denver"
   },
   "106:2": {
     "id": "106:2",
@@ -3328,6 +3345,30 @@
     "seller_id": "16",
     "seller": "Goodwill Industries of South Florida"
   },
+  "34:1": {
+    "id": "34:1",
+    "count": 2,
+    "item_ids": [
+      "287901236",
+      "287468470"
+    ],
+    "combined_shipping_unavailable": true,
+    "close_window_hours": 72,
+    "seller_id": "34",
+    "seller": "Goodwill Industries of the Palm Beaches"
+  },
+  "376:1": {
+    "id": "376:1",
+    "count": 2,
+    "item_ids": [
+      "287686688",
+      "288054668"
+    ],
+    "combined_shipping_unavailable": true,
+    "close_window_hours": 72,
+    "seller_id": "376",
+    "seller": "Goodwill of Greater Washington D.C. -VA"
+  },
   "16:12": {
     "id": "16:12",
     "count": 3,
@@ -3367,30 +3408,6 @@
     "seller_id": "16",
     "seller": "Goodwill Industries of South Florida"
   },
-  "34:1": {
-    "id": "34:1",
-    "count": 2,
-    "item_ids": [
-      "287901236",
-      "287468470"
-    ],
-    "combined_shipping_unavailable": true,
-    "close_window_hours": 72,
-    "seller_id": "34",
-    "seller": "Goodwill Industries of the Palm Beaches"
-  },
-  "376:1": {
-    "id": "376:1",
-    "count": 2,
-    "item_ids": [
-      "287686688",
-      "288054668"
-    ],
-    "combined_shipping_unavailable": true,
-    "close_window_hours": 72,
-    "seller_id": "376",
-    "seller": "Goodwill of Greater Washington D.C. -VA"
-  },
   "367:1": {
     "id": "367:1",
     "count": 3,
@@ -3416,18 +3433,6 @@
     "seller_id": "195",
     "seller": "Goodwill Industries of Middle Georgia"
   },
-  "140:1": {
-    "id": "140:1",
-    "count": 2,
-    "item_ids": [
-      "287692409",
-      "287774228"
-    ],
-    "combined_shipping_unavailable": false,
-    "close_window_hours": 72,
-    "seller_id": "140",
-    "seller": "MERS/Missouri Goodwill Industries"
-  },
   "120:1": {
     "id": "120:1",
     "count": 2,
@@ -3439,6 +3444,18 @@
     "close_window_hours": 72,
     "seller_id": "120",
     "seller": "Goodwill Industries of the Redwood Empire"
+  },
+  "140:1": {
+    "id": "140:1",
+    "count": 2,
+    "item_ids": [
+      "287692409",
+      "287774228"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "140",
+    "seller": "MERS/Missouri Goodwill Industries"
   },
   "12:2": {
     "id": "12:2",
@@ -3475,6 +3492,18 @@
     "close_window_hours": 72,
     "seller_id": "348",
     "seller": "Hampton – Goodwill of Central & Coastal Virginia"
+  },
+  "145:2": {
+    "id": "145:2",
+    "count": 2,
+    "item_ids": [
+      "288133095",
+      "288204308"
+    ],
+    "combined_shipping_unavailable": false,
+    "close_window_hours": 72,
+    "seller_id": "145",
+    "seller": "Rappahannock Goodwill Industries Inc."
   },
   "16:6": {
     "id": "16:6",

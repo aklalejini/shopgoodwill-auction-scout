@@ -567,7 +567,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -578,34 +578,7 @@
         "score": 3,
         "relative_score": 0.088,
         "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50793-5953298": {
-    "item_id": "ctbids-50793-5953298",
-    "listing_url": "https://ctbids.com/estate-sale/50793/item/5953298/Floral-Porcelain-Urn-Table-Lamp-with-Fabric-Shade",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5953298_UGCT9S.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -648,7 +621,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -659,7 +632,7 @@
         "score": 3,
         "relative_score": 0.088,
         "score_reasons": [
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -772,6 +745,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50654/item/5937070/Textured-Pebble-Glass-Bowl",
     "images": [
       "https://image.ctbids.com/seller/2026-12-11T451215/5937070_p5I7F8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50793-5953298": {
+    "item_id": "ctbids-50793-5953298",
+    "listing_url": "https://ctbids.com/estate-sale/50793/item/5953298/Floral-Porcelain-Urn-Table-Lamp-with-Fabric-Shade",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5953298_UGCT9S.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1037,6 +1035,38 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+22)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288202102": {
+    "item_id": "288202102",
+    "listing_url": "https://shopgoodwill.com/item/288202102",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/bd820db4-5a18-4db5-b968-521f89f5369brton_12201.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/4ce28047-c251-4e45-af2d-1521526a1ddbrton_12202.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/cc9c9ba7-85f5-4ab0-9a12-8a3c20883c3frton_12203.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/d55e4a66-f89f-4f8d-a86f-f3aba8b6a9f8rton_12204.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/90aff630-3ae1-412c-b1bd-54383dabf0e3rton_12205.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-20/7bef724d-c623-443a-8488-5b62e0c5fec1rton_12206.jpg"
+    ],
+    "description": "Item Description:\nCut And Polished Agate Geode Slab\nApproximate Measurements (inches):\n6 x 4.25 x 2\nWeight (in lbs):\n2.85\nCondition:\nFair. Wear includes chips, dust/dirt, scratches, scuffs\nSpecial Notes:\nAll items are sold AS-IS. Please study images for more details as they are part of the description.\nPlease note that all items are sold as is, NO REFUNDS.",
+    "score_reasons": [
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+1)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+1)"
         ],
         "matched_keywords": []
       }

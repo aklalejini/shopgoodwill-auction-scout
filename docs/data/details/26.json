@@ -240,7 +240,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'lot' in title (+4)",
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -252,7 +252,7 @@
         "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -611,33 +611,6 @@
       }
     ]
   },
-  "ctbids-49663-5812906": {
-    "item_id": "ctbids-49663-5812906",
-    "listing_url": "https://ctbids.com/estate-sale/49663/item/5812906/Walking-Sticks",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-04T8616ba/5812906_FI2pB4.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50628-5941687": {
     "item_id": "ctbids-50628-5941687",
     "listing_url": "https://ctbids.com/estate-sale/50628/item/5941687/Honeywell-FocusPro-6000-Programmable-Thermostat",
@@ -735,6 +708,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50793/item/5952827/Dolly-Parton-Tabletops-Unlimited-2021-Spring-Floral-Ceramic-Kitchen-Canister-Set",
     "images": [
       "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5952827_oYQ2hy.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49663-5812906": {
+    "item_id": "ctbids-49663-5812906",
+    "listing_url": "https://ctbids.com/estate-sale/49663/item/5812906/Walking-Sticks",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-04T8616ba/5812906_FI2pB4.webp"
     ],
     "description": "",
     "score_reasons": [
