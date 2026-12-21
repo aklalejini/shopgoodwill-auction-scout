@@ -53,6 +53,7 @@
     "score_reasons": [
       "Opportunity term 'geology' in description (+10)",
       "Opportunity term 'specimen' in title (+4)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -60,11 +61,12 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 13,
-        "relative_score": 0.433,
+        "score": 17,
+        "relative_score": 0.567,
         "score_reasons": [
           "Opportunity term 'geology' in description (+10)",
           "Opportunity term 'specimen' in title (+4)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -204,6 +206,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -211,10 +214,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 8,
+        "relative_score": 0.235,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -330,6 +334,44 @@
       }
     ]
   },
+  "287498375": {
+    "item_id": "287498375",
+    "listing_url": "https://shopgoodwill.com/item/287498375",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/23d64a9e-e43b-4061-855c-0ba05b76d5bbah11_12141.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/6516166f-1a08-420a-a702-b85d5851783cah11_12142.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/c07ce4d4-5154-4656-995c-24106559deffah11_12143.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/2f6554b7-34da-4761-9032-5d3500993eb7ah11_12144.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/b461860a-334e-412e-b31a-bb1fd4a47327ah11_12145.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/e5e166bb-ca11-4d18-b97f-47cae1b8e7a9ah11_12146.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/dc68c6df-28bd-40cf-866e-5429712a6372ah11_12147.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/68be5643-3788-4a68-a731-3398043d09b7ah11_12148.jpg"
+    ],
+    "description": "Clear Quartz Cluster with Green Calcite Crystal Mineral Specimens Set\nThis listing includes two mineral specimens. The first is a cluster of clear quartz crystals embedded in a rough, earthy brown matrix. The quartz points are well-formed, transparent, and feature light tan inclusions. The second specimen is a green calcite crystal cluster with rich green coloration, layered translucent crystals, and a natural unpolished base. Both specimens are in natural condition with visible raw surfaces. The quartz cluster measures approximately 8 inches in length, and the green calcite cluster measures approximately 5 inches in length.\nProduct Size:\n8 x 9.5 x 2.75 in\n4.65 lb",
+    "score_reasons": [
+      "Opportunity term 'specimen' in description (+4)",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "4.65 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 3,
+        "relative_score": 0.1,
+        "score_reasons": [
+          "Opportunity term 'specimen' in description (+4)",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "4.65 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50737-5948754": {
     "item_id": "ctbids-50737-5948754",
     "listing_url": "https://ctbids.com/estate-sale/50737/item/5948754/Cracker-Barrel-Season-of-Peace-Tea-Set",
@@ -405,6 +447,33 @@
       }
     ]
   },
+  "ctbids-50738-5939124": {
+    "item_id": "ctbids-50738-5939124",
+    "listing_url": "https://ctbids.com/estate-sale/50738/item/5939124/CP423-Teletubbies-TY-Beanies-And-More-2",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5939124_48eiMA.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50562-5940144": {
     "item_id": "ctbids-50562-5940144",
     "listing_url": "https://ctbids.com/estate-sale/50562/item/5940144/Swarovski-Crystal-Macaw-Chrome-Green",
@@ -460,31 +529,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50542/item/5961234/Retired-James-Avery-French-Scroll-Heart-Pendant",
     "images": [
       "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961234_kzBBBl.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50738-5939124": {
-    "item_id": "ctbids-50738-5939124",
-    "listing_url": "https://ctbids.com/estate-sale/50738/item/5939124/CP423-Teletubbies-TY-Beanies-And-More-2",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5939124_48eiMA.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -675,6 +719,82 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287498460": {
+    "item_id": "287498460",
+    "listing_url": "https://shopgoodwill.com/item/287498460",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12141.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12142.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12143.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12144.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12145.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12146.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12147.png",
+      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12148.png"
+    ],
+    "description": "Fossilized Colonial Coral Specimen Stone Brown 3.15 lbs Natural Display Rock - Natural rough fossilized coral specimen with exposed polygonal corallite patterns, tubular structures, and natural crevices. Weighs 3.15 lbs as shown on the scale with raw, unpolished edges and earthy brown coloration.",
+    "score_reasons": [
+      "Opportunity term 'specimen' in title (+4)",
+      "Less relevant category 'Jewelry' (-12)",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'specimen' in title (+4)",
+          "Less relevant category 'Jewelry' (-12)",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "287538319": {
+    "item_id": "287538319",
+    "listing_url": "https://shopgoodwill.com/item/287538319",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/1e10cba3-962c-401b-8de3-4c7efcd19a9b0828_12071.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/33fb36ec-562d-4976-a1b4-83932dfd093f0828_12072.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/e85c8e19-bfe1-4ba3-b9f0-37e377d563680828_12073.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/df7e7ffa-af38-4678-8cf4-0f4c408f016d0828_12074.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/8edeecfc-3ec5-4b1d-b698-1df1302b19e80828_12075.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/63bc0f5e-a491-4990-813f-9fcbba56f5b40828_12076.jpg"
+    ],
+    "description": "Framed Minerals Copper Postal Commemorative Society 22kt Gold Stamp Replica\nCondition:\nGood - shows some sign of wear\nSold As-is\nSee Photos\nDISCLAIMER: By Bidding On An Item, The Buyer Understands & Accepts That: A) Items Are Represented To The Best Of Our Ability, Through Pictures & Description. B) The Majority Of Our Items Are Used & Have Been Donated; Therefore All Items Are Sold As-Is With No Warranties Expressed Or Implied. C) Items Are Unable To Be Tested & Therefore The Working Condition Is Not Guaranteed. D) Items Have Not Been Authenticated, Certified Or Researched, Unless Otherwise Stated. E) Non-Payment Will Result In Account Restrictions",
+    "score_reasons": [
+      "Opportunity term 'minerals' in title (+1)",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "$5.00 handling charge (-4)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'minerals' in title (+1)",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "$5.00 handling charge (-4)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -900,118 +1020,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287498460": {
-    "item_id": "287498460",
-    "listing_url": "https://shopgoodwill.com/item/287498460",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12141.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12142.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12143.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12144.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12145.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12146.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12147.png",
-      "https://shopgoodwillimages.azureedge.net/production/15/Items/2026-12-14/4f1df51c-3766-47a5-9a1f-61cc7ac36159burg_12148.png"
-    ],
-    "description": "Fossilized Colonial Coral Specimen Stone Brown 3.15 lbs Natural Display Rock - Natural rough fossilized coral specimen with exposed polygonal corallite patterns, tubular structures, and natural crevices. Weighs 3.15 lbs as shown on the scale with raw, unpolished edges and earthy brown coloration.",
-    "score_reasons": [
-      "Opportunity term 'specimen' in title (+4)",
-      "Less relevant category 'Jewelry' (-12)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+9)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'specimen' in title (+4)",
-          "Less relevant category 'Jewelry' (-12)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+9)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287538319": {
-    "item_id": "287538319",
-    "listing_url": "https://shopgoodwill.com/item/287538319",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/1e10cba3-962c-401b-8de3-4c7efcd19a9b0828_12071.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/33fb36ec-562d-4976-a1b4-83932dfd093f0828_12072.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/e85c8e19-bfe1-4ba3-b9f0-37e377d563680828_12073.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/df7e7ffa-af38-4678-8cf4-0f4c408f016d0828_12074.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/8edeecfc-3ec5-4b1d-b698-1df1302b19e80828_12075.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/127/Items/2026-12-07/63bc0f5e-a491-4990-813f-9fcbba56f5b40828_12076.jpg"
-    ],
-    "description": "Framed Minerals Copper Postal Commemorative Society 22kt Gold Stamp Replica\nCondition:\nGood - shows some sign of wear\nSold As-is\nSee Photos\nDISCLAIMER: By Bidding On An Item, The Buyer Understands & Accepts That: A) Items Are Represented To The Best Of Our Ability, Through Pictures & Description. B) The Majority Of Our Items Are Used & Have Been Donated; Therefore All Items Are Sold As-Is With No Warranties Expressed Or Implied. C) Items Are Unable To Be Tested & Therefore The Working Condition Is Not Guaranteed. D) Items Have Not Been Authenticated, Certified Or Researched, Unless Otherwise Stated. E) Non-Payment Will Result In Account Restrictions",
-    "score_reasons": [
-      "Opportunity term 'minerals' in title (+1)",
-      "Shipping is calculated and not included in the price (-6)",
-      "$5.00 handling charge (-4)",
-      "Base score (+5)",
-      "Score boundary adjustment (+4)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'minerals' in title (+1)",
-          "Shipping is calculated and not included in the price (-6)",
-          "$5.00 handling charge (-4)",
-          "Base score (+5)",
-          "Score boundary adjustment (+4)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "287498375": {
-    "item_id": "287498375",
-    "listing_url": "https://shopgoodwill.com/item/287498375",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/23d64a9e-e43b-4061-855c-0ba05b76d5bbah11_12141.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/6516166f-1a08-420a-a702-b85d5851783cah11_12142.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/c07ce4d4-5154-4656-995c-24106559deffah11_12143.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/2f6554b7-34da-4761-9032-5d3500993eb7ah11_12144.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/b461860a-334e-412e-b31a-bb1fd4a47327ah11_12145.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/e5e166bb-ca11-4d18-b97f-47cae1b8e7a9ah11_12146.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/dc68c6df-28bd-40cf-866e-5429712a6372ah11_12147.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-14/68be5643-3788-4a68-a731-3398043d09b7ah11_12148.jpg"
-    ],
-    "description": "Clear Quartz Cluster with Green Calcite Crystal Mineral Specimens Set\nThis listing includes two mineral specimens. The first is a cluster of clear quartz crystals embedded in a rough, earthy brown matrix. The quartz points are well-formed, transparent, and feature light tan inclusions. The second specimen is a green calcite crystal cluster with rich green coloration, layered translucent crystals, and a natural unpolished base. Both specimens are in natural condition with visible raw surfaces. The quartz cluster measures approximately 8 inches in length, and the green calcite cluster measures approximately 5 inches in length.\nProduct Size:\n8 x 9.5 x 2.75 in\n4.65 lb",
-    "score_reasons": [
-      "Opportunity term 'specimen' in description (+4)",
-      "Shipping is calculated and not included in the price (-6)",
-      "4.65 lb lot has unresolved shipping cost (-4)",
-      "Base score (+5)",
-      "Score boundary adjustment (+1)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'specimen' in description (+4)",
-          "Shipping is calculated and not included in the price (-6)",
-          "4.65 lb lot has unresolved shipping cost (-4)",
-          "Base score (+5)",
-          "Score boundary adjustment (+1)"
         ],
         "matched_keywords": []
       }
