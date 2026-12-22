@@ -50,7 +50,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -58,11 +58,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 11,
-        "relative_score": 0.324,
+        "score": 9,
+        "relative_score": 0.265,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -128,6 +128,33 @@
       }
     ]
   },
+  "ctbids-48963-5708568": {
+    "item_id": "ctbids-48963-5708568",
+    "listing_url": "https://ctbids.com/estate-sale/48963/item/5708568/Sheraton-Vintage-Style-Gold-Tone-Pendant-Watch-Necklace-Ornate-Floral-Engraving",
+    "images": [
+      "https://image.ctbids.com/seller/2026-10-06Tda5f1a/5708568_wfUgli.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "286111094": {
     "item_id": "286111094",
     "listing_url": "https://shopgoodwill.com/item/286111094",
@@ -155,33 +182,6 @@
           "Opportunity term 'lot' in description (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-48963-5708568": {
-    "item_id": "ctbids-48963-5708568",
-    "listing_url": "https://ctbids.com/estate-sale/48963/item/5708568/Sheraton-Vintage-Style-Gold-Tone-Pendant-Watch-Necklace-Ornate-Floral-Engraving",
-    "images": [
-      "https://image.ctbids.com/seller/2026-10-06Tda5f1a/5708568_wfUgli.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -491,33 +491,6 @@
       }
     ]
   },
-  "ctbids-50789-5958968": {
-    "item_id": "ctbids-50789-5958968",
-    "listing_url": "https://ctbids.com/estate-sale/50789/item/5958968/Hallmark-Winnie-The-Pooh-Ornaments-2",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-16T291606/5958968_e6gDe2.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-48963-5707234": {
     "item_id": "ctbids-48963-5707234",
     "listing_url": "https://ctbids.com/estate-sale/48963/item/5707234/Sterling-Flat-Baroque-Pearl-Necklace-Unmarked-Baroque-Pearl-Bracelet",
@@ -648,6 +621,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50152/item/5950069/DC-Comics-Sandman-2023-Hawkman-Trinity-Zero",
     "images": [
       "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950069_jYO3x9.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50789-5958968": {
+    "item_id": "ctbids-50789-5958968",
+    "listing_url": "https://ctbids.com/estate-sale/50789/item/5958968/Hallmark-Winnie-The-Pooh-Ornaments-2",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-16T291606/5958968_e6gDe2.webp"
     ],
     "description": "",
     "score_reasons": [

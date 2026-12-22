@@ -235,7 +235,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -243,11 +243,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 11,
-        "relative_score": 0.324,
+        "score": 9,
+        "relative_score": 0.265,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -446,6 +446,33 @@
       }
     ]
   },
+  "ctbids-50881-5972005": {
+    "item_id": "ctbids-50881-5972005",
+    "listing_url": "https://ctbids.com/estate-sale/50881/item/5972005/Silver-Tone-Cup-with-Raised-Horse-and-Jockey-Emblem-Equestrian-Racing-Tumbler-4-Inch",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972005_Z5TgU0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50685-5962713": {
     "item_id": "ctbids-50685-5962713",
     "listing_url": "https://ctbids.com/estate-sale/50685/item/5962713/Vintage-Disney-Mickey-Mouse-Collectibles-2000-McDonald-s-Glasses-Night-Light-Mugs-Snack-Plate",
@@ -493,33 +520,6 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50881-5972005": {
-    "item_id": "ctbids-50881-5972005",
-    "listing_url": "https://ctbids.com/estate-sale/50881/item/5972005/Silver-Tone-Cup-with-Raised-Horse-and-Jockey-Emblem-Equestrian-Racing-Tumbler-4-Inch",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972005_Z5TgU0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -951,6 +951,110 @@
           "Score boundary adjustment (+17)"
         ],
         "matched_keywords": []
+      }
+    ]
+  },
+  "288432327": {
+    "item_id": "288432327",
+    "listing_url": "https://shopgoodwill.com/item/288432327",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/cd74926a-4546-42df-9da7-33ce1b824b04hite_12221.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/507069e4-ea0d-4f5d-8b14-5392993e1be6hite_12222.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/74a8d188-ee48-413a-8989-1e8f52cd418dhite_12223.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/4661d6d5-a743-40fb-bac9-8c8959493384hite_12224.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/7783398a-1742-4710-a365-5fd986127535hite_12225.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/2b8d2ffe-bbd6-477e-bfdc-9ec4d7e6593fhite_12226.jpg"
+    ],
+    "description": "Assorted lot includes polished crystals, tumbled stones, geodes, minerals, carved pieces, and chakra healing items with quartz, agate, obsidian, jasper, fossils, and a decorative crystal wand. Comes with a cardboard box and two drawstring pouches containing additional tumbled stones. See photos for condition.",
+    "score_reasons": [
+      "Opportunity term 'assorted' in description (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Opportunity term 'minerals' in title (+1)",
+      "Lower-priority term 'chakra' in title (-12)",
+      "Lower-priority term 'healing' in title (-12)",
+      "Lower-priority term 'tumbled stones' in title (-10)",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'carved' in title (-7)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+45)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'assorted' in description (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Opportunity term 'minerals' in title (+1)",
+          "Lower-priority term 'chakra' in title (-12)",
+          "Lower-priority term 'healing' in title (-12)",
+          "Lower-priority term 'tumbled stones' in title (-10)",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'carved' in title (-7)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+45)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288435908": {
+    "item_id": "288435908",
+    "listing_url": "https://shopgoodwill.com/item/288435908",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-22/ffc51a28-e09d-414f-b896-8d2b1ee7d7fbncle_12221.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-22/99ba2263-bb11-4f00-84e9-3f0652776320ncle_12222.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-22/4cbf6dae-7ae6-4518-972b-6c5c50939afdncle_12223.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/87/Items/2026-12-22/b97290a0-cc96-437d-92c8-4f03327c04d5ncle_12224.jpg"
+    ],
+    "description": "Mixed Mineral and Crystal Specimen Lot\nRough and Polished Stones, Geodes, Agates, and Carvings\nNatural Stone, Mixed Sizes, Total Weight Approx. 14 lbs\nExtensive and diverse collection of natural geological specimens, metaphysical crystals, rough minerals, and polished stones. This comprehensive assemblage includes display pieces, collector specimens, and a variety of decorative and lapidary-grade rough materials.\nFeatures raw amethyst clusters, rose quartz chunks, mica schist, crystal geodes, polished agate slices, and rough fluorite and calcite\nIncludes a carved banded onyx or calcite owl figurine and an elevated mineral specimen on a display stand\nContains an assortment of polished tumbled stones, engraved fluorite elder futhark rune stones, boxed pyrite, and carded specimens\nAccompanied by an assortment of mixed rough rocks, geodes, and quartz fragments, totaling approximately 14 pounds\nCondition:\nNatural geological specimens with inherent textures, cleavage planes, and crystal terminations. Polished stones and carvings display smooth surfaces with natural mineral inclusions. Packaging and display containers show light handling wear.\nWarehouse Location: Cleveland\nDue to our lighting, white glare lines may appear on items - This is NOT damage\nIf you have any questions regarding the quality or authenticity of this item or general questions regarding and item, please click Contact Seller on the item page and send us a message. We are available to answer your questions Monday through Friday, 8 am - 3:00 pm, EST.\n* For combined shipping policy see the shipping tab.\nSome items may contain unseen flaws not noted in the description.\nSee Photos. Items sold as-is.",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'specimen' in title (+4)",
+      "Opportunity term 'mixed' in description (+2)",
+      "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
+      "Lower-priority term 'tumbled stones' in description (-10)",
+      "Lower-priority term 'polished stones' in description (-6)",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'carved' in description (-7)",
+      "Lower-priority term 'carvings' in description (-7)",
+      "Lower-priority term 'metaphysical' in description (-10)",
+      "Target keyword 'fluorite' in description (+9)",
+      "Shipping is calculated and not included in the price (-6)",
+      "14 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)",
+      "Score boundary adjustment (+31)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'specimen' in title (+4)",
+          "Opportunity term 'mixed' in description (+2)",
+          "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
+          "Lower-priority term 'tumbled stones' in description (-10)",
+          "Lower-priority term 'polished stones' in description (-6)",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'carved' in description (-7)",
+          "Lower-priority term 'carvings' in description (-7)",
+          "Lower-priority term 'metaphysical' in description (-10)",
+          "Target keyword 'fluorite' in description (+9)",
+          "Shipping is calculated and not included in the price (-6)",
+          "14 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)",
+          "Score boundary adjustment (+31)"
+        ],
+        "matched_keywords": [
+          "fluorite"
+        ]
       }
     ]
   },
