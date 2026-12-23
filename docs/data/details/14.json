@@ -18,6 +18,7 @@
       "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
       "Lower-priority term 'personalized' in description (-13)",
       "Generic estate pen lot may hide gold nibs or scarce parts (+15)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -25,8 +26,8 @@
       {
         "id": "vintage-pens",
         "label": "Vintage Pens",
-        "score": 23,
-        "relative_score": 0.657,
+        "score": 27,
+        "relative_score": 0.771,
         "score_reasons": [
           "Opportunity term 'pen collection' in title (+8)",
           "Opportunity term 'vintage' in title (+6)",
@@ -34,6 +35,7 @@
           "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
           "Lower-priority term 'personalized' in description (-13)",
           "Generic estate pen lot may hide gold nibs or scarce parts (+15)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -51,6 +53,7 @@
     "score_reasons": [
       "Opportunity term 'collection' in title (+6)",
       "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -58,11 +61,12 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 12,
-        "relative_score": 0.353,
+        "score": 14,
+        "relative_score": 0.412,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -92,6 +96,35 @@
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50421-5968302": {
+    "item_id": "ctbids-50421-5968302",
+    "listing_url": "https://ctbids.com/estate-sale/50421/item/5968302/Vintage-Seth-Thomas-Wooden-Mechanical-Wind-Up-Metronome-Tested-Working",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5968302_13ovac.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -131,15 +164,15 @@
       }
     ]
   },
-  "ctbids-50421-5968302": {
-    "item_id": "ctbids-50421-5968302",
-    "listing_url": "https://ctbids.com/estate-sale/50421/item/5968302/Vintage-Seth-Thomas-Wooden-Mechanical-Wind-Up-Metronome-Tested-Working",
+  "ctbids-50700-5957420": {
+    "item_id": "ctbids-50700-5957420",
+    "listing_url": "https://ctbids.com/estate-sale/50700/item/5957420/Wooden-Colonial-House-Caddy",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5968302_13ovac.webp"
+      "https://image.ctbids.com/seller/2026-12-16T291606/5957420_h3DR7d.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -147,10 +180,91 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "score": 5,
+        "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50700-5960827": {
+    "item_id": "ctbids-50700-5960827",
+    "listing_url": "https://ctbids.com/estate-sale/50700/item/5960827/Christmas-Pick-Surprise",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960827_oo0wOd.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5948275": {
+    "item_id": "ctbids-50376-5948275",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5948275/2021-22-Upper-Deck-Blue-Red-Orange-Foil-Dazzlers-NHL-Hockey-Insert-Trading-Cards-4",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-12T58727e/5886552_0uK7py.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5967704": {
+    "item_id": "ctbids-50376-5967704",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967704/Vtg-1990s-Flex-Pave-set-Rhinestone-Marquise-Accent-Link-Bracelet-missing-one-Crystal-See-Photos",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5967704_yRfwxr.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -293,6 +407,141 @@
       }
     ]
   },
+  "ctbids-50685-5950116": {
+    "item_id": "ctbids-50685-5950116",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5950116/Christmas-Gift-Wrap-Bags-Boxes-Cards-Tags",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950116_1rn9K8.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50700-5966140": {
+    "item_id": "ctbids-50700-5966140",
+    "listing_url": "https://ctbids.com/estate-sale/50700/item/5966140/Lady-Liberty-And-Her-Lady-Friends",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-19T499020/5966140_HpifZV.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50700-5961902": {
+    "item_id": "ctbids-50700-5961902",
+    "listing_url": "https://ctbids.com/estate-sale/50700/item/5961902/Unique-Holiday-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961902_Tb4Jk3.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5967814": {
+    "item_id": "ctbids-50376-5967814",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967814/c1980s-Y-S-Original-White-Enameled-Chainmail-Mesh-Bridal-Glam-Shoulder-Clutch-w-Snail-Link-Strap",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967814_P2N3Zx.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5967855": {
+    "item_id": "ctbids-50376-5967855",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967855/c1980s-Signed-Two-Tone-Split-Chevron-Crystal-Accent-Shank-Marquise-Cocktail-Ring-EDCO",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-22T3e139e/5967855_DrMcLu.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "288121348": {
     "item_id": "288121348",
     "listing_url": "https://shopgoodwill.com/item/288121348",
@@ -354,111 +603,11 @@
       }
     ]
   },
-  "ctbids-50685-5950116": {
-    "item_id": "ctbids-50685-5950116",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5950116/Christmas-Gift-Wrap-Bags-Boxes-Cards-Tags",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950116_1rn9K8.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50700-5961330": {
     "item_id": "ctbids-50700-5961330",
     "listing_url": "https://ctbids.com/estate-sale/50700/item/5961330/Hartstone-Red-Checks-Stoneware-Plates",
     "images": [
       "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961330_fSFYWO.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50700-5966140": {
-    "item_id": "ctbids-50700-5966140",
-    "listing_url": "https://ctbids.com/estate-sale/50700/item/5966140/Lady-Liberty-And-Her-Lady-Friends",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-19T499020/5966140_HpifZV.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50700-5961902": {
-    "item_id": "ctbids-50700-5961902",
-    "listing_url": "https://ctbids.com/estate-sale/50700/item/5961902/Unique-Holiday-Decor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961902_Tb4Jk3.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50700-5957420": {
-    "item_id": "ctbids-50700-5957420",
-    "listing_url": "https://ctbids.com/estate-sale/50700/item/5957420/Wooden-Colonial-House-Caddy",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-16T291606/5957420_h3DR7d.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -529,31 +678,6 @@
       }
     ]
   },
-  "ctbids-50700-5960827": {
-    "item_id": "ctbids-50700-5960827",
-    "listing_url": "https://ctbids.com/estate-sale/50700/item/5960827/Christmas-Pick-Surprise",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960827_oo0wOd.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-49803-5943994": {
     "item_id": "ctbids-49803-5943994",
     "listing_url": "https://ctbids.com/estate-sale/49803/item/5943994/Avalon-Waltham-Timex-Watches",
@@ -579,86 +703,11 @@
       }
     ]
   },
-  "ctbids-50376-5967814": {
-    "item_id": "ctbids-50376-5967814",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967814/c1980s-Y-S-Original-White-Enameled-Chainmail-Mesh-Bridal-Glam-Shoulder-Clutch-w-Snail-Link-Strap",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967814_P2N3Zx.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50376-5948275": {
-    "item_id": "ctbids-50376-5948275",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5948275/2021-22-Upper-Deck-Blue-Red-Orange-Foil-Dazzlers-NHL-Hockey-Insert-Trading-Cards-4",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-12T58727e/5886552_0uK7py.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-49803-5860785": {
     "item_id": "ctbids-49803-5860785",
     "listing_url": "https://ctbids.com/estate-sale/49803/item/5860785/Pottery-Fun",
     "images": [
       "https://image.ctbids.com/seller/2026-11-17Tc60367/5860785_MnziUA.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50376-5967704": {
-    "item_id": "ctbids-50376-5967704",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967704/Vtg-1990s-Flex-Pave-set-Rhinestone-Marquise-Accent-Link-Bracelet-missing-one-Crystal-See-Photos",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-23T7386d6/5967704_yRfwxr.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -709,31 +758,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50376/item/5967714/BUNC-Nebula-Finish-Deep-Cameo-Proof-1988-1989-Kennedy-Half-Dollars-2",
     "images": [
       "https://image.ctbids.com/seller/2026-12-23T7386d6/5967714_u2wmRP.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50376-5967855": {
-    "item_id": "ctbids-50376-5967855",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967855/c1980s-Signed-Two-Tone-Split-Chevron-Crystal-Accent-Shank-Marquise-Cocktail-Ring-EDCO",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5967855_DrMcLu.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1050,6 +1074,50 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+8)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288542330": {
+    "item_id": "288542330",
+    "listing_url": "https://shopgoodwill.com/item/288542330",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/cb614f74-0927-4940-96c3-77825f2e2a3cones_12231.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/930fbdfe-8b0e-46b7-b1eb-452b341e008dones_12232.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/b2d3572d-03a9-478a-af7f-3eb45f550a37ones_12233.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/3ccd6db4-7e3e-4c08-bb4c-1289ce06d8aaones_12234.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/d1b7c8b0-6ff9-4715-90fd-046bc210550eones_12235.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-23/bc2d371d-848c-4e82-9c9c-1d333c89e37bones_12236.jpg"
+    ],
+    "description": "Lot of 6 lbs of mixed natural and dyed semi-precious stones including agate geodes, quartz, amethyst, jasper, and tumbled stones. Includes polished abalone shell dish and various raw and polished mineral specimens. See photos for condition.",
+    "score_reasons": [
+      "Opportunity term 'mixed' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Opportunity term 'minerals' in title (+1)",
+      "Lower-priority term 'tumbled stones' in description (-10)",
+      "Lower-priority term 'dyed' in description (-18)",
+      "Shipping is calculated and not included in the price (-6)",
+      "6 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)",
+      "Score boundary adjustment (+28)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'mixed' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Opportunity term 'minerals' in title (+1)",
+          "Lower-priority term 'tumbled stones' in description (-10)",
+          "Lower-priority term 'dyed' in description (-18)",
+          "Shipping is calculated and not included in the price (-6)",
+          "6 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)",
+          "Score boundary adjustment (+28)"
         ],
         "matched_keywords": []
       }

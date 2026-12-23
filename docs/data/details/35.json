@@ -118,67 +118,6 @@
       }
     ]
   },
-  "288446743": {
-    "item_id": "288446743",
-    "listing_url": "https://shopgoodwill.com/item/288446743",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/ff444a5c-c964-4b5f-8993-2b45b06b1cd7mvo_12221.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/9ba4d2ef-afd4-411f-9cc0-a11c5fe936a0mvo_12222.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/03059d63-3144-43a5-b124-7ffe49296bbamvo_12223.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/c3deb437-d5db-41bf-88ba-f1761e9814f1mvo_12224.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/139b7836-4029-40cf-a58e-362424651b68mvo_12225.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/283f58d2-b1e9-4d16-9ef3-422d1608da56mvo_12226.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/e2fbf297-c6ff-4618-8892-e733abaa5a43mvo_12227.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/ef713707-902b-4a41-a60a-dbb18d4421cfmvo_12228.jpg"
-    ],
-    "description": "Product Overview:\nThis decorative tobacco pipe set includes a pipe and a stand, both made from a material designed to resemble carved wood. The pipe features detailed carvings including a wolf's head at the bowl, bison figures, a thunderbird symbol, and textured scale-like patterns.\n\nSpecifications:\nMaterial: Wood-like carved material\nDesign Elements: Wolf's head, bison figures, thunderbird symbol, scale texture\nIncluded Components: Pipe and stand\nCondition Details: Visible wear and chipping on the mouthpiece and stand\n\nAdditional Information:\nThe set displays intricate craftsmanship with wildlife and symbolic motifs.",
-    "score_reasons": [
-      "Pipe rack or stand may include overlooked pipes (+10)",
-      "Shipping is calculated and not included in the price (-4)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "estate-tobacco-pipes",
-        "label": "Estate Tobacco Pipes",
-        "score": 11,
-        "relative_score": 0.314,
-        "score_reasons": [
-          "Pipe rack or stand may include overlooked pipes (+10)",
-          "Shipping is calculated and not included in the price (-4)",
-          "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50685-5943934": {
-    "item_id": "ctbids-50685-5943934",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5943934/The-Painter-Of-Light-Thomas-Kinkade-Collection",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5943934_AEIEdy.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "287761108": {
     "item_id": "287761108",
     "listing_url": "https://shopgoodwill.com/item/287761108",
@@ -199,6 +138,7 @@
       "Lower-priority term 'tower' in description (-5)",
       "Lower-priority term 'decorative' in description (-8)",
       "Target keyword 'fluorite' in title (+9)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -206,8 +146,8 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 6,
-        "relative_score": 0.2,
+        "score": 10,
+        "relative_score": 0.333,
         "score_reasons": [
           "Opportunity term 'collection' in description (+7)",
           "Opportunity term 'mixed' in description (+2)",
@@ -216,12 +156,42 @@
           "Lower-priority term 'tower' in description (-5)",
           "Lower-priority term 'decorative' in description (-8)",
           "Target keyword 'fluorite' in title (+9)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
         "matched_keywords": [
           "fluorite"
         ]
+      }
+    ]
+  },
+  "ctbids-50685-5943934": {
+    "item_id": "ctbids-50685-5943934",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5943934/The-Painter-Of-Light-Thomas-Kinkade-Collection",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5943934_AEIEdy.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 9,
+        "relative_score": 0.265,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
       }
     ]
   },
@@ -279,6 +249,40 @@
       }
     ]
   },
+  "288446743": {
+    "item_id": "288446743",
+    "listing_url": "https://shopgoodwill.com/item/288446743",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/ff444a5c-c964-4b5f-8993-2b45b06b1cd7mvo_12221.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/9ba4d2ef-afd4-411f-9cc0-a11c5fe936a0mvo_12222.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/03059d63-3144-43a5-b124-7ffe49296bbamvo_12223.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/c3deb437-d5db-41bf-88ba-f1761e9814f1mvo_12224.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/139b7836-4029-40cf-a58e-362424651b68mvo_12225.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/283f58d2-b1e9-4d16-9ef3-422d1608da56mvo_12226.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/e2fbf297-c6ff-4618-8892-e733abaa5a43mvo_12227.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-22/ef713707-902b-4a41-a60a-dbb18d4421cfmvo_12228.jpg"
+    ],
+    "description": "Product Overview:\nThis decorative tobacco pipe set includes a pipe and a stand, both made from a material designed to resemble carved wood. The pipe features detailed carvings including a wolf's head at the bowl, bison figures, a thunderbird symbol, and textured scale-like patterns.\n\nSpecifications:\nMaterial: Wood-like carved material\nDesign Elements: Wolf's head, bison figures, thunderbird symbol, scale texture\nIncluded Components: Pipe and stand\nCondition Details: Visible wear and chipping on the mouthpiece and stand\n\nAdditional Information:\nThe set displays intricate craftsmanship with wildlife and symbolic motifs.",
+    "score_reasons": [
+      "Pipe rack or stand may include overlooked pipes (+10)",
+      "Shipping is calculated and not included in the price (-4)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "estate-tobacco-pipes",
+        "label": "Estate Tobacco Pipes",
+        "score": 11,
+        "relative_score": 0.314,
+        "score_reasons": [
+          "Pipe rack or stand may include overlooked pipes (+10)",
+          "Shipping is calculated and not included in the price (-4)",
+          "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50685-5963142": {
     "item_id": "ctbids-50685-5963142",
     "listing_url": "https://ctbids.com/estate-sale/50685/item/5963142/Miscellaneous-Craft-Lot",
@@ -299,6 +303,33 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-49803-5930167": {
+    "item_id": "ctbids-49803-5930167",
+    "listing_url": "https://ctbids.com/estate-sale/49803/item/5930167/Pet-Mobility",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930167_kwd0zi.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -360,6 +391,87 @@
       }
     ]
   },
+  "ctbids-50685-5950511": {
+    "item_id": "ctbids-50685-5950511",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5950511/Christmas-Ornaments-Baskets-Cards-Holiday-D-cor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950511_IhjTaW.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50685-5951582": {
+    "item_id": "ctbids-50685-5951582",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5951582/Christmas-Mugs-Stocking-Holders-Holiday-D-cor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5951582_GQalYk.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5898209": {
+    "item_id": "ctbids-50376-5898209",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5898209/Chic-Faux-Turquoise-Beaded-Multi-Strand-Layered-Coil-Wrap-Bracelet",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-29T05cc70/5872324_LJ43P6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50887-5969653": {
     "item_id": "ctbids-50887-5969653",
     "listing_url": "https://ctbids.com/estate-sale/50887/item/5969653/1961-Topps-Baseball-League-Leaders-4-Card-Lot-Sandy-Koufax-Drysdale-Minoso-HOF",
@@ -392,56 +504,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50685/item/5948433/Visions-Cookware",
     "images": [
       "https://image.ctbids.com/seller/2026-12-20T14bebb/5948433_wC1T5Z.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50685-5950511": {
-    "item_id": "ctbids-50685-5950511",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5950511/Christmas-Ornaments-Baskets-Cards-Holiday-D-cor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950511_IhjTaW.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50685-5951582": {
-    "item_id": "ctbids-50685-5951582",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5951582/Christmas-Mugs-Stocking-Holders-Holiday-D-cor",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5951582_GQalYk.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -687,31 +749,6 @@
       }
     ]
   },
-  "ctbids-50376-5898209": {
-    "item_id": "ctbids-50376-5898209",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5898209/Chic-Faux-Turquoise-Beaded-Multi-Strand-Layered-Coil-Wrap-Bracelet",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-29T05cc70/5872324_LJ43P6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50873-5968018": {
     "item_id": "ctbids-50873-5968018",
     "listing_url": "https://ctbids.com/estate-sale/50873/item/5968018/Boker-Tree-Brand-Classic-Solingen-1991-North-Carolina-Cutlery-Club-1-of-150-Stockman-Knife",
@@ -767,31 +804,6 @@
     "listing_url": "https://ctbids.com/estate-sale/49803/item/5930135/Rooster-Haven",
     "images": [
       "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930135_2Sq2pw.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-49803-5930167": {
-    "item_id": "ctbids-49803-5930167",
-    "listing_url": "https://ctbids.com/estate-sale/49803/item/5930167/Pet-Mobility",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5930167_kwd0zi.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1076,41 +1088,6 @@
       }
     ]
   },
-  "288334826": {
-    "item_id": "288334826",
-    "listing_url": "https://shopgoodwill.com/item/288334826",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/2741adae-0884-4514-ad42-0c541a22ea53ort1_12101.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/06f118c5-eae3-4610-80d0-11a172aacd07ort1_12102.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/66343a32-82f1-4be4-b18d-2874c414a229ort1_12103.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/0e73f63c-ab65-4a5d-b83f-c42cd179462fort1_12104.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/c3afd544-eb70-4e3a-85b6-46bc06aff040ort1_12105.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/55cfdc26-faf1-40ca-8a72-7c2f9730bf80ort1_12106.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/c52f6dab-bb80-43e5-b620-ffe2f9751ee3ort1_12107.jpg"
-    ],
-    "description": "Pure Daily Care NuDerma Professional\nHigh Frequency Skin Therapy Wand System\nModel: NuDerma Professional (110V, 10W)\nThe NuDerma Professional skin therapy wand by Pure Daily Care is an electrotherapy skincare device designed for targeted home aesthetic treatments. Utilizing high-frequency electrical current passed through gas-filled glass electrode tubes, the system delivers neon and argon gas application intended to promote circulation and skin rejuvenation. The wand features an adjustable power dial on the base with an attached US two-prong power cord.\nIncludes main therapy wand handle with variable intensity control dial\nIncludes 3 glass applicator tubes: mushroom tube, straight electrode tube, and spiral rod tube\nOriginal packaging box, protective foam tray, and information guide included\nSpecifications: 110V US plug, 10W power consumption\nCondition:\nWand handle and power cord are cosmetically clean with no cracks or heavy scuffs. Control dial turns properly. Missing three of the original six glass applicators (comb tube, Y-shape tube, and one spot/tongue tube are not present). The three included glass applicators are intact with no chips or cracks. The device is untested and being sold as-is.\nOverall Condition\n: All items are USED and are sold AS-IS. Please open a ticket for any questions prior to bidding.\nUsed Item Description\n: Used condition indicates item(s) show signs of regular use, age and may have had repairs or may need repairs. All items featured are DONATED and all sales are FINAL. All BIDS are placed by the buyer with the understanding that this is a donated item that may contain faults unseen by our staff and is ultimately SOLD AS-IS as all information is presented. Items come strictly as pictured and should be assumed to be AS-IS with possible unseen defects. We are\nNOT\nexperts in any field.",
-    "score_reasons": [
-      "Lower-priority term 'used' in description (-4)",
-      "Shipping is calculated and not included in the price (-5)",
-      "Base score (+5)",
-      "Score boundary adjustment (+4)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "vintage-electron-tubes",
-        "label": "Vintage Electron Tubes",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Lower-priority term 'used' in description (-4)",
-          "Shipping is calculated and not included in the price (-5)",
-          "Base score (+5)",
-          "Score boundary adjustment (+4)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "288300499": {
     "item_id": "288300499",
     "listing_url": "https://shopgoodwill.com/item/288300499",
@@ -1190,6 +1167,41 @@
           "6 lb lot has unresolved shipping cost (-4)",
           "Base score (+5)",
           "Score boundary adjustment (+9)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288334826": {
+    "item_id": "288334826",
+    "listing_url": "https://shopgoodwill.com/item/288334826",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/2741adae-0884-4514-ad42-0c541a22ea53ort1_12101.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/06f118c5-eae3-4610-80d0-11a172aacd07ort1_12102.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/66343a32-82f1-4be4-b18d-2874c414a229ort1_12103.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/0e73f63c-ab65-4a5d-b83f-c42cd179462fort1_12104.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/c3afd544-eb70-4e3a-85b6-46bc06aff040ort1_12105.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/55cfdc26-faf1-40ca-8a72-7c2f9730bf80ort1_12106.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/344/Items/2026-12-10/c52f6dab-bb80-43e5-b620-ffe2f9751ee3ort1_12107.jpg"
+    ],
+    "description": "Pure Daily Care NuDerma Professional\nHigh Frequency Skin Therapy Wand System\nModel: NuDerma Professional (110V, 10W)\nThe NuDerma Professional skin therapy wand by Pure Daily Care is an electrotherapy skincare device designed for targeted home aesthetic treatments. Utilizing high-frequency electrical current passed through gas-filled glass electrode tubes, the system delivers neon and argon gas application intended to promote circulation and skin rejuvenation. The wand features an adjustable power dial on the base with an attached US two-prong power cord.\nIncludes main therapy wand handle with variable intensity control dial\nIncludes 3 glass applicator tubes: mushroom tube, straight electrode tube, and spiral rod tube\nOriginal packaging box, protective foam tray, and information guide included\nSpecifications: 110V US plug, 10W power consumption\nCondition:\nWand handle and power cord are cosmetically clean with no cracks or heavy scuffs. Control dial turns properly. Missing three of the original six glass applicators (comb tube, Y-shape tube, and one spot/tongue tube are not present). The three included glass applicators are intact with no chips or cracks. The device is untested and being sold as-is.\nOverall Condition\n: All items are USED and are sold AS-IS. Please open a ticket for any questions prior to bidding.\nUsed Item Description\n: Used condition indicates item(s) show signs of regular use, age and may have had repairs or may need repairs. All items featured are DONATED and all sales are FINAL. All BIDS are placed by the buyer with the understanding that this is a donated item that may contain faults unseen by our staff and is ultimately SOLD AS-IS as all information is presented. Items come strictly as pictured and should be assumed to be AS-IS with possible unseen defects. We are\nNOT\nexperts in any field.",
+    "score_reasons": [
+      "Lower-priority term 'used' in description (-4)",
+      "Shipping is calculated and not included in the price (-5)",
+      "Base score (+5)",
+      "Score boundary adjustment (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "vintage-electron-tubes",
+        "label": "Vintage Electron Tubes",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Lower-priority term 'used' in description (-4)",
+          "Shipping is calculated and not included in the price (-5)",
+          "Base score (+5)",
+          "Score boundary adjustment (+4)"
         ],
         "matched_keywords": []
       }
