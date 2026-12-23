@@ -110,7 +110,6 @@
       "Opportunity term 'lot' in title (+6)",
       "Opportunity term 'vintage' in title (+4)",
       "Target keyword 'sylvania' in title (+7)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-12)",
       "Base score (+5)"
     ],
@@ -118,13 +117,12 @@
       {
         "id": "vintage-electron-tubes",
         "label": "Vintage Electron Tubes",
-        "score": 12,
-        "relative_score": 0.375,
+        "score": 10,
+        "relative_score": 0.312,
         "score_reasons": [
           "Opportunity term 'lot' in title (+6)",
           "Opportunity term 'vintage' in title (+4)",
           "Target keyword 'sylvania' in title (+7)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-12)",
           "Base score (+5)"
         ],
@@ -135,12 +133,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 12,
-        "relative_score": 0.353,
+        "score": 10,
+        "relative_score": 0.294,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -217,6 +214,33 @@
       }
     ]
   },
+  "ctbids-50685-5942764": {
+    "item_id": "ctbids-50685-5942764",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5942764/Vintage-Glasbake-Green-Floral-Milk-Glass-Casserole",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5942764_hpw7ow.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "288026105": {
     "item_id": "288026105",
     "listing_url": "https://shopgoodwill.com/item/288026105",
@@ -278,33 +302,6 @@
       }
     ]
   },
-  "ctbids-50685-5942764": {
-    "item_id": "ctbids-50685-5942764",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5942764/Vintage-Glasbake-Green-Floral-Milk-Glass-Casserole",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5942764_hpw7ow.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50700-5964927": {
     "item_id": "ctbids-50700-5964927",
     "listing_url": "https://ctbids.com/estate-sale/50700/item/5964927/Hand-punched-Lamp-Shade-And-Moonshine-Jug-Lamp",
@@ -359,15 +356,15 @@
       }
     ]
   },
-  "ctbids-50700-5962469": {
-    "item_id": "ctbids-50700-5962469",
-    "listing_url": "https://ctbids.com/estate-sale/50700/item/5962469/La-Rochere-Bee-Carafe",
+  "ctbids-50685-5941348": {
+    "item_id": "ctbids-50685-5941348",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5941348/Cardinal-Songbird-Figurines-Bird-Bell-and-Spoon",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5962469_buWC1u.webp"
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941348_Bo8RPH.webp"
     ],
     "description": "",
     "score_reasons": [
-      "0 bids near close (+4)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -375,10 +372,64 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "0 bids near close (+4)",
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50685-5962612": {
+    "item_id": "ctbids-50685-5962612",
+    "listing_url": "https://ctbids.com/estate-sale/50685/item/5962612/Most-Wonderful-Time-Of-The-Year",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5962612_D6732U.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50376-5967818": {
+    "item_id": "ctbids-50376-5967818",
+    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967818/Men-s-Silver-Tone-Cuban-Curb-Link-Open-Band-Ring",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5967818_Gm7WIf.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -460,168 +511,6 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50685-5941348": {
-    "item_id": "ctbids-50685-5941348",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5941348/Cardinal-Songbird-Figurines-Bird-Bell-and-Spoon",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941348_Bo8RPH.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50685-5962612": {
-    "item_id": "ctbids-50685-5962612",
-    "listing_url": "https://ctbids.com/estate-sale/50685/item/5962612/Most-Wonderful-Time-Of-The-Year",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5962612_D6732U.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50376-5967818": {
-    "item_id": "ctbids-50376-5967818",
-    "listing_url": "https://ctbids.com/estate-sale/50376/item/5967818/Men-s-Silver-Tone-Cuban-Curb-Link-Open-Band-Ring",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5967818_TGpo89.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50765-5921133": {
-    "item_id": "ctbids-50765-5921133",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5921133/Wedgwood-Sage-Green-Jasperware-Pieces-Heart-Trinket-Box-Lion-Mask-Planter-Lot-Of-2",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921133_c8rgHu.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50765-5936930": {
-    "item_id": "ctbids-50765-5936930",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5936930/5-Piece-Women-s-Tops-Sweaters-Lot-Lauren-Ralph-Lauren-Elliott-Lauren-Project-More-Sizes-XS",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5936930_HEFxTe.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50534-5941263": {
-    "item_id": "ctbids-50534-5941263",
-    "listing_url": "https://ctbids.com/estate-sale/50534/item/5941263/4-Piece-Asian-Decorative-Arts-Lot-Folding-Screen-Imari-Style-Bowl-Decorative-Fan-Framed-Artwork",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941263_v2ZWaZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -784,6 +673,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50700/item/5960442/Godinger-Crystal-Honey-Pot",
     "images": [
       "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960442_D8Lu5O.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50700-5962469": {
+    "item_id": "ctbids-50700-5962469",
+    "listing_url": "https://ctbids.com/estate-sale/50700/item/5962469/La-Rochere-Bee-Carafe",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5962469_buWC1u.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1029,6 +943,87 @@
       }
     ]
   },
+  "ctbids-50765-5921133": {
+    "item_id": "ctbids-50765-5921133",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5921133/Wedgwood-Sage-Green-Jasperware-Pieces-Heart-Trinket-Box-Lion-Mask-Planter-Lot-Of-2",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921133_c8rgHu.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50765-5936930": {
+    "item_id": "ctbids-50765-5936930",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5936930/5-Piece-Women-s-Tops-Sweaters-Lot-Lauren-Ralph-Lauren-Elliott-Lauren-Project-More-Sizes-XS",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5936930_HEFxTe.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50534-5941263": {
+    "item_id": "ctbids-50534-5941263",
+    "listing_url": "https://ctbids.com/estate-sale/50534/item/5941263/4-Piece-Asian-Decorative-Arts-Lot-Folding-Screen-Imari-Style-Bowl-Decorative-Fan-Framed-Artwork",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941263_v2ZWaZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "287753432": {
     "item_id": "287753432",
     "listing_url": "https://shopgoodwill.com/item/287753432",
@@ -1166,6 +1161,31 @@
       }
     ]
   },
+  "ctbids-50905-5969036": {
+    "item_id": "ctbids-50905-5969036",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5969036/Ornate-Vtg-Rococo-Victorian-Style-Embossed-Foliate-Metal-Oval-Jewelry-Casket-w-Red-Velvet-Lining",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5969036_Wl0KyU.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50749-5963015": {
     "item_id": "ctbids-50749-5963015",
     "listing_url": "https://ctbids.com/estate-sale/50749/item/5963015/Christmas-Decor",
@@ -1241,43 +1261,74 @@
       }
     ]
   },
-  "ctbids-50887-5969103": {
-    "item_id": "ctbids-50887-5969103",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969103/1992-Topps-Stadium-Club-Dome-Manny-Ramirez-146-Beckett-9-Mint-Draft-Pick-Card",
+  "288550037": {
+    "item_id": "288550037",
+    "listing_url": "https://shopgoodwill.com/item/288550037",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5449153_pDtlEr.webp"
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/34b1c3a4-5d5f-43d6-8b66-33ec5cee43b9acey_12231.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/943828e8-5e6e-4386-9833-f6d206132189acey_12232.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/b2d65098-4b35-4394-9dc9-6cd808429ed2acey_12233.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/41f8d6b3-8816-4210-8c05-f83d2e1446acacey_12234.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/ba19bec4-2040-46ea-bb90-15bb8cc71cdbacey_12235.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/fa2b0660-04dd-4a57-ba2e-ad680d540e24acey_12236.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/5cd4d923-c7f0-4234-bb3f-3af663195b08acey_12237.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/518ae7ca-ec0f-4b28-a516-22bdd930108dacey_12238.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-23/d6db1a68-00f7-4c66-85bd-c83a23469950acey_12239.jpg"
     ],
-    "description": "",
+    "description": "Assorted Rock / Stone / Gem / Crystals Lot\nType:\nAssorted Rock / Stone / Gem / Crystals Lot\nCondition:\nFair - shows sign of wear\nItem Length (in):\n17\nItem Width (in):\n11\nItem Height (in):\n12\nWeight (lbs oz):\n8\nMight contain parts that are mixed in from other products that weren't able to be sorted out, please bid accordingly. Additionally, items in this listing may be broken, dirty, have missing parts that seller did not notice or note in the listing due to the volume of items included. Assume all cards have damages and there are no mint or near mint cards. All cards are NON-REFUNDABLE.\nItem(s) in this listing are either oversized, heavy or too delicate to combine shipping at checkout. Please bid accordingly. Thank you!\nGENERAL DISCLAIMER:\nItem(s) contained in this listing may be broken, dirty or have missing parts that the seller did not notice or note in the item's listing. Furthermore, for this reason we will not be able to answer in-depth questions about individual pieces or parts. The buyer takes responsibility for any information omitted from the item's listing. This item is sold as is and is not refundable for any reason. If there is a weight in the listing; this weight is approximate.\nUnless otherwise specified, Display Items are NOT included. This includes Boot/Shoe Trees, Display/Positioning Boxes or Cushions, Plastic Totes, Plate Stands, Paperweights, Backdrops, Mannequins, Jewelry Props/Jewelry Boxes/Stands, Display Quartz Crystals, etc. These objects will NOT be shipped with the listed item. They are for display purposes only.\nAll items are SOLD AS IS and are NON-REFUNDABLE\nThank you for supporting MN Goodwill!",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'assorted' in title (+2)",
+      "Opportunity term 'mixed' in description (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Shipping is calculated and not included in the price (-6)",
+      "7.8 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
         "score": 1,
-        "relative_score": 0.029,
+        "relative_score": 0.033,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'assorted' in title (+2)",
+          "Opportunity term 'mixed' in description (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Shipping is calculated and not included in the price (-6)",
+          "7.8 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
     ]
   },
-  "ctbids-50887-5969799": {
-    "item_id": "ctbids-50887-5969799",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969799/2006-ITG-Heroes-Prospects-John-Tavares-82-Rookie-GMA-Gem-MT-10-Oshawa-Generals",
+  "ctbids-50905-5969021": {
+    "item_id": "ctbids-50905-5969021",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5969021/Polished-Agatized-Petrified-Wood-Limb-Root-Mineral-Display-Specimen",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5526078_1rtRBo.webp"
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5969021_DChNzZ.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'specimen' in title (+4)",
+      "Only 1 listing photo (-10)",
+      "Base score (+5)",
+      "Score boundary adjustment (+1)"
     ],
     "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'specimen' in title (+4)",
+          "Only 1 listing photo (-10)",
+          "Base score (+5)",
+          "Score boundary adjustment (+1)"
+        ],
+        "matched_keywords": []
+      },
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
