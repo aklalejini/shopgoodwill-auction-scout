@@ -203,6 +203,35 @@
       }
     ]
   },
+  "ctbids-50589-5942147": {
+    "item_id": "ctbids-50589-5942147",
+    "listing_url": "https://ctbids.com/estate-sale/50589/item/5942147/MASSIVE-Vintage-Costume-Jewelry-Lot",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5942147_cNFmCs.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50669-5946097": {
     "item_id": "ctbids-50669-5946097",
     "listing_url": "https://ctbids.com/estate-sale/50669/item/5946097/Fishing-Collection-Plano-Tackle-Box-Lures-Line-Float-Poach",
@@ -927,6 +956,45 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288658293": {
+    "item_id": "288658293",
+    "listing_url": "https://shopgoodwill.com/item/288658293",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-24/f5a444bb-d9b5-4493-b8bb-cd59de1699ebns43_12241.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-24/8c622b3d-8a12-4b83-aadb-32232a49299cns43_12242.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-24/932ec2bd-7f88-47a8-9314-f35ea26ec136ns43_12243.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-24/07bbff46-4d5f-452d-b01c-c8ca5fafe81fns43_12244.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-24/26a4d44f-d111-4462-ba24-b8c214252da7ns43_12245.jpg"
+    ],
+    "description": "Product Overview:\nAssortment of collectible rocks, minerals, and fossils including petrified wood, agate geode, quartz and crystal cluster, fossilized coral, volcanic rock, and natural stone chip bracelet.\n\nSpecifications:\n- Largest Petrified wood measures 10 x 4 x 5 inches\n- Includes sliced agate geode\n- Quartz and crystal cluster present\n- Fossilized coral included\n- Volcanic rock specimen\n- Beaded bracelet made from natural stone chips\n- Other unique stones and mineral specimens\n- No brand or manufacturer markings visible",
+    "score_reasons": [
+      "Opportunity term 'specimen' in description (+4)",
+      "Opportunity term 'rocks' in title (+1)",
+      "Opportunity term 'minerals' in title (+1)",
+      "Less relevant category 'Jewelry' (-12)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+7)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'specimen' in description (+4)",
+          "Opportunity term 'rocks' in title (+1)",
+          "Opportunity term 'minerals' in title (+1)",
+          "Less relevant category 'Jewelry' (-12)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+7)"
         ],
         "matched_keywords": []
       }
