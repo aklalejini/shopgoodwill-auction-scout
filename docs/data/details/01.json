@@ -21,6 +21,7 @@
       "Target keyword 'tdk' in description (+5)",
       "Only the top 3 target keyword matches count; 2 weaker overlap(s) ignored",
       "Collector evidence 'original shrink wrap' in description (+10)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-3)",
       "Base score (+4)"
     ],
@@ -28,8 +29,8 @@
       {
         "id": "sealed-vintage-media",
         "label": "Sealed Vintage Media",
-        "score": 55,
-        "relative_score": 1.528,
+        "score": 59,
+        "relative_score": 1.639,
         "score_reasons": [
           "Opportunity term 'sealed' in title (+12)",
           "Opportunity term 'unopened' in description (+12)",
@@ -40,6 +41,7 @@
           "Target keyword 'tdk' in description (+5)",
           "Only the top 3 target keyword matches count; 2 weaker overlap(s) ignored",
           "Collector evidence 'original shrink wrap' in description (+10)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-3)",
           "Base score (+4)"
         ],
@@ -174,6 +176,33 @@
       }
     ]
   },
+  "ctbids-50669-5946097": {
+    "item_id": "ctbids-50669-5946097",
+    "listing_url": "https://ctbids.com/estate-sale/50669/item/5946097/Fishing-Collection-Plano-Tackle-Box-Lures-Line-Float-Poach",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5946097_k5zvFK.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50803-5957650": {
     "item_id": "ctbids-50803-5957650",
     "listing_url": "https://ctbids.com/estate-sale/50803/item/5957650/Vintage-Lionel-O-Gauge-Animated-Newsstand-Signals-Billboards-Yard-Set-Uncoupling-Track-Lot",
@@ -225,33 +254,6 @@
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50669-5946097": {
-    "item_id": "ctbids-50669-5946097",
-    "listing_url": "https://ctbids.com/estate-sale/50669/item/5946097/Fishing-Collection-Plano-Tackle-Box-Lures-Line-Float-Poach",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5946097_k5zvFK.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
