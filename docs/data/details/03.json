@@ -157,7 +157,7 @@
     "score_reasons": [
       "Opportunity term 'vintage' in title (+6)",
       "Target keyword 'parker' in title (+8)",
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -170,7 +170,7 @@
         "score_reasons": [
           "Opportunity term 'vintage' in title (+6)",
           "Target keyword 'parker' in title (+8)",
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -250,6 +250,33 @@
       }
     ]
   },
+  "ctbids-50669-5938385": {
+    "item_id": "ctbids-50669-5938385",
+    "listing_url": "https://ctbids.com/estate-sale/50669/item/5938385/Camera-Lens-Collection-10-Lenses-and-1-Variable-Mount",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5938385_RaqhLi.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+6)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50887-5969070": {
     "item_id": "ctbids-50887-5969070",
     "listing_url": "https://ctbids.com/estate-sale/50887/item/5969070/Robin-Yount-Card-Lot-Topps-Fleer-Donruss-Brewers-HOF-SS-OF-Collection",
@@ -272,33 +299,6 @@
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50669-5938385": {
-    "item_id": "ctbids-50669-5938385",
-    "listing_url": "https://ctbids.com/estate-sale/50669/item/5938385/Camera-Lens-Collection-10-Lenses-and-1-Variable-Mount",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5938385_RaqhLi.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'collection' in title (+6)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'collection' in title (+6)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
