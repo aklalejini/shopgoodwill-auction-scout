@@ -61,6 +61,7 @@
       "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
       "Lower-priority term 'polished stones' in description (-6)",
       "Lower-priority term 'craft' in description (-6)",
+      "0 bids near close (+4)",
       "Flat shipping is only $0.01 (+10)",
       "Base score (+5)"
     ],
@@ -68,8 +69,8 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 14,
-        "relative_score": 0.467,
+        "score": 18,
+        "relative_score": 0.6,
         "score_reasons": [
           "Opportunity term 'collection' in description (+7)",
           "Opportunity term 'assorted' in title (+2)",
@@ -77,6 +78,7 @@
           "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
           "Lower-priority term 'polished stones' in description (-6)",
           "Lower-priority term 'craft' in description (-6)",
+          "0 bids near close (+4)",
           "Flat shipping is only $0.01 (+10)",
           "Base score (+5)"
         ],
@@ -286,6 +288,33 @@
       }
     ]
   },
+  "ctbids-50775-5960384": {
+    "item_id": "ctbids-50775-5960384",
+    "listing_url": "https://ctbids.com/estate-sale/50775/item/5960384/OSU-Pillow-Bedding-Items",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960384_m7ijBK.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50534-5931693": {
     "item_id": "ctbids-50534-5931693",
     "listing_url": "https://ctbids.com/estate-sale/50534/item/5931693/7-Pc-Lot-Incl-Mirrored-Vanity-Tray-w-Assorted-Fragrances-Perfume-Bottle-and-Trinket-Box",
@@ -388,26 +417,43 @@
       }
     ]
   },
-  "ctbids-50775-5960384": {
-    "item_id": "ctbids-50775-5960384",
-    "listing_url": "https://ctbids.com/estate-sale/50775/item/5960384/OSU-Pillow-Bedding-Items",
+  "288289043": {
+    "item_id": "288289043",
+    "listing_url": "https://shopgoodwill.com/item/288289043",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960384_m7ijBK.webp"
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/ee7ba87d-e2dc-4571-ad39-4690c4d9e203hite_12211.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/6a7e0380-9156-4729-aa9d-78da6e8648e7hite_12212.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/c62fa49d-bc0f-4766-b083-62182fc0bd4dhite_12213.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/c18fcc6e-6621-4726-9c67-708f7bb0bcc8hite_12214.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/fb8caad9-c726-4379-b20f-90448b41ce3ahite_12215.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/61c887c8-6ece-4c14-8858-419538f9848dhite_12216.jpg"
     ],
-    "description": "",
+    "description": "Assorted crystal gemstones including smokey quartz, agate, and raw geodes with agate towers, quartz geode, petrified wood slice, tumbled stones, cabochons, and crystal spheres. Various colors and natural formations present, see photos for condition.",
     "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'assorted' in title (+2)",
+      "Opportunity term 'mixed' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Lower-priority term 'tumbled stones' in description (-10)",
+      "2 bids near close (+2)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+3)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'assorted' in title (+2)",
+          "Opportunity term 'mixed' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Lower-priority term 'tumbled stones' in description (-10)",
+          "2 bids near close (+2)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+3)"
         ],
         "matched_keywords": []
       }
@@ -733,46 +779,6 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "288289043": {
-    "item_id": "288289043",
-    "listing_url": "https://shopgoodwill.com/item/288289043",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/ee7ba87d-e2dc-4571-ad39-4690c4d9e203hite_12211.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/6a7e0380-9156-4729-aa9d-78da6e8648e7hite_12212.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/c62fa49d-bc0f-4766-b083-62182fc0bd4dhite_12213.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/c18fcc6e-6621-4726-9c67-708f7bb0bcc8hite_12214.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/fb8caad9-c726-4379-b20f-90448b41ce3ahite_12215.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-21/61c887c8-6ece-4c14-8858-419538f9848dhite_12216.jpg"
-    ],
-    "description": "Assorted crystal gemstones including smokey quartz, agate, and raw geodes with agate towers, quartz geode, petrified wood slice, tumbled stones, cabochons, and crystal spheres. Various colors and natural formations present, see photos for condition.",
-    "score_reasons": [
-      "Opportunity term 'assorted' in title (+2)",
-      "Opportunity term 'mixed' in title (+2)",
-      "Opportunity term 'lot' in title (+2)",
-      "Lower-priority term 'tumbled stones' in description (-10)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)",
-      "Score boundary adjustment (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 0,
-        "relative_score": 0.0,
-        "score_reasons": [
-          "Opportunity term 'assorted' in title (+2)",
-          "Opportunity term 'mixed' in title (+2)",
-          "Opportunity term 'lot' in title (+2)",
-          "Lower-priority term 'tumbled stones' in description (-10)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)",
-          "Score boundary adjustment (+5)"
         ],
         "matched_keywords": []
       }

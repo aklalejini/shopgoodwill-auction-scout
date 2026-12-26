@@ -53,6 +53,7 @@
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
       "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -60,14 +61,15 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 23,
-        "relative_score": 0.767,
+        "score": 28,
+        "relative_score": 0.933,
         "score_reasons": [
           "Opportunity term 'lot' in title (+5)",
           "Lower-priority term 'chip' in description (-15)",
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
           "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -151,6 +153,33 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50905-5979691": {
+    "item_id": "ctbids-50905-5979691",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5979691/Vtg-Autographed-Marc-Boerigter-Kansas-City-Chiefs-Framed-Photo-Photo-File",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-26Tb3dade/5979691_EwnKwU.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -799,31 +828,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50941/item/5979115/Pinnacle-Snap-5x7-Black-Picture-Frame-Easy-Snap-Together-Photo-Frame-Tabletop-or-Wall-Hang-New-Se",
     "images": [
       "https://image.ctbids.com/seller/2026-12-25Tdce502/5765318_49YJtY.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50866-5967571": {
-    "item_id": "ctbids-50866-5967571",
-    "listing_url": "https://ctbids.com/estate-sale/50866/item/5967571/Lladro-Gabriela-Girl-Hugging-Puppy-2355-Gres-Matte-Porcelain-Figurine-Wood-Base-Box",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5967571_6ob3FW.webp"
     ],
     "description": "",
     "score_reasons": [

@@ -205,6 +205,7 @@
     "score_reasons": [
       "Opportunity term 'specimen' in description (+4)",
       "Opportunity term 'lot' in title (+2)",
+      "1 bid near close (+2)",
       "Shipping is calculated and not included in the price (-6)",
       "Base score (+5)"
     ],
@@ -212,11 +213,12 @@
       {
         "id": "minerals-geology",
         "label": "Minerals & Geology",
-        "score": 5,
-        "relative_score": 0.167,
+        "score": 7,
+        "relative_score": 0.233,
         "score_reasons": [
           "Opportunity term 'specimen' in description (+4)",
           "Opportunity term 'lot' in title (+2)",
+          "1 bid near close (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
         ],
@@ -298,6 +300,33 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50905-5976716": {
+    "item_id": "ctbids-50905-5976716",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5976716/Rare-c1906-925-Edwardian-Hallmarked-Birmingham-Gold-Washed-Sterling-Canary-Club-Bird-Fancier-Fob",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-24T120874/5976716_gI8WhJ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -437,31 +466,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50905/item/5970143/Stunning-Crystal-Accent-Silver-Tone-Openwork-Filigree-Floral-Barrette-and-Hair-Pin-Set-2",
     "images": [
       "https://image.ctbids.com/seller/2026-12-23T7386d6/5970143_uDN7Hx.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50905-5976716": {
-    "item_id": "ctbids-50905-5976716",
-    "listing_url": "https://ctbids.com/estate-sale/50905/item/5976716/Rare-c1906-925-Edwardian-Hallmarked-Birmingham-Gold-Washed-Sterling-Canary-Club-Bird-Fancier-Fob",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-24T120874/5976716_gI8WhJ.webp"
     ],
     "description": "",
     "score_reasons": [
