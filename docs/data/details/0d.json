@@ -104,7 +104,6 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
-      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -112,11 +111,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
+        "score": 6,
+        "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
-          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -159,7 +157,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -167,10 +165,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -313,33 +311,6 @@
       }
     ]
   },
-  "ctbids-50765-5957621": {
-    "item_id": "ctbids-50765-5957621",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5957621/Coastal-D-cor-Andr-Richard-St-Tropez-Ceramic-Mugs-Shell-Dishes-More-15-Piece-Lot",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-16T291606/5957621_r1s6SP.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "288135486": {
     "item_id": "288135486",
     "listing_url": "https://shopgoodwill.com/item/288135486",
@@ -421,6 +392,33 @@
         "score": 1,
         "relative_score": 0.029,
         "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50765-5957621": {
+    "item_id": "ctbids-50765-5957621",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5957621/Coastal-D-cor-Andr-Richard-St-Tropez-Ceramic-Mugs-Shell-Dishes-More-15-Piece-Lot",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-16T291606/5957621_r1s6SP.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -1055,6 +1053,40 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288871588": {
+    "item_id": "288871588",
+    "listing_url": "https://shopgoodwill.com/item/288871588",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-26/5d401f6e-934b-4983-908c-bb3d1ae35754on42_12261.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-26/fc02a539-23f3-444d-a32c-ff00d5f75613on42_12262.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-26/b6a99f69-2402-4aae-968b-f7d2cf186452on42_12263.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-26/1206497b-ef7c-4688-8c2e-3f63b0553c22on42_12264.jpg"
+    ],
+    "description": "Product Overview:\nThis listing features a collection of decorative glass and crystal items including a Nachtmann Crystal 'Vendome' small flared vase, a Gorsam full lead crystal bowl with a star-shaped rim, a cobalt blue and clear cut lead crystal dish marked 'Star Crystal 24% Lead Crystal Hand Made', a clear heavy glass item that may serve as an ashtray or candle holder, and a small red crackle glass pitcher labeled 'Pilgrim Glass'.\n\nSpecifications:\n- Nachtmann Crystal 'Vendome' small flared vase\n- Gorsam full lead crystal bowl with star-shaped rim\n- Cobalt blue and clear cut lead crystal dish marked 'Star Crystal 24% Lead Crystal Hand Made'\n- Clear heavy glass ashtray or candle holder\n- Small red crackle glass pitcher labeled 'Pilgrim Glass'\n- Original stickers or labels present on most items",
+    "score_reasons": [
+      "Opportunity term 'collection' in title (+7)",
+      "Lower-priority term 'decorative' in title (-8)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+2)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'collection' in title (+7)",
+          "Lower-priority term 'decorative' in title (-8)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+2)"
         ],
         "matched_keywords": []
       }

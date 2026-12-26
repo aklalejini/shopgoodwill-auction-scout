@@ -165,7 +165,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -173,10 +173,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -265,6 +265,31 @@
       }
     ]
   },
+  "ctbids-50775-5954992": {
+    "item_id": "ctbids-50775-5954992",
+    "listing_url": "https://ctbids.com/estate-sale/50775/item/5954992/Jesse-Barnes-Limited-Edition-Framed-Print",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954992_QqOJMy.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50765-5953913": {
     "item_id": "ctbids-50765-5953913",
     "listing_url": "https://ctbids.com/estate-sale/50765/item/5953913/Men-s-Bushwacker-Wolsey-Alfani-Suncruz-Clothing-Lot-4-Pieces",
@@ -312,31 +337,6 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50775-5954992": {
-    "item_id": "ctbids-50775-5954992",
-    "listing_url": "https://ctbids.com/estate-sale/50775/item/5954992/Jesse-Barnes-Limited-Edition-Framed-Print",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954992_QqOJMy.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -844,6 +844,36 @@
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)",
           "Score boundary adjustment (+4)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288871712": {
+    "item_id": "288871712",
+    "listing_url": "https://shopgoodwill.com/item/288871712",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/8aedd503-a72c-4e98-9064-aa8233c84db2ttAn_12261.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/86e01bbb-8076-402c-9305-2cfc5dacf1ffttAn_12262.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/82c4501b-c7f6-4529-8bf2-2220b99fd36dttAn_12263.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/6566b507-b14b-4f20-9cf5-3da6186ac8e0ttAn_12264.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/c468a225-e428-4f71-b200-36d6bf08afd7ttAn_12265.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-26/0d430162-5569-44d4-b035-8a5dc493f26cttAn_12266.jpg"
+    ],
+    "description": "This vintage Type 21-65-90 spectrometer or refractometer features a black metal and steel construction. It includes several precision adjustment dials, a rotating graduated scale, and two optical viewing tubes. The unit operates on 115 volts at 0.13 amps via an attached electrical cord. The device shows signs of use and age, including visible dust and surface wear. All mechanical and optical components such as gears, clamps, and lenses are intact. Serial number BC1215 is present on the identification plate.\n\nLength: 18.5\"\nWidth: 6.5\"\nHeight: 12\"",
+    "score_reasons": [
+      "Shipping is calculated and not included in the price (-5)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "vintage-electron-tubes",
+        "label": "Vintage Electron Tubes",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Shipping is calculated and not included in the price (-5)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
