@@ -407,6 +407,31 @@
       }
     ]
   },
+  "ctbids-50905-5979487": {
+    "item_id": "ctbids-50905-5979487",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5979487/Gilt-Rimmed-Rose-Fantasy-Collector-Plate-by-Lena-Liu-W-S-George",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-25Tdce502/5979487_BuWXuq.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50882-5978750": {
     "item_id": "ctbids-50882-5978750",
     "listing_url": "https://ctbids.com/estate-sale/50882/item/5978750/Petula-Clark-45-RPM-Promo-Single-The-Other-Man-s-Grass-Is-Always-Greener-Warner-Bros-7097",
@@ -907,31 +932,6 @@
       }
     ]
   },
-  "ctbids-50941-5978944": {
-    "item_id": "ctbids-50941-5978944",
-    "listing_url": "https://ctbids.com/estate-sale/50941/item/5978944/Classic-White-Ceramic-Bowl-Rounded-Soup-Cereal-Serving-Bowl-with-Banded-Rim-Glossy-Glaze-6-5-i",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-25Tdce502/5765295_6WCaI6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "288280965": {
     "item_id": "288280965",
     "listing_url": "https://shopgoodwill.com/item/288280965",
@@ -1007,6 +1007,52 @@
           "Score boundary adjustment (+7)"
         ],
         "matched_keywords": []
+      }
+    ]
+  },
+  "288783765": {
+    "item_id": "288783765",
+    "listing_url": "https://shopgoodwill.com/item/288783765",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-25/2228dc1b-f10c-43d9-a07c-1dc5613450c6port_12251.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-25/11a5474f-c513-4cab-a2ef-51de8a84116cport_12252.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-25/835f758e-63c5-4856-a693-7ff5b21bece0port_12253.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-25/11035eff-2328-4f96-a7f9-e0961374ec1cport_12254.jpg"
+    ],
+    "description": "Fire Mountain Gems\nCraft Jewelry Bead Lot\nTotal Weight: 138.5 grams\nThis mixed variety bead lot features a selection of crafting and jewelry-making beads primarily from Fire Mountain Gems alongside a strand from an additional supplier. The collection includes unopened manufacturer-packaged strands as well as loose strands, offering a diverse array of materials, finishes, and colors suitable for jewelry design, beading projects, and artisan craftwork.\nAssortment includes glass sea opal, dyed red coral chips, black tourmaline, Russian serpentine, and decorative stone beads\nBead formats include uniform round beads measuring approximately 4mm and organic chip shapes measuring up to 10mm\nFeatures original manufacturer packaging with product item numbers and QR codes from Fire Mountain Gems\nDiverse color palette featuring jade green, deep red, translucent white, earthy olive, and solid black\nCondition:\nVery good pre-owned condition across the entire collection. Most bead strands remain securely contained in their original labeled baggies, with select loose strands displayed intact on their stringing cords. No cracked or broken beads observed.",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'mixed' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'dyed' in description (-18)",
+      "Lower-priority term 'craft' in title (-6)",
+      "Target keyword 'tourmaline' in description (+10)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+12)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'mixed' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'dyed' in description (-18)",
+          "Lower-priority term 'craft' in title (-6)",
+          "Target keyword 'tourmaline' in description (+10)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+12)"
+        ],
+        "matched_keywords": [
+          "tourmaline"
+        ]
       }
     ]
   },

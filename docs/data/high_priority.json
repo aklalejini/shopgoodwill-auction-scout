@@ -69,7 +69,7 @@
     "evidence_types": [],
     "seller_cluster": {
       "id": "29:2",
-      "count": 5,
+      "count": 7,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -210,13 +210,7 @@
     },
     "evidence_types": [
       "visual"
-    ],
-    "seller_cluster": {
-      "id": "107:1",
-      "count": 2,
-      "combined_shipping_unavailable": false,
-      "close_window_hours": 72
-    }
+    ]
   },
   {
     "item_id": "288660001",
@@ -289,8 +283,8 @@
       "visual"
     ],
     "seller_cluster": {
-      "id": "8:2",
-      "count": 21,
+      "id": "8:1",
+      "count": 32,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -498,7 +492,7 @@
     "evidence_types": [],
     "seller_cluster": {
       "id": "8:2",
-      "count": 21,
+      "count": 18,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -1182,7 +1176,7 @@
     "evidence_types": [],
     "seller_cluster": {
       "id": "122:1",
-      "count": 7,
+      "count": 6,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -1326,89 +1320,15 @@
     }
   },
   {
-    "item_id": "288474935",
-    "source": "shopgoodwill",
-    "source_label": "ShopGoodwill",
-    "source_native_id": "288474935",
-    "title": "Lot Of Teal Glass Insulator's",
-    "price": 14.95,
-    "buy_now_price": 0.0,
-    "has_buy_now": false,
-    "bids": 0,
-    "seller": "Goodwill Industries of Northwest Ohio",
-    "seller_id": 28,
-    "start_time": "2026-12-22T19:02:31-08:00",
-    "end_time": "2026-12-29T20:16:00-08:00",
-    "category": "Glass",
-    "discovered_by": [
-      "glass insulator lot"
-    ],
-    "hunt_categories": [
-      "glass-insulators"
-    ],
-    "hunt_labels": [
-      "Glass Insulators"
-    ],
-    "matched_keywords": [],
-    "primary_hunt": {
-      "id": "glass-insulators",
-      "label": "Glass Insulators"
-    },
-    "score": 38,
-    "high_priority": true,
-    "score_high_priority": true,
-    "potentially_high_value": true,
-    "visual_hits": [
-      "green or teal glass color"
-    ],
-    "review_priority": 71,
-    "review_reasons": [
-      "Evidence calibrated to Glass Insulators (+63)",
-      "Ranks in the top 6% of this category (+8)"
-    ],
-    "category_percentile": 94,
-    "thumbnails": [
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d014f922-7777-4367-93c4-8ece87a78a39rryz_1215t1.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/023fa902-7340-440a-9030-ce4081053cf6rryz_1215t2.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d904480c-679c-492b-b027-555bb40a939drryz_1215t3.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d204bbbe-e028-4bf8-948d-c17cc38ab36drryz_1215t4.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/7ab86ffe-be54-47c7-b8a4-8e5bf84b1c88rryz_1215t5.jpeg"
-    ],
-    "photo_count": 6,
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+5)",
-      "High-value signal 'green or teal glass color' in image color analysis (+12)",
-      "High-value signal 'teal glass' in title (+10)",
-      "Multi-piece insulator lot can hide one scarce color or mold (+10)",
-      "Shipping is calculated and not included in the price (-4)"
-    ],
-    "detail_bucket": "17",
-    "shipping": {
-      "listed_price": 0.0,
-      "handling_price": 2.5,
-      "pickup_only": false,
-      "carrier": "FedEx"
-    },
-    "evidence_types": [
-      "visual"
-    ],
-    "seller_cluster": {
-      "id": "28:2",
-      "count": 2,
-      "combined_shipping_unavailable": false,
-      "close_window_hours": 72
-    }
-  },
-  {
     "item_id": "ctbids-50803-5953986",
     "source": "ctbids",
     "source_label": "CTBids",
     "source_native_id": "5953986",
     "title": "Vintage 14K Italian Yellow Gold Round Omega Collar Necklace - 36.48g (585)",
-    "price": 1425.0,
+    "price": 1453.0,
     "buy_now_price": 0.0,
     "has_buy_now": false,
-    "bids": 37,
+    "bids": 39,
     "seller": "Caring Transitions of West Austin and Georgetown, TX",
     "seller_id": "ctbids-541",
     "start_time": "2026-12-16T16:00:18+00:00",
@@ -1728,7 +1648,81 @@
     "evidence_types": [],
     "seller_cluster": {
       "id": "122:1",
-      "count": 7,
+      "count": 6,
+      "combined_shipping_unavailable": false,
+      "close_window_hours": 72
+    }
+  },
+  {
+    "item_id": "288474935",
+    "source": "shopgoodwill",
+    "source_label": "ShopGoodwill",
+    "source_native_id": "288474935",
+    "title": "Lot Of Teal Glass Insulator's",
+    "price": 14.95,
+    "buy_now_price": 0.0,
+    "has_buy_now": false,
+    "bids": 0,
+    "seller": "Goodwill Industries of Northwest Ohio",
+    "seller_id": 28,
+    "start_time": "2026-12-22T19:02:31-08:00",
+    "end_time": "2026-12-29T20:16:00-08:00",
+    "category": "Glass",
+    "discovered_by": [
+      "glass insulator lot"
+    ],
+    "hunt_categories": [
+      "glass-insulators"
+    ],
+    "hunt_labels": [
+      "Glass Insulators"
+    ],
+    "matched_keywords": [],
+    "primary_hunt": {
+      "id": "glass-insulators",
+      "label": "Glass Insulators"
+    },
+    "score": 38,
+    "high_priority": true,
+    "score_high_priority": true,
+    "potentially_high_value": true,
+    "visual_hits": [
+      "green or teal glass color"
+    ],
+    "review_priority": 70,
+    "review_reasons": [
+      "Evidence calibrated to Glass Insulators (+63)",
+      "Ranks in the top 7% of this category (+7)"
+    ],
+    "category_percentile": 93,
+    "thumbnails": [
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d014f922-7777-4367-93c4-8ece87a78a39rryz_1215t1.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/023fa902-7340-440a-9030-ce4081053cf6rryz_1215t2.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d904480c-679c-492b-b027-555bb40a939drryz_1215t3.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/d204bbbe-e028-4bf8-948d-c17cc38ab36drryz_1215t4.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-15/7ab86ffe-be54-47c7-b8a4-8e5bf84b1c88rryz_1215t5.jpeg"
+    ],
+    "photo_count": 6,
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+5)",
+      "High-value signal 'green or teal glass color' in image color analysis (+12)",
+      "High-value signal 'teal glass' in title (+10)",
+      "Multi-piece insulator lot can hide one scarce color or mold (+10)",
+      "Shipping is calculated and not included in the price (-4)"
+    ],
+    "detail_bucket": "17",
+    "shipping": {
+      "listed_price": 0.0,
+      "handling_price": 2.5,
+      "pickup_only": false,
+      "carrier": "FedEx"
+    },
+    "evidence_types": [
+      "visual"
+    ],
+    "seller_cluster": {
+      "id": "28:1",
+      "count": 2,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -1874,7 +1868,80 @@
     ],
     "seller_cluster": {
       "id": "8:2",
-      "count": 21,
+      "count": 18,
+      "combined_shipping_unavailable": false,
+      "close_window_hours": 72
+    }
+  },
+  {
+    "item_id": "288409415",
+    "source": "shopgoodwill",
+    "source_label": "ShopGoodwill",
+    "source_native_id": "288409415",
+    "title": "Vintage Rusticated Carved Wood Tobacco Pipe Estate Straight Billiard",
+    "price": 9.99,
+    "buy_now_price": 0.0,
+    "has_buy_now": false,
+    "bids": 0,
+    "seller": "Goodwill of Greater Milwaukee and Chicago",
+    "seller_id": 29,
+    "start_time": "2026-12-22T08:11:42-08:00",
+    "end_time": "2026-12-29T18:16:00-08:00",
+    "category": "Collectibles > Tobacciana",
+    "discovered_by": [
+      "estate pipe",
+      "tobacco pipe",
+      "vintage tobacco pipe"
+    ],
+    "hunt_categories": [
+      "estate-tobacco-pipes"
+    ],
+    "hunt_labels": [
+      "Estate Tobacco Pipes"
+    ],
+    "matched_keywords": [
+      "briar"
+    ],
+    "primary_hunt": {
+      "id": "estate-tobacco-pipes",
+      "label": "Estate Tobacco Pipes"
+    },
+    "score": 38,
+    "high_priority": true,
+    "score_high_priority": true,
+    "potentially_high_value": true,
+    "review_priority": 69,
+    "review_reasons": [
+      "Evidence calibrated to Estate Tobacco Pipes (+61)",
+      "Ranks in the top 6% of this category (+8)"
+    ],
+    "category_percentile": 94,
+    "thumbnails": [
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/bfb9807a-faba-44ce-ad3f-f044bd6b399bport_1222t1.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/958785e7-7f65-4b46-9a64-85bf77608582port_1222t2.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/956863d3-c7c5-4aa8-ae04-21e6dd18cd13port_1222t3.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/7190c59f-2428-44a1-b19b-1673d78eafaeport_1222t4.jpeg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/d7f5e84a-5a78-45ae-b6f1-05993d61190dport_1222t5.jpeg"
+    ],
+    "photo_count": 6,
+    "score_reasons": [
+      "Opportunity term 'estate' in title (+11)",
+      "Opportunity term 'estate condition' in description (+8)",
+      "Opportunity term 'vintage' in title (+6)",
+      "Lower-priority term 'tooth chatter' in description (-8)",
+      "Target keyword 'briar' in description (+5)"
+    ],
+    "detail_bucket": "06",
+    "shipping": {
+      "listed_price": 0.0,
+      "handling_price": 3.0,
+      "pickup_only": false,
+      "carrier": "FedEx"
+    },
+    "evidence_types": [],
+    "seller_cluster": {
+      "id": "29:1",
+      "count": 15,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -1923,9 +1990,9 @@
     "review_priority": 68,
     "review_reasons": [
       "Evidence calibrated to Sealed Vintage Media (+62)",
-      "Ranks in the top 24% of this category (+6)"
+      "Ranks in the top 25% of this category (+6)"
     ],
-    "category_percentile": 76,
+    "category_percentile": 75,
     "thumbnails": [
       "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/b2921df6-0b25-4e02-a34d-90012ca513e4uton_1222t1.jpeg",
       "https://shopgoodwillimages.azureedge.net/production/5/Item/2026-12-22/4f43e7f2-3f0f-4fc9-8b54-b80333e3da07uton_1222t2.jpeg",
@@ -1951,7 +2018,7 @@
     "evidence_types": [],
     "seller_cluster": {
       "id": "5:1",
-      "count": 17,
+      "count": 19,
       "combined_shipping_unavailable": false,
       "close_window_hours": 72
     }
@@ -2238,79 +2305,6 @@
     }
   },
   {
-    "item_id": "288409415",
-    "source": "shopgoodwill",
-    "source_label": "ShopGoodwill",
-    "source_native_id": "288409415",
-    "title": "Vintage Rusticated Carved Wood Tobacco Pipe Estate Straight Billiard",
-    "price": 9.99,
-    "buy_now_price": 0.0,
-    "has_buy_now": false,
-    "bids": 0,
-    "seller": "Goodwill of Greater Milwaukee and Chicago",
-    "seller_id": 29,
-    "start_time": "2026-12-22T08:11:42-08:00",
-    "end_time": "2026-12-29T18:16:00-08:00",
-    "category": "Collectibles > Tobacciana",
-    "discovered_by": [
-      "estate pipe",
-      "tobacco pipe",
-      "vintage tobacco pipe"
-    ],
-    "hunt_categories": [
-      "estate-tobacco-pipes"
-    ],
-    "hunt_labels": [
-      "Estate Tobacco Pipes"
-    ],
-    "matched_keywords": [
-      "briar"
-    ],
-    "primary_hunt": {
-      "id": "estate-tobacco-pipes",
-      "label": "Estate Tobacco Pipes"
-    },
-    "score": 38,
-    "high_priority": true,
-    "score_high_priority": true,
-    "potentially_high_value": true,
-    "review_priority": 68,
-    "review_reasons": [
-      "Evidence calibrated to Estate Tobacco Pipes (+61)",
-      "Ranks in the top 7% of this category (+7)"
-    ],
-    "category_percentile": 93,
-    "thumbnails": [
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/bfb9807a-faba-44ce-ad3f-f044bd6b399bport_1222t1.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/958785e7-7f65-4b46-9a64-85bf77608582port_1222t2.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/956863d3-c7c5-4aa8-ae04-21e6dd18cd13port_1222t3.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/7190c59f-2428-44a1-b19b-1673d78eafaeport_1222t4.jpeg",
-      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-22/d7f5e84a-5a78-45ae-b6f1-05993d61190dport_1222t5.jpeg"
-    ],
-    "photo_count": 6,
-    "score_reasons": [
-      "Opportunity term 'estate' in title (+11)",
-      "Opportunity term 'estate condition' in description (+8)",
-      "Opportunity term 'vintage' in title (+6)",
-      "Lower-priority term 'tooth chatter' in description (-8)",
-      "Target keyword 'briar' in description (+5)"
-    ],
-    "detail_bucket": "06",
-    "shipping": {
-      "listed_price": 0.0,
-      "handling_price": 3.0,
-      "pickup_only": false,
-      "carrier": "FedEx"
-    },
-    "evidence_types": [],
-    "seller_cluster": {
-      "id": "29:1",
-      "count": 15,
-      "combined_shipping_unavailable": false,
-      "close_window_hours": 72
-    }
-  },
-  {
     "item_id": "288582723",
     "source": "shopgoodwill",
     "source_label": "ShopGoodwill",
@@ -2496,9 +2490,9 @@
     "review_priority": 67,
     "review_reasons": [
       "Evidence calibrated to Glass Insulators (+60)",
-      "Ranks in the top 16% of this category (+7)"
+      "Ranks in the top 17% of this category (+7)"
     ],
-    "category_percentile": 84,
+    "category_percentile": 83,
     "thumbnails": [
       "https://shopgoodwillimages.azureedge.net/production/145/Items/2026-08-11/6dfc61e7-6743-4702-95f8-2377dd86deactrgi_0811t1.jpeg",
       "https://shopgoodwillimages.azureedge.net/production/145/Items/2026-08-11/46008337-2a13-4df7-8228-1fde781a389dtrgi_0811t2.jpeg",
