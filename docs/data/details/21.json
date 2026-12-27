@@ -194,7 +194,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'lot' in title (+4)",
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -202,11 +202,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 9,
-        "relative_score": 0.265,
+        "score": 7,
+        "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -342,6 +342,33 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50866-5967575": {
+    "item_id": "ctbids-50866-5967575",
+    "listing_url": "https://ctbids.com/estate-sale/50866/item/5967575/Adolph-Coors-Golden-Colorado-Globe-Table-Lamp-Digital-LED-Clock-Stained-Glass-Band-Vintage",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967575_a7F5iq.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -511,60 +538,6 @@
       }
     ]
   },
-  "ctbids-50887-5969268": {
-    "item_id": "ctbids-50887-5969268",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969268/2024-25-Panini-Prizm-Draft-Picks-Dalton-Knecht-Fireworks-Gold-Prizm-10-1-PSA-8",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5897131_SxViI6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "0 bids near close (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50866-5967575": {
-    "item_id": "ctbids-50866-5967575",
-    "listing_url": "https://ctbids.com/estate-sale/50866/item/5967575/Adolph-Coors-Golden-Colorado-Globe-Table-Lamp-Digital-LED-Clock-Stained-Glass-Band-Vintage",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967575_a7F5iq.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50941-5978928": {
     "item_id": "ctbids-50941-5978928",
     "listing_url": "https://ctbids.com/estate-sale/50941/item/5978928/Damati-Men-s-Slim-Fit-Long-Sleeve-Shirt-Size-S-Dark-Blue-Chambray-Button-Front",
@@ -585,6 +558,33 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50887-5969268": {
+    "item_id": "ctbids-50887-5969268",
+    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969268/2024-25-Panini-Prizm-Draft-Picks-Dalton-Knecht-Fireworks-Gold-Prizm-10-1-PSA-8",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5897131_SxViI6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],

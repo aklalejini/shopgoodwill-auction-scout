@@ -98,7 +98,6 @@
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
       "Opportunity term 'lot' in title (+4)",
-      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -106,12 +105,40 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 12,
-        "relative_score": 0.353,
+        "score": 10,
+        "relative_score": 0.294,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
-          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50883-5978302": {
+    "item_id": "ctbids-50883-5978302",
+    "listing_url": "https://ctbids.com/estate-sale/50883/item/5978302/Vintage-Clear-Stemmed-Goblet-Glass-Elegant-Water-Wine-Glass-with-Thumbprint-Base",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-25Tdce502/5274960_2S4YqT.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 10,
+        "relative_score": 0.294,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -143,35 +170,6 @@
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
           "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50883-5978302": {
-    "item_id": "ctbids-50883-5978302",
-    "listing_url": "https://ctbids.com/estate-sale/50883/item/5978302/Vintage-Clear-Stemmed-Goblet-Glass-Elegant-Water-Wine-Glass-with-Thumbprint-Base",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-25Tdce502/5274960_2S4YqT.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "0 bids near close (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 10,
-        "relative_score": 0.294,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -284,60 +282,6 @@
         "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50803-5954609": {
-    "item_id": "ctbids-50803-5954609",
-    "listing_url": "https://ctbids.com/estate-sale/50803/item/5954609/Vintage-10K-Yellow-Gold-N-Initial-Signet-Ring-5-61g-12K-Gold-Filled-Bar-Link-Chain-Necklace-1",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954609_q62Do0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50696-5902474": {
-    "item_id": "ctbids-50696-5902474",
-    "listing_url": "https://ctbids.com/estate-sale/50696/item/5902474/Vintage-Woodstream-Field-Locker-Heavy-Duty-Gun-Guard-Case",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-30T0afca8/5862902_VoRj5U.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -473,6 +417,87 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50803-5954609": {
+    "item_id": "ctbids-50803-5954609",
+    "listing_url": "https://ctbids.com/estate-sale/50803/item/5954609/Vintage-10K-Yellow-Gold-N-Initial-Signet-Ring-5-61g-12K-Gold-Filled-Bar-Link-Chain-Necklace-1",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954609_q62Do0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50696-5902474": {
+    "item_id": "ctbids-50696-5902474",
+    "listing_url": "https://ctbids.com/estate-sale/50696/item/5902474/Vintage-Woodstream-Field-Locker-Heavy-Duty-Gun-Guard-Case",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-30T0afca8/5862902_VoRj5U.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50696-5937592": {
+    "item_id": "ctbids-50696-5937592",
+    "listing_url": "https://ctbids.com/estate-sale/50696/item/5937592/Vintage-Pop-Culture-Figures-with-Gumby-Dick-Tracy-Bart-Simpson-and-Kool-Aid-Man",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5937592_OT2Xux.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -831,33 +856,6 @@
       }
     ]
   },
-  "ctbids-50696-5937592": {
-    "item_id": "ctbids-50696-5937592",
-    "listing_url": "https://ctbids.com/estate-sale/50696/item/5937592/Vintage-Pop-Culture-Figures-with-Gumby-Dick-Tracy-Bart-Simpson-and-Kool-Aid-Man",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5937592_OT2Xux.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50887-5969279": {
     "item_id": "ctbids-50887-5969279",
     "listing_url": "https://ctbids.com/estate-sale/50887/item/5969279/2021-Bowman-Draft-Chrome-Henry-Davis-1st-Bowman-B-W-RayWave-Refractor-PSA-9",
@@ -939,60 +937,6 @@
       }
     ]
   },
-  "ctbids-50887-5970037": {
-    "item_id": "ctbids-50887-5970037",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5970037/1998-Upper-Deck-International-Michael-Jordan-25-MJ-Stickers-CCG-Mint-9-5-Bulls",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5526055_sUFCj6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50887-5969269": {
-    "item_id": "ctbids-50887-5969269",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969269/1997-Upper-Deck-Nestle-Kobe-Bryant-CT22-Crunch-Time-Mint-Grading-GEM-MT-10-Lakers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5526049_i0XuDu.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "288206443": {
     "item_id": "288206443",
     "listing_url": "https://shopgoodwill.com/item/288206443",
@@ -1021,6 +965,33 @@
           "2 bids near close (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50887-5970037": {
+    "item_id": "ctbids-50887-5970037",
+    "listing_url": "https://ctbids.com/estate-sale/50887/item/5970037/1998-Upper-Deck-International-Michael-Jordan-25-MJ-Stickers-CCG-Mint-9-5-Bulls",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5526055_sUFCj6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -1056,6 +1027,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50538/item/5929324/Strawberry-Bunny-Girl-with-Martini-Original-Painting-by-Michael-Godard",
     "images": [
       "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5929324_IsH0nD.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50887-5969269": {
+    "item_id": "ctbids-50887-5969269",
+    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969269/1997-Upper-Deck-Nestle-Kobe-Bryant-CT22-Crunch-Time-Mint-Grading-GEM-MT-10-Lakers",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5526049_i0XuDu.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1173,6 +1169,51 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+12)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288949474": {
+    "item_id": "288949474",
+    "listing_url": "https://shopgoodwill.com/item/288949474",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-27/0bd62dad-e1de-43ae-81d9-4295b9006895port_12271.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-27/1a7380a8-9d97-4f1c-9c87-9e8a104f2ef9port_12272.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-27/f53bb8f6-b75c-4782-85b7-d7898086b3afport_12273.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-27/939f2cde-ff24-4042-a943-47bbae354f89port_12274.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/29/Items/2026-12-27/8843933e-9b72-4e8e-b895-58a698839d57port_12275.jpg"
+    ],
+    "description": "Crystal Obelisk Lot - 2 Pieces\nNatural Mineral Points, Carved and Polished\nRose Quartz and Green Stone\nThis collection features two freestanding, multifaceted polished mineral towers fashioned in a classic hexagonal generator obelisk form. Polished gemstone obelisks showcase natural geological formations, internal veining, and earth-formed color zoning. Popular in lapidary arts, decorative displays, and mineral collecting, these carved stone specimens offer striking geometric symmetry alongside natural textures.\nItems Included:\nLarge Rose Quartz Tower: Hexagonal polished obelisk standing approximately 7 inches tall, exhibiting soft translucent pink coloration with natural internal fractures and milky veining.\nSmall Green Stone Tower: Hexagonal polished obelisk standing approximately 2.5 inches tall, featuring variegated mossy green, cream, and reddish-brown mineral inclusions.\nCombined Specimen Weight: Approximately 1.9 pounds across both pieces.\nCondition:\nBoth towers are in very good condition with smoothly polished facet planes and sharp terminated points. Natural internal fissures, micro-textures, and characteristic mineral inclusions are inherent to the raw natural stone. Flat-cut bases allow stable upright presentation.",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'specimen' in description (+4)",
+      "Opportunity term 'lot' in title (+2)",
+      "Lower-priority term 'tower' in description (-5)",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'carved' in description (-7)",
+      "Less relevant category 'Jewelry' (-12)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+20)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'specimen' in description (+4)",
+          "Opportunity term 'lot' in title (+2)",
+          "Lower-priority term 'tower' in description (-5)",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'carved' in description (-7)",
+          "Less relevant category 'Jewelry' (-12)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+20)"
         ],
         "matched_keywords": []
       }

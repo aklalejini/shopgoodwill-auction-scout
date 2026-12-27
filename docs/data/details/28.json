@@ -85,7 +85,6 @@
       "Opportunity term 'collection' in title (+6)",
       "Opportunity term 'vintage' in title (+5)",
       "Opportunity term 'lot' in title (+4)",
-      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -93,13 +92,12 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 18,
-        "relative_score": 0.529,
+        "score": 16,
+        "relative_score": 0.471,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
-          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -192,35 +190,6 @@
       }
     ]
   },
-  "ctbids-50765-5961110": {
-    "item_id": "ctbids-50765-5961110",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5961110/BMT-Regalos-Assorted-Silver-Tone-Decorative-Serving-Trays-Bowls-Scoop-5-Piece-Lot",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961110_KJ8JtM.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 7,
-        "relative_score": 0.206,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50866-5972417": {
     "item_id": "ctbids-50866-5972417",
     "listing_url": "https://ctbids.com/estate-sale/50866/item/5972417/Husky-Hand-Tool-Lot-Digital-Caliper-Digital-Level-Precision-Screwdrivers-Tote",
@@ -230,7 +199,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'lot' in title (+4)",
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -242,63 +211,7 @@
         "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50461-5965953": {
-    "item_id": "ctbids-50461-5965953",
-    "listing_url": "https://ctbids.com/estate-sale/50461/item/5965953/Vintage-Tablecloths-Most-For-round-Table-Embroidered-Patterns-Napkins",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-19T499020/5965953_R1k02y.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50696-5934864": {
-    "item_id": "ctbids-50696-5934864",
-    "listing_url": "https://ctbids.com/estate-sale/50696/item/5934864/Libbey-Holly-and-Berries-Wine-Glasses-Set-of-8-Vintage-Christmas-Holiday-Stemware",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5934864_12FeNC.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -495,6 +408,87 @@
       }
     ]
   },
+  "ctbids-50461-5965953": {
+    "item_id": "ctbids-50461-5965953",
+    "listing_url": "https://ctbids.com/estate-sale/50461/item/5965953/Vintage-Tablecloths-Most-For-round-Table-Embroidered-Patterns-Napkins",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-19T499020/5965953_R1k02y.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50887-5969894": {
+    "item_id": "ctbids-50887-5969894",
+    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969894/1961-Golden-Press-Ty-Cobb-25-Detroit-Tigers-Baseball-Hall-of-Fame-Vintage-Card",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5879867_vC14kI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50696-5934864": {
+    "item_id": "ctbids-50696-5934864",
+    "listing_url": "https://ctbids.com/estate-sale/50696/item/5934864/Libbey-Holly-and-Berries-Wine-Glasses-Set-of-8-Vintage-Christmas-Holiday-Stemware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5934864_12FeNC.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "ctbids-50882-5978824": {
     "item_id": "ctbids-50882-5978824",
     "listing_url": "https://ctbids.com/estate-sale/50882/item/5978824/Paul-Weston-Blue-Moon-East-of-the-Sun-Capitol-F15581-45-RPM-Purple-Label-Capitol-Sleeve",
@@ -542,6 +536,33 @@
         "relative_score": 0.147,
         "score_reasons": [
           "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50765-5961110": {
+    "item_id": "ctbids-50765-5961110",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5961110/BMT-Regalos-Assorted-Silver-Tone-Decorative-Serving-Trays-Bowls-Scoop-5-Piece-Lot",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961110_KJ8JtM.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -846,33 +867,6 @@
       }
     ]
   },
-  "ctbids-50887-5969894": {
-    "item_id": "ctbids-50887-5969894",
-    "listing_url": "https://ctbids.com/estate-sale/50887/item/5969894/1961-Golden-Press-Ty-Cobb-25-Detroit-Tigers-Baseball-Hall-of-Fame-Vintage-Card",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5879867_vC14kI.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50882-5978633": {
     "item_id": "ctbids-50882-5978633",
     "listing_url": "https://ctbids.com/estate-sale/50882/item/5978633/Roy-Clark-45-RPM-Record-Yesterday-When-I-Was-Young-September-Song-Goldies-45-P-2700",
@@ -1139,40 +1133,6 @@
       }
     ]
   },
-  "288874225": {
-    "item_id": "288874225",
-    "listing_url": "https://shopgoodwill.com/item/288874225",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/d9dc8402-509d-4c96-898d-acaea2a97867rton_12261.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/fb388894-e2dd-470b-8f64-900080f661fbrton_12262.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/542238a2-2816-4c5e-911f-7b50df71bfacrton_12263.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/94a21106-6a88-45e4-bfb8-83899f7e001drton_12264.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/472129a4-94b7-403c-92ed-8b85566a39adrton_12265.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/045e1439-db4c-47a9-bc36-00e217d63295rton_12266.jpg"
-    ],
-    "description": "Item Description:\nMineral Crystal - Selenite, etc.\nApproximate Measurements (inches):\n8.5 x 8 x 3.5 Sizes Vary\nWeight (in lbs):\n6.55\nCondition:\nLOT Auction: Items are not tested or inspected for damages and are sold AS-IS. LOT auctions are not fully inventoried prior to shipment and may not be returned either partially or fully for any reason.\nSpecial Notes:\nAll items are sold AS-IS. Please study images for more details as they are part of the description.\nPlease note that all items are sold as is, NO REFUNDS.",
-    "score_reasons": [
-      "Opportunity term 'assorted' in title (+2)",
-      "Opportunity term 'lot' in title (+2)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 3,
-        "relative_score": 0.1,
-        "score_reasons": [
-          "Opportunity term 'assorted' in title (+2)",
-          "Opportunity term 'lot' in title (+2)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50710-5954476": {
     "item_id": "ctbids-50710-5954476",
     "listing_url": "https://ctbids.com/estate-sale/50710/item/5954476/40-s-J-E-Stevens-49-er-Gold-Finish-Cap-Gun-With-Original-Box-Bonus",
@@ -1243,6 +1203,40 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288874225": {
+    "item_id": "288874225",
+    "listing_url": "https://shopgoodwill.com/item/288874225",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/d9dc8402-509d-4c96-898d-acaea2a97867rton_12261.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/fb388894-e2dd-470b-8f64-900080f661fbrton_12262.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/542238a2-2816-4c5e-911f-7b50df71bfacrton_12263.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/94a21106-6a88-45e4-bfb8-83899f7e001drton_12264.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/472129a4-94b7-403c-92ed-8b85566a39adrton_12265.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/148/Items/2026-12-26/045e1439-db4c-47a9-bc36-00e217d63295rton_12266.jpg"
+    ],
+    "description": "Item Description:\nMineral Crystal - Selenite, etc.\nApproximate Measurements (inches):\n8.5 x 8 x 3.5 Sizes Vary\nWeight (in lbs):\n6.55\nCondition:\nLOT Auction: Items are not tested or inspected for damages and are sold AS-IS. LOT auctions are not fully inventoried prior to shipment and may not be returned either partially or fully for any reason.\nSpecial Notes:\nAll items are sold AS-IS. Please study images for more details as they are part of the description.\nPlease note that all items are sold as is, NO REFUNDS.",
+    "score_reasons": [
+      "Opportunity term 'assorted' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 3,
+        "relative_score": 0.1,
+        "score_reasons": [
+          "Opportunity term 'assorted' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
