@@ -184,7 +184,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "1 bid near close (+2)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -195,7 +195,7 @@
         "score": 3,
         "relative_score": 0.088,
         "score_reasons": [
-          "1 bid near close (+2)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -374,40 +374,6 @@
       }
     ]
   },
-  "288719941": {
-    "item_id": "288719941",
-    "listing_url": "https://shopgoodwill.com/item/288719941",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/b9f895cc-9929-4128-9f0e-c35a8601451dazzo_12171.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/91abce69-0b5c-453a-bafe-4432563f82eeazzo_12172.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/cd3983ae-0379-447b-b667-29562f5d46acazzo_12173.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/3f7b9c7c-ab69-46dd-8bc7-66bc422829a5azzo_12174.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/cb0a6e2f-0246-436b-b26d-928e8380234eazzo_12175.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/504beb3c-d6ac-4904-838f-23e875b79955azzo_12176.jpg"
-    ],
-    "description": "weight: 7\nSize (in inches):\n8 x 7 x 5",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+2)",
-      "Opportunity term 'rocks' in title (+1)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 2,
-        "relative_score": 0.067,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+2)",
-          "Opportunity term 'rocks' in title (+1)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50882-5978508": {
     "item_id": "ctbids-50882-5978508",
     "listing_url": "https://ctbids.com/estate-sale/50882/item/5978508/Bobby-Rydell-45-RPM-Single-I-Wanna-Thank-You-The-Door-to-Paradise-Cameo-C-201-Paper-Sleeve",
@@ -453,6 +419,40 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288719941": {
+    "item_id": "288719941",
+    "listing_url": "https://shopgoodwill.com/item/288719941",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/b9f895cc-9929-4128-9f0e-c35a8601451dazzo_12171.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/91abce69-0b5c-453a-bafe-4432563f82eeazzo_12172.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/cd3983ae-0379-447b-b667-29562f5d46acazzo_12173.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/3f7b9c7c-ab69-46dd-8bc7-66bc422829a5azzo_12174.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/cb0a6e2f-0246-436b-b26d-928e8380234eazzo_12175.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/28/Items/2026-12-17/504beb3c-d6ac-4904-838f-23e875b79955azzo_12176.jpg"
+    ],
+    "description": "weight: 7\nSize (in inches):\n8 x 7 x 5",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+2)",
+      "Opportunity term 'rocks' in title (+1)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 2,
+        "relative_score": 0.067,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+2)",
+          "Opportunity term 'rocks' in title (+1)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -913,6 +913,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50941/item/5979197/Youth-Size-S-Navy-Blue-T-Shirt-with-White-Sleeve-Stripes-100-Cotton-Delta-Apparel-Sporty-Tee",
     "images": [
       "https://image.ctbids.com/seller/2026-12-25Tdce502/5948514_cdMkXL.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50941-5980048": {
+    "item_id": "ctbids-50941-5980048",
+    "listing_url": "https://ctbids.com/estate-sale/50941/item/5980048/Whitewashed-Round-Woven-Rattan-Wicker-Basket-Twisted-Rim-Tapered-Planter-or-Waste-Basket",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-26Tb3dade/5893839_VSuSQJ.webp"
     ],
     "description": "",
     "score_reasons": [

@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-26T20:50:21.199809+00:00",
-  "active_count": 2457,
+  "generated_at": "2026-12-27T00:40:13.159478+00:00",
+  "active_count": 2463,
   "high_priority_count": 38,
   "archived_count": 1000,
   "search_failures": [
+    "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 28,
-  "relevance_filtered_count": 730,
+  "detail_requests_completed": 27,
+  "relevance_filtered_count": 737,
   "potentially_high_value_count": 38,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 64
+    "images_processed": 65
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -23,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 457,
-      "detail_requests_attempted": 8
+      "active_count": 463,
+      "detail_requests_attempted": 7
     },
     {
       "id": "gsa-auctions",
@@ -49,7 +50,7 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 313
+      "active_count": 317
     },
     {
       "id": "sealed-vintage-media",
@@ -64,7 +65,7 @@
     {
       "id": "vintage-pens",
       "label": "Vintage Pens",
-      "active_count": 49
+      "active_count": 51
     },
     {
       "id": "estate-tobacco-pipes",

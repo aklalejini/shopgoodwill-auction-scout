@@ -133,7 +133,7 @@
     ],
     "description": "",
     "score_reasons": [
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -141,10 +141,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 3,
+        "relative_score": 0.088,
         "score_reasons": [
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -172,6 +172,58 @@
         "relative_score": 0.176,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50905-5969023": {
+    "item_id": "ctbids-50905-5969023",
+    "listing_url": "https://ctbids.com/estate-sale/50905/item/5969023/Stunning-c1960s-Iridescent-Multicolor-Cabochon-Riviera-Collar-Statement-Necklace",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5969023_flrkrP.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50765-5921344": {
+    "item_id": "ctbids-50765-5921344",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5921344/Assorted-Porcelain-Decorative-Collectibles-Lot-Of-6",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921344_83KIW7.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -260,31 +312,6 @@
       }
     ]
   },
-  "ctbids-50905-5969023": {
-    "item_id": "ctbids-50905-5969023",
-    "listing_url": "https://ctbids.com/estate-sale/50905/item/5969023/Stunning-c1960s-Iridescent-Multicolor-Cabochon-Riviera-Collar-Statement-Necklace",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-23T7386d6/5969023_flrkrP.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50905-5976713": {
     "item_id": "ctbids-50905-5976713",
     "listing_url": "https://ctbids.com/estate-sale/50905/item/5976713/Signed-Dyrberg-Kern-Black-Leather-Wrapped-Riveted-Plaque-Wide-Band-Signet-Ring",
@@ -303,33 +330,6 @@
         "score": 1,
         "relative_score": 0.029,
         "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50765-5921344": {
-    "item_id": "ctbids-50765-5921344",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5921344/Assorted-Porcelain-Decorative-Collectibles-Lot-Of-6",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-04T455e9e/5921344_83KIW7.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -386,48 +386,6 @@
           "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "288769335": {
-    "item_id": "288769335",
-    "listing_url": "https://shopgoodwill.com/item/288769335",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/87892668-6475-485f-9f92-e348aa5e4de4moss_12251.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/923bed87-89bb-4f49-b5e2-3a8cf8523febmoss_12252.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/26aca1f3-7ce8-431a-ba72-ada6db97d336moss_12253.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/905d4053-feb9-47a4-862a-f10e5c2652famoss_12254.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/9bac8690-1ec4-4559-8f2a-17be2112e5e5moss_12255.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/8e5e244f-5bd9-4898-bdf2-a97ca2112810moss_12256.jpg"
-    ],
-    "description": "Product Overview:\nThis mixed lot contains assorted rough and semi-polished mineral and rock specimens. The collection includes a variety of stones such as quartz, agate, pyrite, jasper, and possibly aventurine. The colors present include white, green, orange, and metallic gold. The stones are irregularly shaped with some showing natural crystalline formations and others more rounded or layered. A sliced agate geode with visible banding and a polished surface is also included.\n\nSpecifications:\n- Condition: Natural and unpolished with some pieces lightly tumbled or cut\n- Stone Types: Quartz, Agate, Pyrite, Jasper, Aventurine (possible)\n- Colors: White, Green, Orange, Metallic Gold\n- Shapes: Irregular, Crystalline, Rounded, Layered\n- Weight: 6 pounds",
-    "score_reasons": [
-      "Opportunity term 'collection' in description (+7)",
-      "Opportunity term 'assorted' in title (+2)",
-      "Opportunity term 'mixed' in title (+2)",
-      "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
-      "Lower-priority term 'possibly' in description (-4)",
-      "Shipping is calculated and not included in the price (-6)",
-      "6 lb lot has unresolved shipping cost (-4)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 2,
-        "relative_score": 0.067,
-        "score_reasons": [
-          "Opportunity term 'collection' in description (+7)",
-          "Opportunity term 'assorted' in title (+2)",
-          "Opportunity term 'mixed' in title (+2)",
-          "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
-          "Lower-priority term 'possibly' in description (-4)",
-          "Shipping is calculated and not included in the price (-6)",
-          "6 lb lot has unresolved shipping cost (-4)",
-          "Base score (+5)"
         ],
         "matched_keywords": []
       }
@@ -503,6 +461,48 @@
         "score_reasons": [
           "Only 1 listing photo (-5)",
           "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "288769335": {
+    "item_id": "288769335",
+    "listing_url": "https://shopgoodwill.com/item/288769335",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/87892668-6475-485f-9f92-e348aa5e4de4moss_12251.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/923bed87-89bb-4f49-b5e2-3a8cf8523febmoss_12252.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/26aca1f3-7ce8-431a-ba72-ada6db97d336moss_12253.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/905d4053-feb9-47a4-862a-f10e5c2652famoss_12254.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/9bac8690-1ec4-4559-8f2a-17be2112e5e5moss_12255.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2026-12-25/8e5e244f-5bd9-4898-bdf2-a97ca2112810moss_12256.jpg"
+    ],
+    "description": "Product Overview:\nThis mixed lot contains assorted rough and semi-polished mineral and rock specimens. The collection includes a variety of stones such as quartz, agate, pyrite, jasper, and possibly aventurine. The colors present include white, green, orange, and metallic gold. The stones are irregularly shaped with some showing natural crystalline formations and others more rounded or layered. A sliced agate geode with visible banding and a polished surface is also included.\n\nSpecifications:\n- Condition: Natural and unpolished with some pieces lightly tumbled or cut\n- Stone Types: Quartz, Agate, Pyrite, Jasper, Aventurine (possible)\n- Colors: White, Green, Orange, Metallic Gold\n- Shapes: Irregular, Crystalline, Rounded, Layered\n- Weight: 6 pounds",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'assorted' in title (+2)",
+      "Opportunity term 'mixed' in title (+2)",
+      "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
+      "Lower-priority term 'possibly' in description (-4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "6 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 2,
+        "relative_score": 0.067,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'assorted' in title (+2)",
+          "Opportunity term 'mixed' in title (+2)",
+          "Only the top 3 opportunity term matches count; 3 weaker overlap(s) ignored",
+          "Lower-priority term 'possibly' in description (-4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "6 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
