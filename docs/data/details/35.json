@@ -73,7 +73,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'lot' in title (+4)",
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -81,11 +81,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 9,
-        "relative_score": 0.265,
+        "score": 7,
+        "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -498,65 +498,11 @@
       }
     ]
   },
-  "ctbids-50765-5965303": {
-    "item_id": "ctbids-50765-5965303",
-    "listing_url": "https://ctbids.com/estate-sale/50765/item/5965303/mbroidered-Fruit-Floral-Wall-Clock-with-Roman-Numerals-in-Distressed-Wood-Shadow-Box",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5965303_dm66LS.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50887-5969589": {
     "item_id": "ctbids-50887-5969589",
     "listing_url": "https://ctbids.com/estate-sale/50887/item/5969589/2026-Pokemon-Fuecoco-ex-147-128-Special-Illustration-Rare-SIR-30th-Celebration",
     "images": [
       "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969589_aeetRe.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "1 bid near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "1 bid near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50866-5969885": {
-    "item_id": "ctbids-50866-5969885",
-    "listing_url": "https://ctbids.com/estate-sale/50866/item/5969885/Pair-Original-Acrylic-Impasto-Paintings-Mediterranean-Village-Signed-David",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969885_dV1OzH.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -618,6 +564,58 @@
           "6 lb lot has unresolved shipping cost (-4)",
           "Base score (+5)",
           "Score boundary adjustment (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50866-5969885": {
+    "item_id": "ctbids-50866-5969885",
+    "listing_url": "https://ctbids.com/estate-sale/50866/item/5969885/Pair-Original-Acrylic-Impasto-Paintings-Mediterranean-Village-Signed-David",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969885_dV1OzH.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50765-5965303": {
+    "item_id": "ctbids-50765-5965303",
+    "listing_url": "https://ctbids.com/estate-sale/50765/item/5965303/mbroidered-Fruit-Floral-Wall-Clock-with-Roman-Numerals-in-Distressed-Wood-Shadow-Box",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5965303_dm66LS.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }

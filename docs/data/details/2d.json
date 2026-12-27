@@ -135,7 +135,7 @@
     "description": "",
     "score_reasons": [
       "Opportunity term 'lot' in title (+4)",
-      "0 bids near close (+4)",
+      "1 bid near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -143,11 +143,11 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 9,
-        "relative_score": 0.265,
+        "score": 7,
+        "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
-          "0 bids near close (+4)",
+          "1 bid near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -749,33 +749,6 @@
       }
     ]
   },
-  "ctbids-50696-5933829": {
-    "item_id": "ctbids-50696-5933829",
-    "listing_url": "https://ctbids.com/estate-sale/50696/item/5933829/Pampered-Chef-Family-Heritage-Stoneware-Covered-Rectangular-Baker-Dome-Lid-Set-1430",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5933829_CtBtIY.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "2 bids near close (+2)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 3,
-        "relative_score": 0.088,
-        "score_reasons": [
-          "2 bids near close (+2)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50866-5967555": {
     "item_id": "ctbids-50866-5967555",
     "listing_url": "https://ctbids.com/estate-sale/50866/item/5967555/Franklin-Heirloom-Dolls-Coca-Cola-Porcelain-Doll-Brown-Plaid-Outfit-Plus-Wooden-Crate",
@@ -808,6 +781,31 @@
     "listing_url": "https://ctbids.com/estate-sale/50534/item/5951612/3-Bose-Dual-Cube-Satellite-Speakers-Off-White-Untested",
     "images": [
       "https://image.ctbids.com/seller/2026-12-14T27c7d8/5951612_3hg9IN.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 1,
+        "relative_score": 0.029,
+        "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50696-5933829": {
+    "item_id": "ctbids-50696-5933829",
+    "listing_url": "https://ctbids.com/estate-sale/50696/item/5933829/Pampered-Chef-Family-Heritage-Stoneware-Covered-Rectangular-Baker-Dome-Lid-Set-1430",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-08Tb21f49/5933829_CtBtIY.webp"
     ],
     "description": "",
     "score_reasons": [
