@@ -15,6 +15,7 @@
     "score_reasons": [
       "High-value signal 'green or teal glass color' in image color analysis (+12)",
       "High-value signal 'teal glass' in image color analysis (+10)",
+      "0 bids near close (+5)",
       "Shipping is calculated and not included in the price (-4)",
       "Base score (+5)"
     ],
@@ -22,11 +23,12 @@
       {
         "id": "glass-insulators",
         "label": "Glass Insulators",
-        "score": 23,
-        "relative_score": 0.767,
+        "score": 28,
+        "relative_score": 0.933,
         "score_reasons": [
           "High-value signal 'green or teal glass color' in image color analysis (+12)",
           "High-value signal 'teal glass' in image color analysis (+10)",
+          "0 bids near close (+5)",
           "Shipping is calculated and not included in the price (-4)",
           "Base score (+5)"
         ],
@@ -152,6 +154,7 @@
     "score_reasons": [
       "Opportunity term 'vintage' in title (+5)",
       "Opportunity term 'lot' in title (+4)",
+      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -159,11 +162,12 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 10,
-        "relative_score": 0.294,
+        "score": 12,
+        "relative_score": 0.353,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -193,6 +197,33 @@
         "score_reasons": [
           "Opportunity term 'vintage' in title (+5)",
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50843-5964375": {
+    "item_id": "ctbids-50843-5964375",
+    "listing_url": "https://ctbids.com/estate-sale/50843/item/5964375/Antique-Art-Nouveau-10K-Gold-Amethyst-Baroque-Pearl-Lavalier-Drop-Pendant-9g-c-1900-1915",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5905530_dytVeR.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'antique' in title (+7)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'antique' in title (+7)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -273,114 +304,6 @@
       }
     ]
   },
-  "ctbids-50843-5964375": {
-    "item_id": "ctbids-50843-5964375",
-    "listing_url": "https://ctbids.com/estate-sale/50843/item/5964375/Antique-Art-Nouveau-10K-Gold-Amethyst-Baroque-Pearl-Lavalier-Drop-Pendant-9g-c-1900-1915",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5905530_dytVeR.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'antique' in title (+7)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
-        "score_reasons": [
-          "Opportunity term 'antique' in title (+7)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50843-5965352": {
-    "item_id": "ctbids-50843-5965352",
-    "listing_url": "https://ctbids.com/estate-sale/50843/item/5965352/Vintage-Wooden-Spinning-Wheel",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5965352_Lg60xM.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50845-5965076": {
-    "item_id": "ctbids-50845-5965076",
-    "listing_url": "https://ctbids.com/estate-sale/50845/item/5965076/Vintage-McCoy-Pottery-Assorted-Ceramic-Collectibles",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5965076_NAhIV5.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50814-5961657": {
-    "item_id": "ctbids-50814-5961657",
-    "listing_url": "https://ctbids.com/estate-sale/50814/item/5961657/Vintage-Kodak-Imperial-Film-Cameras-with-Ash-Flash-Lantern",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5961657_3tihWJ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50348-5955719": {
     "item_id": "ctbids-50348-5955719",
     "listing_url": "https://ctbids.com/estate-sale/50348/item/5955719/Assorted-Plush-Stuffed-Animals-Lot-Raccoons-Large-Gorilla-Orangutan-and-Beanie-Babies",
@@ -401,6 +324,249 @@
         "relative_score": 0.147,
         "score_reasons": [
           "Opportunity term 'lot' in title (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980824": {
+    "item_id": "ctbids-50964-5980824",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980824/Pair-of-Cut-Glass-Highball-Tumblers-with-Fan-and-Diamond-Pattern-Classic-Barware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5953455_SJr5w5.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980563": {
+    "item_id": "ctbids-50964-5980563",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980563/Destruct-3-Large-Wooden-Folding-Build-and-Knock-Down-Game-Uncle-Skunkle-Toys-4-Player",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5966503_9sifRx.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980546": {
+    "item_id": "ctbids-50964-5980546",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980546/Libbey-Honey-Yellow-Ceramic-Coffee-Mug-Fluted-Rim-Design-Glossy-Glaze-Tapered-Large",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5965989_PtPZx4.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980585": {
+    "item_id": "ctbids-50964-5980585",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980585/Clear-Glass-Votive-Candle-Holder-with-Amber-Orange-Candle-Tapered-Round-Cup-Thick-Base",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5843329_7v9EKQ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980779": {
+    "item_id": "ctbids-50964-5980779",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980779/Set-of-2-Crystal-Style-Wine-Glasses-Faceted-Hexagonal-Stem-Clear-Goblets-Elegant-Stemware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5918664_Zcu8AY.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48960-5855229": {
+    "item_id": "ctbids-48960-5855229",
+    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855229/3-Graduation-Gowns-Black-Maroon-Black-With-White-Color-Coral-Tassel-Medium",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855229_upzSPQ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50852-5971901": {
+    "item_id": "ctbids-50852-5971901",
+    "listing_url": "https://ctbids.com/estate-sale/50852/item/5971901/2-Handmade-Tile-Prints",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-22T3e139e/5971901_pwqad6.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50527-5944890": {
+    "item_id": "ctbids-50527-5944890",
+    "listing_url": "https://ctbids.com/estate-sale/50527/item/5944890/Ryobi-Detail-Sander-with-Carrying-Case-and-Accessories",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-11T451215/5944890_evDmcM.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48960-5855216": {
+    "item_id": "ctbids-48960-5855216",
+    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855216/Women-s-Naturalizer-Black-Leather-Boots-Size-8-Silver-Buckle",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855216_YVsOTp.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -508,61 +674,11 @@
       }
     ]
   },
-  "ctbids-50852-5971901": {
-    "item_id": "ctbids-50852-5971901",
-    "listing_url": "https://ctbids.com/estate-sale/50852/item/5971901/2-Handmade-Tile-Prints",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5971901_pwqad6.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50746-5910761": {
     "item_id": "ctbids-50746-5910761",
     "listing_url": "https://ctbids.com/estate-sale/50746/item/5910761/Jeannette-Marigold-And-Indiana-Loganberry-Glass-Dishes-2",
     "images": [
       "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5910761_SrjcCy.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50527-5944890": {
-    "item_id": "ctbids-50527-5944890",
-    "listing_url": "https://ctbids.com/estate-sale/50527/item/5944890/Ryobi-Detail-Sander-with-Carrying-Case-and-Accessories",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-11T451215/5944890_evDmcM.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -683,61 +799,11 @@
       }
     ]
   },
-  "ctbids-48960-5855216": {
-    "item_id": "ctbids-48960-5855216",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855216/Women-s-Naturalizer-Black-Leather-Boots-Size-8-Silver-Buckle",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855216_YVsOTp.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50814-5970706": {
     "item_id": "ctbids-50814-5970706",
     "listing_url": "https://ctbids.com/estate-sale/50814/item/5970706/Nike-NFL-Taysom-Hill-7-New-Orleans-Saints-Jersey-Medium",
     "images": [
       "https://image.ctbids.com/seller/2026-12-21T4d4b59/5970706_vHP6w9.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-48960-5855229": {
-    "item_id": "ctbids-48960-5855229",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855229/3-Graduation-Gowns-Black-Maroon-Black-With-White-Color-Coral-Tassel-Medium",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855229_upzSPQ.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -813,106 +879,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50843/item/5964558/Lladro-Angel-Thinking-4539-Closing-Scene-Pierrot-and-Ballerina",
     "images": [
       "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5964558_j5QMMR.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50843-5965597": {
-    "item_id": "ctbids-50843-5965597",
-    "listing_url": "https://ctbids.com/estate-sale/50843/item/5965597/Assorted-Color-Coded-Kitchen-Knife-Prep-Pure-Komachi-Tie-Dye-Blades-Shears-Sharpener",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-18Tb1e4f3/5965597_SDkyAD.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50869-5969656": {
-    "item_id": "ctbids-50869-5969656",
-    "listing_url": "https://ctbids.com/estate-sale/50869/item/5969656/Waterford-Crystal-Wine-Stoppers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5969656_gGte6O.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50934-5970638": {
-    "item_id": "ctbids-50934-5970638",
-    "listing_url": "https://ctbids.com/estate-sale/50934/item/5970638/Steppenwolf-Vinyl-LP-Records-5-Albums-Monster-The-Second-7-Birthday-Masters",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5970638_H6f50q.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50484-5960568": {
-    "item_id": "ctbids-50484-5960568",
-    "listing_url": "https://ctbids.com/estate-sale/50484/item/5960568/European-National-and-Maritime-Flags",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-17Tbae4ed/5960568_Gdhg16.webp"
     ],
     "description": "",
     "score_reasons": [

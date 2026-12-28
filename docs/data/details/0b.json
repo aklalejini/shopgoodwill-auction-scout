@@ -134,6 +134,7 @@
     "score_reasons": [
       "Opportunity term 'sealed' in title (+12)",
       "Target keyword 'tdk' in title (+5)",
+      "0 bids near close (+4)",
       "Shipping is calculated and not included in the price (-3)",
       "Base score (+4)"
     ],
@@ -141,11 +142,12 @@
       {
         "id": "sealed-vintage-media",
         "label": "Sealed Vintage Media",
-        "score": 18,
-        "relative_score": 0.5,
+        "score": 22,
+        "relative_score": 0.611,
         "score_reasons": [
           "Opportunity term 'sealed' in title (+12)",
           "Target keyword 'tdk' in title (+5)",
+          "0 bids near close (+4)",
           "Shipping is calculated and not included in the price (-3)",
           "Base score (+4)"
         ],
@@ -193,6 +195,35 @@
           "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48960-5743628": {
+    "item_id": "ctbids-48960-5743628",
+    "listing_url": "https://ctbids.com/estate-sale/48960/item/5743628/Action-Military-Thriller-Book-Lot-12-Paperbacks-Ken-Follett-David-Baldacci-Dale-Brown-War",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5743628_pBF6yC.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 7,
+        "relative_score": 0.206,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
         ],
         "matched_keywords": []
       }
@@ -252,42 +283,59 @@
       }
     ]
   },
-  "ctbids-50773-5952471": {
-    "item_id": "ctbids-50773-5952471",
-    "listing_url": "https://ctbids.com/estate-sale/50773/item/5952471/Vintage-GI-Joe-Soldiers-With-Storage-Box-Of-Accessories",
+  "288557388": {
+    "item_id": "288557388",
+    "listing_url": "https://shopgoodwill.com/item/288557388",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5952471_S59XA6.webp"
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/131e759d-a340-4d56-a5dd-922b2e53cdaagwco_12231.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/19a80b95-67dd-40d9-84c4-cccb6914e4b6gwco_12232.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/4c6eeb98-4e6b-44a5-8437-79e202395559gwco_12233.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/3b4b3761-99f9-4068-9881-94717ee01ecegwco_12234.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/43df1d34-9055-42e0-92ca-d406a7ed33c4gwco_12235.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/968c68e9-24bd-471f-a770-b8ff0da4ebcegwco_12236.jpg"
     ],
-    "description": "",
+    "description": "Title:\nAgate Geode Black Banded Cut Polished Natural Stone Mineral Specimen\nBrand:\nUnbranded\nCondition:\nUsed\nCondition Description:\nSurface scratches with small edge chips or abrasions\nStyle:\nNatural\nColor:\nBlack\nType:\nGeode\nFeatures:\nBanded\nFinish:\nPolished\nMaterial:\nAgate\nPattern:\nBanded\nShape:\nIrregular\nSuitable For:\nDisplay\nTheme:\nGeology\nDescription:\nBring striking natural contrast to your mineral collection or decorative display with this black agate cut geode. Its polished face highlights flowing bands and crystalline sections within an irregular, roughly triangular form. Broad black areas frame curved gray and brown banding, while white to translucent cream crystals create a contrasting focal point. Flat-cut surfaces contrast with the rough brown outer rind, giving the specimen visual interest from different angles. Other surfaces reveal mottled gray-brown stone, small cavities, and uneven natural edges. This single solid specimen offers an appealing study of mineral texture for a collector or geology enthusiast, while its distinctive appearance also suits natural stone decor. The specimen shows fine surface scratches, fracture lines within the crystalline areas, and small edge chips or abrasions. Some irregularities may be natural rather than handling wear.",
     "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
+      "Opportunity term 'geology' in description (+10)",
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'specimen' in title (+1)",
+      "Opportunity term cap limited keyword stacking; effective contributions are shown",
+      "Lower-priority term 'decorative' in description (-8)",
+      "Lower-priority term 'decor' in description (-8)",
+      "0 bids near close (+4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
     ],
     "hunt_scores": [
       {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 5,
+        "relative_score": 0.167,
         "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
+          "Opportunity term 'geology' in description (+10)",
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'specimen' in title (+1)",
+          "Opportunity term cap limited keyword stacking; effective contributions are shown",
+          "Lower-priority term 'decorative' in description (-8)",
+          "Lower-priority term 'decor' in description (-8)",
+          "0 bids near close (+4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
         ],
         "matched_keywords": []
       }
     ]
   },
-  "ctbids-48960-5743628": {
-    "item_id": "ctbids-48960-5743628",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5743628/Action-Military-Thriller-Book-Lot-12-Paperbacks-Ken-Follett-David-Baldacci-Dale-Brown-War",
+  "ctbids-50964-5980755": {
+    "item_id": "ctbids-50964-5980755",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980755/Set-of-2-Textured-Glass-Footed-Tumblers-Embossed-Fish-Blue-Aqua-and-Pink-Accents-Two-Sizes",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5743628_pBF6yC.webp"
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5903877_vAGNIv.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
+      "0 bids near close (+4)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -298,7 +346,196 @@
         "score": 5,
         "relative_score": 0.147,
         "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980669": {
+    "item_id": "ctbids-50964-5980669",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980669/Angel-Tree-Topper-with-Wooden-Face-Curly-Blonde-Hair-White-Eyelet-Gown-Love-Star-Decor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5924683_cTG2TY.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980827": {
+    "item_id": "ctbids-50964-5980827",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980827/Terra-Sky-Women-s-Short-Sleeve-Tee-Size-2X-20W-22W-Rust-Orange-Relaxed-Fit-Crew-Neck",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5960873_KXvR89.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980833": {
+    "item_id": "ctbids-50964-5980833",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980833/Universal-Thread-Women-s-Light-Blue-Chambray-Button-Up-Shirt-Oversized-Fit-Long-Sleeve-Size-L",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5960891_ym8gPq.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50964-5980695": {
+    "item_id": "ctbids-50964-5980695",
+    "listing_url": "https://ctbids.com/estate-sale/50964/item/5980695/Men-s-Lobos-F-C-Soccer-Jersey-Size-XL-10-Ramiro-Moreno-Black-Moon-Graphic-Auto-Repair-Sponsor",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-28T774ac7/5953372_YowKH2.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50527-5969498": {
+    "item_id": "ctbids-50527-5969498",
+    "listing_url": "https://ctbids.com/estate-sale/50527/item/5969498/Expandable-Link-Bracelet-Engraved-TOM",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969498_wR6Dio.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48960-5855235": {
+    "item_id": "ctbids-48960-5855235",
+    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855235/Women-s-Casual-Corner-Coats-Size-10-Green-Short-Wool-Blend-Tan-Hip-Length-Trench-Coat",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855235_USR3WI.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50845-5966199": {
+    "item_id": "ctbids-50845-5966199",
+    "listing_url": "https://ctbids.com/estate-sale/50845/item/5966199/Christmas-Dinnerware",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-19T499020/5966199_egZ3MH.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "0 bids near close (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -311,33 +548,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50843/item/5969477/Folding-Tables-Dollies-Lot",
     "images": [
       "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969477_akk6e0.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
-        "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50484-5956449": {
-    "item_id": "ctbids-50484-5956449",
-    "listing_url": "https://ctbids.com/estate-sale/50484/item/5956449/Men-s-Outerwear-Lot",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-16T291606/5956449_Kym2ZL.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -402,6 +612,330 @@
       }
     ]
   },
+  "ctbids-50672-5954514": {
+    "item_id": "ctbids-50672-5954514",
+    "listing_url": "https://ctbids.com/estate-sale/50672/item/5954514/C8-Corvette-Brake-Cooling-Kit-And-Floor-Mats",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954514_AYMRrE.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50527-5935718": {
+    "item_id": "ctbids-50527-5935718",
+    "listing_url": "https://ctbids.com/estate-sale/50527/item/5935718/Black-White-and-Red-Beaded-Fringe-Necklace",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5935718_wKsunL.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50852-5972183": {
+    "item_id": "ctbids-50852-5972183",
+    "listing_url": "https://ctbids.com/estate-sale/50852/item/5972183/Royal-Doulton-Cranbourne-Pattern-12-Cups-6-Saucers",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972183_196A1F.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50746-5881035": {
+    "item_id": "ctbids-50746-5881035",
+    "listing_url": "https://ctbids.com/estate-sale/50746/item/5881035/2-Pots-Plus-2-Pans",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5881035_0B7nMZ.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50527-5940735": {
+    "item_id": "ctbids-50527-5940735",
+    "listing_url": "https://ctbids.com/estate-sale/50527/item/5940735/Gold-Tone-Butterfly-Enamel-Bangle-Bracelet",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5940735_vleMe0.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50852-5972220": {
+    "item_id": "ctbids-50852-5972220",
+    "listing_url": "https://ctbids.com/estate-sale/50852/item/5972220/Royal-Stafford-Old-English-Oak-12-Teacups-11-Saucers",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972220_Z6v7QD.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50527-5941092": {
+    "item_id": "ctbids-50527-5941092",
+    "listing_url": "https://ctbids.com/estate-sale/50527/item/5941092/Red-Patterned-Drawstring-Pouch",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941092_MC8G2k.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48960-5851454": {
+    "item_id": "ctbids-48960-5851454",
+    "listing_url": "https://ctbids.com/estate-sale/48960/item/5851454/NWT-Calvin-Klein-Hot-Pink-Collared-Button-Front-Blazer-Jacket-Size-14",
+    "images": [
+      "https://image.ctbids.com/seller/2026-11-13T4548b7/5851454_N69i6x.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50773-5952433": {
+    "item_id": "ctbids-50773-5952433",
+    "listing_url": "https://ctbids.com/estate-sale/50773/item/5952433/Haviland-Germany-Teacup-Saucer-With-Small-Washington-D-C-Set",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5952433_14obvl.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50729-5950613": {
+    "item_id": "ctbids-50729-5950613",
+    "listing_url": "https://ctbids.com/estate-sale/50729/item/5950613/Silver-Tone-Ring-with-Five-Sided-Pale-Blue-Center",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950613_O8bAxu.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50407-5976452": {
+    "item_id": "ctbids-50407-5976452",
+    "listing_url": "https://ctbids.com/estate-sale/50407/item/5976452/Silver-Toned-Hoops-More",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5976452_uTImT3.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "2 bids near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "2 bids near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50746-5945556": {
+    "item_id": "ctbids-50746-5945556",
+    "listing_url": "https://ctbids.com/estate-sale/50746/item/5945556/A-long-sleeved-Texas-flag-novelty-western-shirt",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5945556_RvaR66.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "1 bid near close (+2)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 3,
+        "relative_score": 0.088,
+        "score_reasons": [
+          "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
   "288771832": {
     "item_id": "288771832",
     "listing_url": "https://shopgoodwill.com/item/288771832",
@@ -442,98 +976,6 @@
       }
     ]
   },
-  "288557388": {
-    "item_id": "288557388",
-    "listing_url": "https://shopgoodwill.com/item/288557388",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/131e759d-a340-4d56-a5dd-922b2e53cdaagwco_12231.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/19a80b95-67dd-40d9-84c4-cccb6914e4b6gwco_12232.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/4c6eeb98-4e6b-44a5-8437-79e202395559gwco_12233.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/3b4b3761-99f9-4068-9881-94717ee01ecegwco_12234.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/43df1d34-9055-42e0-92ca-d406a7ed33c4gwco_12235.jpg",
-      "https://shopgoodwillimages.azureedge.net/production/73/Items/2026-12-23/968c68e9-24bd-471f-a770-b8ff0da4ebcegwco_12236.jpg"
-    ],
-    "description": "Title:\nAgate Geode Black Banded Cut Polished Natural Stone Mineral Specimen\nBrand:\nUnbranded\nCondition:\nUsed\nCondition Description:\nSurface scratches with small edge chips or abrasions\nStyle:\nNatural\nColor:\nBlack\nType:\nGeode\nFeatures:\nBanded\nFinish:\nPolished\nMaterial:\nAgate\nPattern:\nBanded\nShape:\nIrregular\nSuitable For:\nDisplay\nTheme:\nGeology\nDescription:\nBring striking natural contrast to your mineral collection or decorative display with this black agate cut geode. Its polished face highlights flowing bands and crystalline sections within an irregular, roughly triangular form. Broad black areas frame curved gray and brown banding, while white to translucent cream crystals create a contrasting focal point. Flat-cut surfaces contrast with the rough brown outer rind, giving the specimen visual interest from different angles. Other surfaces reveal mottled gray-brown stone, small cavities, and uneven natural edges. This single solid specimen offers an appealing study of mineral texture for a collector or geology enthusiast, while its distinctive appearance also suits natural stone decor. The specimen shows fine surface scratches, fracture lines within the crystalline areas, and small edge chips or abrasions. Some irregularities may be natural rather than handling wear.",
-    "score_reasons": [
-      "Opportunity term 'geology' in description (+10)",
-      "Opportunity term 'collection' in description (+7)",
-      "Opportunity term 'specimen' in title (+1)",
-      "Opportunity term cap limited keyword stacking; effective contributions are shown",
-      "Lower-priority term 'decorative' in description (-8)",
-      "Lower-priority term 'decor' in description (-8)",
-      "Shipping is calculated and not included in the price (-6)",
-      "Base score (+5)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "minerals-geology",
-        "label": "Minerals & Geology",
-        "score": 1,
-        "relative_score": 0.033,
-        "score_reasons": [
-          "Opportunity term 'geology' in description (+10)",
-          "Opportunity term 'collection' in description (+7)",
-          "Opportunity term 'specimen' in title (+1)",
-          "Opportunity term cap limited keyword stacking; effective contributions are shown",
-          "Lower-priority term 'decorative' in description (-8)",
-          "Lower-priority term 'decor' in description (-8)",
-          "Shipping is calculated and not included in the price (-6)",
-          "Base score (+5)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50672-5954514": {
-    "item_id": "ctbids-50672-5954514",
-    "listing_url": "https://ctbids.com/estate-sale/50672/item/5954514/C8-Corvette-Brake-Cooling-Kit-And-Floor-Mats",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5954514_AYMRrE.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50527-5935718": {
-    "item_id": "ctbids-50527-5935718",
-    "listing_url": "https://ctbids.com/estate-sale/50527/item/5935718/Black-White-and-Red-Beaded-Fringe-Necklace",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-09Tf75e49/5935718_wKsunL.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50527-5960902": {
     "item_id": "ctbids-50527-5960902",
     "listing_url": "https://ctbids.com/estate-sale/50527/item/5960902/Harley-Davidson-Shirt-Small",
@@ -564,81 +1006,6 @@
     "listing_url": "https://ctbids.com/estate-sale/50589/item/5940855/Sterling-Garden-Silversmiths-Ltd-Pierced-Rim-10-Dish-258g",
     "images": [
       "https://image.ctbids.com/seller/2026-12-11T451215/5940855_oQIin8.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50852-5972183": {
-    "item_id": "ctbids-50852-5972183",
-    "listing_url": "https://ctbids.com/estate-sale/50852/item/5972183/Royal-Doulton-Cranbourne-Pattern-12-Cups-6-Saucers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972183_196A1F.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50746-5881035": {
-    "item_id": "ctbids-50746-5881035",
-    "listing_url": "https://ctbids.com/estate-sale/50746/item/5881035/2-Pots-Plus-2-Pans",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-23Ta7168e/5881035_0B7nMZ.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50527-5940735": {
-    "item_id": "ctbids-50527-5940735",
-    "listing_url": "https://ctbids.com/estate-sale/50527/item/5940735/Gold-Tone-Butterfly-Enamel-Bangle-Bracelet",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5940735_vleMe0.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -734,111 +1101,11 @@
       }
     ]
   },
-  "ctbids-50527-5969498": {
-    "item_id": "ctbids-50527-5969498",
-    "listing_url": "https://ctbids.com/estate-sale/50527/item/5969498/Expandable-Link-Bracelet-Engraved-TOM",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969498_wR6Dio.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50852-5972220": {
-    "item_id": "ctbids-50852-5972220",
-    "listing_url": "https://ctbids.com/estate-sale/50852/item/5972220/Royal-Stafford-Old-English-Oak-12-Teacups-11-Saucers",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-22T3e139e/5972220_Z6v7QD.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50527-5941092": {
-    "item_id": "ctbids-50527-5941092",
-    "listing_url": "https://ctbids.com/estate-sale/50527/item/5941092/Red-Patterned-Drawstring-Pouch",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-10T4ecb41/5941092_MC8G2k.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50527-5969651": {
     "item_id": "ctbids-50527-5969651",
     "listing_url": "https://ctbids.com/estate-sale/50527/item/5969651/Victorinox-Red-Pocket-Knife-with-Corkscrew-and-Marlboro-Unlimited-Logo",
     "images": [
       "https://image.ctbids.com/seller/2026-12-21T4d4b59/5969651_qOMl3l.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-48960-5851454": {
-    "item_id": "ctbids-48960-5851454",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5851454/NWT-Calvin-Klein-Hot-Pink-Collared-Button-Front-Blazer-Jacket-Size-14",
-    "images": [
-      "https://image.ctbids.com/seller/2026-11-13T4548b7/5851454_N69i6x.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -884,86 +1151,11 @@
       }
     ]
   },
-  "ctbids-50773-5952433": {
-    "item_id": "ctbids-50773-5952433",
-    "listing_url": "https://ctbids.com/estate-sale/50773/item/5952433/Haviland-Germany-Teacup-Saucer-With-Small-Washington-D-C-Set",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5952433_14obvl.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50729-5950613": {
-    "item_id": "ctbids-50729-5950613",
-    "listing_url": "https://ctbids.com/estate-sale/50729/item/5950613/Silver-Tone-Ring-with-Five-Sided-Pale-Blue-Center",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5950613_O8bAxu.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50814-5958159": {
     "item_id": "ctbids-50814-5958159",
     "listing_url": "https://ctbids.com/estate-sale/50814/item/5958159/1894-O-Morgan-Silver-Dollar-New-Orleans-Mint",
     "images": [
       "https://image.ctbids.com/seller/2026-12-16T291606/5958159_iXVwI8.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50407-5976452": {
-    "item_id": "ctbids-50407-5976452",
-    "listing_url": "https://ctbids.com/estate-sale/50407/item/5976452/Silver-Toned-Hoops-More",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-23T7386d6/5976452_uTImT3.webp"
     ],
     "description": "",
     "score_reasons": [
@@ -1059,56 +1251,6 @@
       }
     ]
   },
-  "ctbids-48960-5855235": {
-    "item_id": "ctbids-48960-5855235",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5855235/Women-s-Casual-Corner-Coats-Size-10-Green-Short-Wool-Blend-Tan-Hip-Length-Trench-Coat",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5855235_USR3WI.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-50845-5966199": {
-    "item_id": "ctbids-50845-5966199",
-    "listing_url": "https://ctbids.com/estate-sale/50845/item/5966199/Christmas-Dinnerware",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-19T499020/5966199_egZ3MH.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-48960-5825514": {
     "item_id": "ctbids-48960-5825514",
     "listing_url": "https://ctbids.com/estate-sale/48960/item/5825514/Assorted-Household-Tools-Hardware-Power-Strip-Extension-Cords-Hammer-Paintbrush-Padlock",
@@ -1134,61 +1276,11 @@
       }
     ]
   },
-  "ctbids-50746-5945556": {
-    "item_id": "ctbids-50746-5945556",
-    "listing_url": "https://ctbids.com/estate-sale/50746/item/5945556/A-long-sleeved-Texas-flag-novelty-western-shirt",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-15Tc20dd4/5945556_RvaR66.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50814-5972725": {
     "item_id": "ctbids-50814-5972725",
     "listing_url": "https://ctbids.com/estate-sale/50814/item/5972725/St-Patrick-s-Day-D-cor-Kitchen-Towels-Shamrock-Dishes",
     "images": [
       "https://image.ctbids.com/seller/2026-12-22T3e139e/5972725_FOQsaL.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
-  "ctbids-48960-5825528": {
-    "item_id": "ctbids-48960-5825528",
-    "listing_url": "https://ctbids.com/estate-sale/48960/item/5825528/Hunting-Decor-Webbed-Wind-Chime-Beaded-And-Feathered-Deer-Metal-Cutout-Hanging-Johnson-Ceramic",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5825528_B9A1M0.webp"
     ],
     "description": "",
     "score_reasons": [
