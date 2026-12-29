@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-28T16:36:07.297500+00:00",
-  "active_count": 2417,
-  "high_priority_count": 27,
+  "generated_at": "2026-12-29T01:04:10.444209+00:00",
+  "active_count": 2809,
+  "high_priority_count": 22,
   "archived_count": 1000,
   "search_failures": [
+    "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 39,
-  "relevance_filtered_count": 719,
-  "potentially_high_value_count": 27,
+  "detail_requests_completed": 58,
+  "relevance_filtered_count": 707,
+  "potentially_high_value_count": 22,
   "ocr": {
     "available": true,
     "listings_processed": 12,
@@ -23,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 417,
-      "detail_requests_attempted": 19
+      "active_count": 448,
+      "detail_requests_attempted": 38
     },
     {
       "id": "gsa-auctions",
@@ -41,7 +42,7 @@
     {
       "id": "ctbids",
       "label": "CTBids",
-      "active_count": 2000,
+      "active_count": 2361,
       "detail_requests_attempted": 20
     }
   ],
@@ -49,12 +50,12 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 282
+      "active_count": 306
     },
     {
       "id": "sealed-vintage-media",
       "label": "Sealed Vintage Media",
-      "active_count": 18
+      "active_count": 20
     },
     {
       "id": "vintage-electron-tubes",
@@ -64,12 +65,12 @@
     {
       "id": "vintage-pens",
       "label": "Vintage Pens",
-      "active_count": 47
+      "active_count": 48
     },
     {
       "id": "estate-tobacco-pipes",
       "label": "Estate Tobacco Pipes",
-      "active_count": 44
+      "active_count": 42
     },
     {
       "id": "glass-insulators",
@@ -84,7 +85,7 @@
     {
       "id": "local-estate-auctions",
       "label": "CTBids Estate Auctions",
-      "active_count": 2000
+      "active_count": 2361
     }
   ],
   "browser_feed": {
