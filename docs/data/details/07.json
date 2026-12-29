@@ -20,7 +20,6 @@
       "Opportunity term 'pipe stand' in title (+6)",
       "Opportunity term 'lot' in description (+5)",
       "Pipe rack or stand may include overlooked pipes (+10)",
-      "2 bids near close (+2)",
       "Flat shipping is only $0.01 (+9)",
       "Base score (+5)"
     ],
@@ -28,14 +27,13 @@
       {
         "id": "estate-tobacco-pipes",
         "label": "Estate Tobacco Pipes",
-        "score": 43,
-        "relative_score": 1.229,
+        "score": 41,
+        "relative_score": 1.171,
         "score_reasons": [
           "Opportunity term 'vintage' in title (+6)",
           "Opportunity term 'pipe stand' in title (+6)",
           "Opportunity term 'lot' in description (+5)",
           "Pipe rack or stand may include overlooked pipes (+10)",
-          "2 bids near close (+2)",
           "Flat shipping is only $0.01 (+9)",
           "Base score (+5)"
         ],
@@ -582,33 +580,6 @@
       }
     ]
   },
-  "ctbids-50655-5951099": {
-    "item_id": "ctbids-50655-5951099",
-    "listing_url": "https://ctbids.com/estate-sale/50655/item/5951099/Jos-Heinrichs-Paris-New-York-Pitcher-Set-of-Six-Vintage-Copper-Glass-Goblets",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5951099_3Sx6ek.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'vintage' in title (+5)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 6,
-        "relative_score": 0.176,
-        "score_reasons": [
-          "Opportunity term 'vintage' in title (+5)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50906-5981525": {
     "item_id": "ctbids-50906-5981525",
     "listing_url": "https://ctbids.com/estate-sale/50906/item/5981525/Vtg-America-s-Trades-Duo-Blade-Inlay-Handle-Knife-missing-Handle-Emblem-See-Photos",
@@ -629,6 +600,33 @@
         "relative_score": 0.088,
         "score_reasons": [
           "1 bid near close (+2)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-50655-5951099": {
+    "item_id": "ctbids-50655-5951099",
+    "listing_url": "https://ctbids.com/estate-sale/50655/item/5951099/Jos-Heinrichs-Paris-New-York-Pitcher-Set-of-Six-Vintage-Copper-Glass-Goblets",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-14T27c7d8/5951099_3Sx6ek.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'vintage' in title (+5)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 6,
+        "relative_score": 0.176,
+        "score_reasons": [
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],

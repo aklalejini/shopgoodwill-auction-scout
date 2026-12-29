@@ -90,7 +90,6 @@
     "description": "",
     "score_reasons": [
       "High-value signal 'sterling silver' in title (+18)",
-      "2 bids near close (+2)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -98,11 +97,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 21,
-        "relative_score": 0.618,
+        "score": 19,
+        "relative_score": 0.559,
         "score_reasons": [
           "High-value signal 'sterling silver' in title (+18)",
-          "2 bids near close (+2)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -150,6 +148,43 @@
           "Base score (+5)"
         ],
         "matched_keywords": []
+      }
+    ]
+  },
+  "289168125": {
+    "item_id": "289168125",
+    "listing_url": "https://shopgoodwill.com/item/289168125",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/e1b2b79a-0f0a-4825-a239-d9e138dfe5d1iRum_12291.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/18ce7b73-f5ff-48bc-9975-369e9c824943iRum_12292.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/2187f858-215d-49b9-85af-d33dc01732e0iRum_12293.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/453189d5-b06e-44e2-9870-776d965965f1iRum_12294.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/f4e8a62a-4abf-432a-9660-544666391f3ciRum_12295.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/b485c4da-a416-4b27-b4cb-4e002f4dab21iRum_12296.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/19/Item/2026-12-29/8806b129-4cc3-4db0-bf7d-1a111ff0fcd4iRum_12297.jpg"
+    ],
+    "description": "Natural mineral specimen featuring wulfenite orange tabular developed crystals on a druzy calcite host stone. The specimen displays multiple well-formed translucent orange tabular crystals embedded in a white/cream drusy calcite matrix with reddish-brown iron oxide host rock. The crystals are blocky and gemmy, scattered across the porous base. This uncut, unpolished mineral cluster weighs approximately 88.1 grams and measures 2x3x1.75 inches. The specimen is in excellent natural condition with no visible damage. Suitable for mineral collectors, display, or educational purposes. Exact locality and mineral species unconfirmed but consistent with Mexico mines. Due to raw edges possible to see flaking or chipping.",
+    "score_reasons": [
+      "Opportunity term 'specimen' in title (+4)",
+      "Target keyword 'wulfenite' in title (+14)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 17,
+        "relative_score": 0.567,
+        "score_reasons": [
+          "Opportunity term 'specimen' in title (+4)",
+          "Target keyword 'wulfenite' in title (+14)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)"
+        ],
+        "matched_keywords": [
+          "wulfenite"
+        ]
       }
     ]
   },
@@ -504,15 +539,15 @@
       }
     ]
   },
-  "ctbids-48487-5907703": {
-    "item_id": "ctbids-48487-5907703",
-    "listing_url": "https://ctbids.com/estate-sale/48487/item/5907703/VTG-Soviet-Union-USSR-Lenin-October-Revolution-Pin-Lot-of-5",
+  "ctbids-50915-5976615": {
+    "item_id": "ctbids-50915-5976615",
+    "listing_url": "https://ctbids.com/estate-sale/50915/item/5976615/12-Vintage-Shiny-Brite-Glass-Christmas-Ornaments-in-Original-Shiny-Brite-Box",
     "images": [
-      "https://image.ctbids.com/seller/2026-12-01T4e051a/5907703_D5pIZw.webp"
+      "https://image.ctbids.com/seller/2026-12-23T7386d6/5976615_WHXmMj.webp"
     ],
     "description": "",
     "score_reasons": [
-      "Opportunity term 'lot' in title (+4)",
+      "Opportunity term 'vintage' in title (+5)",
       "Only 1 listing photo (-5)",
       "Base score (+6)"
     ],
@@ -520,10 +555,10 @@
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 6,
+        "relative_score": 0.176,
         "score_reasons": [
-          "Opportunity term 'lot' in title (+4)",
+          "Opportunity term 'vintage' in title (+5)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -699,6 +734,33 @@
         "score": 1,
         "relative_score": 0.029,
         "score_reasons": [
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48487-5907703": {
+    "item_id": "ctbids-48487-5907703",
+    "listing_url": "https://ctbids.com/estate-sale/48487/item/5907703/VTG-Soviet-Union-USSR-Lenin-October-Revolution-Pin-Lot-of-5",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-01T4e051a/5907703_D5pIZw.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'lot' in title (+4)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 5,
+        "relative_score": 0.147,
+        "score_reasons": [
+          "Opportunity term 'lot' in title (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -1155,6 +1217,51 @@
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)",
           "Score boundary adjustment (+14)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "289161372": {
+    "item_id": "289161372",
+    "listing_url": "https://shopgoodwill.com/item/289161372",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/826d194b-d3c7-4d5b-bf20-5a53aafa1662redT_12291.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/1aebf7ce-5a69-44af-8255-f268893e1044redT_12292.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/d440ef19-fe39-4847-b1a6-06b1981278c7redT_12293.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/c0e67942-2aee-42d6-aedc-bc7e41b71b9aredT_12294.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/71144dc3-0fd0-49fb-8b1a-97c469af6398redT_12295.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/5456228b-63e7-41d8-8938-bf59cad6b59eredT_12296.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/7fd64399-023f-4302-8c7a-6c6a46662408redT_12297.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/7e528bda-4041-4279-8242-75a4a909c391redT_12298.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/34f33f46-3940-44e5-887c-6c186b38cbc5redT_12299.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/32df0eac-724f-4c14-8eec-956729fdd8b3redT_122910.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/59/Item/2026-12-29/2e0dcc71-c676-4833-bcaa-d108b72a0a49redT_122911.jpg"
+    ],
+    "description": "Natural Raw Mineral Rock Specimens Quartz Calcite Smoky Zeolite Cluster Set\nThis lot includes 8-9 raw, unpolished mineral and rock specimens in various sizes from small chips to palm-sized chunks. Specimens include clear quartz crystal clusters with pointed terminations, a smoky quartz piece with fibrous white mineral growth possibly zeolite or natronite, white or gray calcite or dolomite matrix fragments, and dark manganese or iron-oxide coated host rock with embedded crystal clusters. Several pieces feature druzy quartz coatings with sparkling crystalline surfaces, while others are plain chalky white or beige rock fragments. All specimens are in natural, unprocessed with no polishing or cutting, suitable for collectors, display, or educational purposes.\nProduct Size:\n12 x 7 x 3 in\n6 lb",
+    "score_reasons": [
+      "Opportunity term 'lot' in description (+2)",
+      "Lower-priority term 'coated' in description (-10)",
+      "Lower-priority term 'possibly' in description (-4)",
+      "Shipping is calculated and not included in the price (-6)",
+      "6 lb lot has unresolved shipping cost (-4)",
+      "Base score (+5)",
+      "Score boundary adjustment (+17)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'lot' in description (+2)",
+          "Lower-priority term 'coated' in description (-10)",
+          "Lower-priority term 'possibly' in description (-4)",
+          "Shipping is calculated and not included in the price (-6)",
+          "6 lb lot has unresolved shipping cost (-4)",
+          "Base score (+5)",
+          "Score boundary adjustment (+17)"
         ],
         "matched_keywords": []
       }
