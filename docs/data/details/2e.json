@@ -47,6 +47,50 @@
       }
     ]
   },
+  "289228146": {
+    "item_id": "289228146",
+    "listing_url": "https://shopgoodwill.com/item/289228146",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-29/04a73b88-2e7c-4460-96be-d396b2c00c65ssen_12291.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-29/00896a8e-e20a-4193-8c14-a9d3598c71e3ssen_12292.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-29/2184c9e7-7746-4d88-a68b-4479b7c3ee7cssen_12293.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/122/Item/2026-12-29/9e41392f-bf20-4f0c-bad6-aa85ead19571ssen_12294.jpg"
+    ],
+    "description": "This lot includes a variety of sealed blank audio cassette tapes from well-known brands such as Sony, TDK, and Memorex. The majority of the tapes are Sony C90HFR and C90HFL models, with additional Memorex DBS and TDK D-120 tapes. Each tape is individually wrapped in its original plastic with clear model numbers and branding visible. The tapes are standard size and suitable for audio recording or archiving purposes.",
+    "score_reasons": [
+      "Opportunity term 'sealed' in title (+12)",
+      "Opportunity term 'bulk' in title (+7)",
+      "Opportunity term 'lot' in title (+4)",
+      "Target keyword 'tdk' in title (+5)",
+      "Target keyword 'sony' in title (+3)",
+      "Target keyword 'memorex' in title (+3)",
+      "Flat shipping is only $0.01 (+8)",
+      "Base score (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "sealed-vintage-media",
+        "label": "Sealed Vintage Media",
+        "score": 46,
+        "relative_score": 1.278,
+        "score_reasons": [
+          "Opportunity term 'sealed' in title (+12)",
+          "Opportunity term 'bulk' in title (+7)",
+          "Opportunity term 'lot' in title (+4)",
+          "Target keyword 'tdk' in title (+5)",
+          "Target keyword 'sony' in title (+3)",
+          "Target keyword 'memorex' in title (+3)",
+          "Flat shipping is only $0.01 (+8)",
+          "Base score (+4)"
+        ],
+        "matched_keywords": [
+          "memorex",
+          "sony",
+          "tdk"
+        ]
+      }
+    ]
+  },
   "289023136": {
     "item_id": "289023136",
     "listing_url": "https://shopgoodwill.com/item/289023136",
@@ -212,33 +256,6 @@
       }
     ]
   },
-  "ctbids-48487-5967694": {
-    "item_id": "ctbids-48487-5967694",
-    "listing_url": "https://ctbids.com/estate-sale/48487/item/5967694/Antique-Brass-Black-Cast-Metal-Microscope-with-Wooden-Carrying-Case",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967694_8b4Ism.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Opportunity term 'antique' in title (+7)",
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 8,
-        "relative_score": 0.235,
-        "score_reasons": [
-          "Opportunity term 'antique' in title (+7)",
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50889-5971921": {
     "item_id": "ctbids-50889-5971921",
     "listing_url": "https://ctbids.com/estate-sale/50889/item/5971921/Kawaii-Novelty-Purse-Collection-Strawberry-Frog-Ita-Bags-Polka-Dot-Purse-and-Crochet-Tote",
@@ -259,6 +276,33 @@
         "relative_score": 0.206,
         "score_reasons": [
           "Opportunity term 'collection' in title (+6)",
+          "Only 1 listing photo (-5)",
+          "Base score (+6)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "ctbids-48487-5967694": {
+    "item_id": "ctbids-48487-5967694",
+    "listing_url": "https://ctbids.com/estate-sale/48487/item/5967694/Antique-Brass-Black-Cast-Metal-Microscope-with-Wooden-Carrying-Case",
+    "images": [
+      "https://image.ctbids.com/seller/2026-12-20T14bebb/5967694_8b4Ism.webp"
+    ],
+    "description": "",
+    "score_reasons": [
+      "Opportunity term 'antique' in title (+7)",
+      "Only 1 listing photo (-5)",
+      "Base score (+6)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "local-estate-auctions",
+        "label": "CTBids Estate Auctions",
+        "score": 8,
+        "relative_score": 0.235,
+        "score_reasons": [
+          "Opportunity term 'antique' in title (+7)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
