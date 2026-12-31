@@ -431,10 +431,9 @@
     ],
     "description": "",
     "score_reasons": [
-      "0 bids near close (+4)",
       "Only 1 listing photo (-10)",
       "Base score (+5)",
-      "Score boundary adjustment (+1)"
+      "Score boundary adjustment (+5)"
     ],
     "hunt_scores": [
       {
@@ -443,20 +442,18 @@
         "score": 0,
         "relative_score": 0.0,
         "score_reasons": [
-          "0 bids near close (+4)",
           "Only 1 listing photo (-10)",
           "Base score (+5)",
-          "Score boundary adjustment (+1)"
+          "Score boundary adjustment (+5)"
         ],
         "matched_keywords": []
       },
       {
         "id": "local-estate-auctions",
         "label": "CTBids Estate Auctions",
-        "score": 5,
-        "relative_score": 0.147,
+        "score": 1,
+        "relative_score": 0.029,
         "score_reasons": [
-          "0 bids near close (+4)",
           "Only 1 listing photo (-5)",
           "Base score (+6)"
         ],
@@ -1301,6 +1298,43 @@
           "Score boundary adjustment (+3)"
         ],
         "matched_keywords": []
+      }
+    ]
+  },
+  "289438270": {
+    "item_id": "289438270",
+    "listing_url": "https://shopgoodwill.com/item/289438270",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/28c245fe-89a9-40fa-97f5-2959e98c9132acey_12311.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/64fc6aa6-ca37-4b74-b134-5e6837a6af10acey_12312.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/0f6507d0-3cc5-4c99-8878-15cd327a403cacey_12313.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/f2e759e8-7a34-4045-8df6-b47b59140b53acey_12314.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/35c9fa25-c4f2-4c18-b5c2-3aa99f0c5836acey_12315.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/0b18fd58-8125-4837-aaa9-ee6ebb4082b7acey_12316.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/106/Items/2026-12-31/74c8382b-9932-49f6-a938-35e52f711021acey_12317.jpg"
+    ],
+    "description": ".\nCondition\n: Open box\nItem Measurements\n: 19\" L x 12\" W x 9\" H\n***Disclaimer***\nTablets/Phones/Smart Watches\nItem Has been factory reset. Does not include any cords/chargers unless pictured. Batteries are not put through any real testing process and are always as is. Apple items are verified to not be activation locked to an Apple account. Items may be dirty & screens may have some scratches. Items with cellular functions have unknown carriers unless specifically mentioned. We do not know the lock status or any activation status of the item with the carrier. If there is a logo during startup we try to add it in the listing, otherwise we are unable to tell. IMEI's are verified to NOT be blacklisted by checking on imeipro.info or similar websites. Thank you!\nElectric/electronic items are tested for power only; we are not able to test all functions, settings, calibrations, connections, controls and features, unless otherwise noted.\nGENERAL DISCLAIMER:\nItem(s) contained in this listing may be broken, dirty or have missing parts that the seller did not notice or note in the item's listing. Furthermore, for this reason we will not be able to answer in-depth questions about individual pieces or parts. The buyer takes responsibility for any information omitted from the item's listing. This item is sold as is and is not refundable for any reason. If there is a weight in the listing; this weight is approximate.\nUnless otherwise specified, Display Items are NOT included. This includes Boot/Shoe Trees, Display/Positioning Boxes or Cushions, Plastic Totes, Plate Stands, Paperweights, Backdrops, Mannequins, Jewelry Props/Jewelry Boxes/Stands, Display Quartz Crystals, etc. These objects will NOT be shipped with the listed item. They are for display purposes only.\nAll items are SOLD AS IS and are NON-REFUNDABLE\nThank you for supporting MN Goodwill!",
+    "score_reasons": [
+      "Lower-priority term 'as is' in description (-3)",
+      "Target keyword 'memorex' in title (+3)",
+      "Shipping is calculated and not included in the price (-3)",
+      "Base score (+4)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "sealed-vintage-media",
+        "label": "Sealed Vintage Media",
+        "score": 1,
+        "relative_score": 0.028,
+        "score_reasons": [
+          "Lower-priority term 'as is' in description (-3)",
+          "Target keyword 'memorex' in title (+3)",
+          "Shipping is calculated and not included in the price (-3)",
+          "Base score (+4)"
+        ],
+        "matched_keywords": [
+          "memorex"
+        ]
       }
     ]
   }
