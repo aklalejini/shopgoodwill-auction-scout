@@ -1,21 +1,19 @@
 {
-  "generated_at": "2026-12-31T22:38:41.352473+00:00",
-  "active_count": 2879,
+  "generated_at": "2027-01-01T03:46:05.972315+00:00",
+  "active_count": 2853,
   "high_priority_count": 24,
   "archived_count": 1000,
   "search_failures": [
-    "Estate Tobacco Pipes / vintage smoking pipe (page 1): Request failed after limited retries: 403 Client Error: Forbidden for url: https://buyerapi.shopgoodwill.com/api/Search/ItemListing",
-    "Estate Tobacco Pipes / tobacco pipe (page 1): Request failed after limited retries: 403 Client Error: Forbidden for url: https://buyerapi.shopgoodwill.com/api/Search/ItemListing",
     "GSA Auctions / 38635 + 50 mi: Request failed after limited retries: 403 Client Error: Forbidden for url: https://www.ppms.gov/gw/auction/ppms/api/v1/auctions?page=1&size=50&sort=AUCTION_END_DATE_TIME_ASC%2CASC",
     "GovDeals / 38635 + 50 mi: GovDeals search page contained no recognizable listing cards"
   ],
-  "detail_requests_completed": 56,
-  "relevance_filtered_count": 733,
+  "detail_requests_completed": 36,
+  "relevance_filtered_count": 734,
   "potentially_high_value_count": 24,
   "ocr": {
     "available": true,
     "listings_processed": 12,
-    "images_processed": 71
+    "images_processed": 72
   },
   "data_source": "ShopGoodwill plus official GSA, GovDeals, and CTBids public listings",
   "local_search": {
@@ -26,8 +24,8 @@
     {
       "id": "shopgoodwill",
       "label": "ShopGoodwill",
-      "active_count": 518,
-      "detail_requests_attempted": 36
+      "active_count": 492,
+      "detail_requests_attempted": 16
     },
     {
       "id": "gsa-auctions",
@@ -52,22 +50,22 @@
     {
       "id": "minerals-geology",
       "label": "Minerals & Geology",
-      "active_count": 370
+      "active_count": 350
     },
     {
       "id": "sealed-vintage-media",
       "label": "Sealed Vintage Media",
-      "active_count": 21
+      "active_count": 20
     },
     {
       "id": "vintage-electron-tubes",
       "label": "Vintage Electron Tubes",
-      "active_count": 12
+      "active_count": 13
     },
     {
       "id": "vintage-pens",
       "label": "Vintage Pens",
-      "active_count": 50
+      "active_count": 48
     },
     {
       "id": "estate-tobacco-pipes",
