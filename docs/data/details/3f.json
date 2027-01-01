@@ -847,31 +847,6 @@
       }
     ]
   },
-  "ctbids-48479-5976487": {
-    "item_id": "ctbids-48479-5976487",
-    "listing_url": "https://ctbids.com/estate-sale/48479/item/5976487/A-1945-Philadelphia-mint-uncirculated-silver-Washington-quarter-coin",
-    "images": [
-      "https://image.ctbids.com/seller/2026-12-23T7386d6/5976487_IZtNjd.webp"
-    ],
-    "description": "",
-    "score_reasons": [
-      "Only 1 listing photo (-5)",
-      "Base score (+6)"
-    ],
-    "hunt_scores": [
-      {
-        "id": "local-estate-auctions",
-        "label": "CTBids Estate Auctions",
-        "score": 1,
-        "relative_score": 0.029,
-        "score_reasons": [
-          "Only 1 listing photo (-5)",
-          "Base score (+6)"
-        ],
-        "matched_keywords": []
-      }
-    ]
-  },
   "ctbids-50154-5960037": {
     "item_id": "ctbids-50154-5960037",
     "listing_url": "https://ctbids.com/estate-sale/50154/item/5960037/Marvel-Presents-Excalibur",
@@ -997,6 +972,47 @@
           "Opportunity term 'lot' in title (+2)",
           "Shipping is calculated and not included in the price (-6)",
           "Base score (+5)"
+        ],
+        "matched_keywords": []
+      }
+    ]
+  },
+  "289514718": {
+    "item_id": "289514718",
+    "listing_url": "https://shopgoodwill.com/item/289514718",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2027-01-01/234311c3-b1cc-44ed-968d-0754584f7cc8mvo_01011.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2027-01-01/8bcded50-4059-4030-b387-77ebd73484famvo_01012.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2027-01-01/ad315c58-c233-46d8-b11f-07483b8d38d8mvo_01013.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2027-01-01/c8f2d29b-7444-41dc-bfd8-d64c31d05adfmvo_01014.jpg",
+      "https://shopgoodwillimages.azureedge.net/production/8/Item/2027-01-01/f5bfeff0-52fe-4a49-bab5-83cf485a2c17mvo_01015.jpg"
+    ],
+    "description": "Product Overview:\nThis lot contains a variety of collectible rocks, minerals, and gemstone specimens. The assortment includes polished and raw agate slices, quartz crystals, pyrite, amethyst, turquoise, and other mineral samples. Included are a painted stone with a colorful abstract design and a gemstone point pendant with a metal cap and attached tag.\n\nSpecifications:\n- Types: Agate slices, quartz crystals, pyrite, amethyst, turquoise, and other minerals\n- Features: Polished and raw specimens\n- Included Items: Painted stone with abstract design, gemstone point pendant with metal cap and tag\n- Condition: Used condition with no visible major damage\n\nThis collection presents a variety of sizes, colors, and shapes.",
+    "score_reasons": [
+      "Opportunity term 'collection' in description (+7)",
+      "Opportunity term 'mixed' in title (+2)",
+      "Opportunity term 'lot' in title (+2)",
+      "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+      "Lower-priority term 'painted' in description (-15)",
+      "Shipping is calculated and not included in the price (-6)",
+      "Base score (+5)",
+      "Score boundary adjustment (+5)"
+    ],
+    "hunt_scores": [
+      {
+        "id": "minerals-geology",
+        "label": "Minerals & Geology",
+        "score": 0,
+        "relative_score": 0.0,
+        "score_reasons": [
+          "Opportunity term 'collection' in description (+7)",
+          "Opportunity term 'mixed' in title (+2)",
+          "Opportunity term 'lot' in title (+2)",
+          "Only the top 3 opportunity term matches count; 2 weaker overlap(s) ignored",
+          "Lower-priority term 'painted' in description (-15)",
+          "Shipping is calculated and not included in the price (-6)",
+          "Base score (+5)",
+          "Score boundary adjustment (+5)"
         ],
         "matched_keywords": []
       }
